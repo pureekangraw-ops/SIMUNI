@@ -92,6 +92,9 @@ export interface InjectedAnomaly {
   originalValue: CellValue;
   mutatedValue: CellValue;
   pairRecordId?: string;
+  sheetRow?: number;
+  sheetColumn?: number;
+  pairSheetRow?: number;
   deltaAmount?: number;
   personaArchetype: PersonaArchetype;
   explanation: string;
@@ -113,11 +116,21 @@ export interface ManageGroundTruth {
   quarantineRowIndices: number[];
 }
 
+export interface InspectFinding {
+  rowIndex: number;
+  sheetRow: number;
+  sheetColumn: number;
+  column: string;
+  rule: string;
+  recordId: string;
+}
+
 export interface InspectGroundTruth {
   totalInjectedAnomalies: number;
   byType: Record<AnomalyType, number>;
   bySeverity: Record<AnomalySeverity, number>;
   anomalies: InjectedAnomaly[];
+  findings: InspectFinding[];
   independentScannerDetectedCount: number;
   independentRecallRate: number; // 0..1
   verificationPassed: boolean;
@@ -132,9 +145,13 @@ export interface CompareDiffItem {
   comparisonValue?: CellValue;
   numericDelta?: number;
   isBalancedPairTrap?: boolean;
+  sourceSheetRow?: number;
+  comparisonSheetRow?: number;
+  comparisonSheetColumn?: number;
 }
 
 export interface CompareGroundTruth {
+  sourceBasis: 'clean_reference';
   enabled: boolean;
   sourceRowCount: number;
   comparisonRowCount: number;
@@ -144,6 +161,7 @@ export interface CompareGroundTruth {
   missingInComparisonCount: number;
   addedInComparisonCount: number;
   valueMismatchCount: number;
+  ambiguousKeyCount: number;
   sourceGrandTotalCents: number;
   comparisonGrandTotalCents: number;
   grandTotalDeltaCents: number;
@@ -199,6 +217,7 @@ export interface SimulationResult {
   rows: DataRow[];
   comparisonColumns: string[];
   comparisonRows: DataRow[];
+  cleanReferenceRows: DataRow[];
   personas: PersonaProfile[];
   groundTruth: GroundTruthBundle;
   executionMs: number;

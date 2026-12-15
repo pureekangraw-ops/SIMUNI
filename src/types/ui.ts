@@ -10,6 +10,7 @@ export interface ProviderConfigInfo {
 
 export interface AiProviderStatus {
   configuredProvider: string;
+  adminConfigured: boolean;
   providers: {
     openai: ProviderConfigInfo;
     gemini: ProviderConfigInfo;

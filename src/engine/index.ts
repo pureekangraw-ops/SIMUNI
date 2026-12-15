@@ -158,6 +158,7 @@ export function runSimulation(rawSpec: ScenarioSpecification): SimulationResult 
     spec,
     columns: bundle.columns,
     rows: bundle.sourceRows,
+    cleanReferenceRows: bundle.cleanRows,
     comparisonColumns: bundle.comparisonColumns,
     comparisonRows: bundle.comparisonRows,
     personas: bundle.personas,

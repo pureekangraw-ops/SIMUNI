@@ -119,11 +119,8 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
       ? 'จำลองข้อมูลยอดขายและบัญชี 2,000 รายการ สกุลเงิน THB มีรายการคืนเงิน ยอดรวมตรงแต่รายการผิด วันที่หลายรูปแบบ และแถวซ้ำ'
       : 'Simulate 2,000 sales and accounting records in THB with refunds, balanced-total line traps, mixed dates, and duplicate rows.'
   );
-  const [provider, setProvider] = useState<'offline' | 'openai' | 'gemini'>(() => {
-    if (aiStatus?.providers.openai.configured) return 'openai';
-    if (aiStatus?.providers.gemini.configured) return 'gemini';
-    return 'offline';
-  });
+  const [provider, setProvider] = useState<'offline' | 'openai' | 'gemini'>('offline');
+  const [adminToken, setAdminToken] = useState('');
   const [isDesigning, setIsDesigning] = useState(false);
   const [designError, setDesignError] = useState<string | null>(null);
   const [designSuccess, setDesignSuccess] = useState<string | null>(null);
@@ -161,12 +158,13 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
     try {
       const response = await fetch('/api/ai/design-scenario', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          ...(provider !== 'offline' ? { Authorization: `Bearer ${adminToken}` } : {}),
+        },
         body: JSON.stringify({
           prompt,
           provider,
-          preferredDomain: result.spec.domain,
-          preferredRowCount: result.spec.rowCount,
           seed: result.spec.seed,
         }),
       });
@@ -221,8 +219,9 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
                   <button
                     key={m}
                     type="button"
+                    disabled={m !== 'offline' && !aiStatus?.providers[m].configured}
                     onClick={() => setProvider(m)}
-                    className={`px-3 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap ${
+                    className={`px-3 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap disabled:opacity-40 ${
                       provider === m
                         ? 'bg-slate-900 text-white'
                         : 'text-slate-600 hover:text-slate-900'
@@ -234,6 +233,14 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
               </div>
             </div>
 
+            {provider !== 'offline' && (
+              <label className="block text-xs text-slate-700">
+                {lang === 'th' ? 'โทเคนผู้ดูแลเซิร์ฟเวอร์' : 'Server administrator token'}
+                <input type="password" autoComplete="off" value={adminToken}
+                  onChange={event => setAdminToken(event.target.value)}
+                  className="mt-1 block w-full rounded border border-slate-300 px-3 py-2" />
+              </label>
+            )}
             <textarea
               id="quick-ai-prompt"
               rows={3}
@@ -250,7 +257,7 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
               </span>
               <button
                 type="button"
-                disabled={isDesigning || prompt.trim().length < 3}
+                disabled={isDesigning || prompt.trim().length < 3 || (provider !== 'offline' && !adminToken)}
                 onClick={handleDesign}
                 className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-blue-700 hover:bg-blue-800 disabled:opacity-50 rounded-lg transition-colors whitespace-nowrap"
               >

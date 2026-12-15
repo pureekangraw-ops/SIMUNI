@@ -1,5 +1,6 @@
-import type { GeneratedRawBundle } from './generator.ts';
-import { fromCents, fromMicros, toCents, toMicros } from './prng.ts';
+import { DOMAIN_SCHEMAS, type GeneratedRawBundle } from './generator.ts';
+import { computeDatasetFingerprint } from './prng.ts';
+import { decimalMicros, microsToCents, roundedMoney } from './validationArithmetic.ts';
 import type {
   AnomalySeverity,
   AnomalyType,
@@ -9,6 +10,7 @@ import type {
   DomainType,
   GroundTruthBundle,
   InspectGroundTruth,
+  InspectFinding,
   ManageGroundTruth,
   ScenarioSpecification,
   SummaryBreakdownItem,
@@ -16,6 +18,18 @@ import type {
 } from './types.ts';
 
 const ISO_DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
+const formulaInputs = {
+  sales: ['quantity', 'unit_price', 'discount_amount', 'tax_amount'],
+  accounting: ['credit', 'debit'],
+  inventory: ['closing_qty', 'unit_cost'],
+  customers: ['quantity', 'unit_amount', 'fee_amount'],
+};
+
+function isRefund(row: DataRow): boolean {
+  return row.status === 'refunded' || row.status === 'returned_to_vendor' ||
+    row.transaction_type === 'refund' || row.entry_type === 'refund_credit_memo';
+}
+
 
 function isValidNumber(v: unknown): v is number {
   return typeof v === 'number' && Number.isFinite(v);
@@ -23,9 +37,7 @@ function isValidNumber(v: unknown): v is number {
 
 function hasSubCentPrecision(v: unknown): boolean {
   if (!isValidNumber(v)) return false;
-  const scaled100 = Math.round(v * 100);
-  const scaled10000 = Math.round(v * 10000);
-  return scaled10000 !== scaled100 * 100;
+  return decimalMicros(v) % 100 !== 0;
 }
 
 /**
@@ -48,9 +60,9 @@ function checkLineFormulaMismatch(domain: DomainType, row: DataRow): boolean {
     ) {
       return false; // Handled by missing/type validator
     }
-    const expectedMicros = Math.round(qty * toMicros(price)) - toMicros(disc) + toMicros(tax);
-    const actualMicros = toMicros(total);
-    return Math.abs(expectedMicros - actualMicros) > 10; // > 0.001 tolerance
+    const expectedMicros = Math.round(qty * decimalMicros(price)) - decimalMicros(disc) + decimalMicros(tax);
+    const actualMicros = decimalMicros(total);
+    return Math.abs(expectedMicros - actualMicros) !== 0;
   }
 
   if (domain === 'accounting') {
@@ -58,9 +70,9 @@ function checkLineFormulaMismatch(domain: DomainType, row: DataRow): boolean {
     const credit = row.credit;
     const net = row.net_amount;
     if (!isValidNumber(debit) || !isValidNumber(credit) || !isValidNumber(net)) return false;
-    const expectedMicros = toMicros(credit) - toMicros(debit);
-    const actualMicros = toMicros(net);
-    return Math.abs(expectedMicros - actualMicros) > 10;
+    const expectedMicros = decimalMicros(credit) - decimalMicros(debit);
+    const actualMicros = decimalMicros(net);
+    return Math.abs(expectedMicros - actualMicros) !== 0;
   }
 
   if (domain === 'inventory') {
@@ -68,9 +80,9 @@ function checkLineFormulaMismatch(domain: DomainType, row: DataRow): boolean {
     const cost = row.unit_cost;
     const val = row.stock_value;
     if (!isValidNumber(closing) || !isValidNumber(cost) || !isValidNumber(val)) return false;
-    const expectedMicros = Math.round(closing * toMicros(cost));
-    const actualMicros = toMicros(val);
-    return Math.abs(expectedMicros - actualMicros) > 10;
+    const expectedMicros = Math.round(closing * decimalMicros(cost));
+    const actualMicros = decimalMicros(val);
+    return Math.abs(expectedMicros - actualMicros) !== 0;
   }
 
   // customers
@@ -81,10 +93,10 @@ function checkLineFormulaMismatch(domain: DomainType, row: DataRow): boolean {
   if (!isValidNumber(qty) || !isValidNumber(unit) || !isValidNumber(fee) || !isValidNumber(net)) {
     return false;
   }
-  if (row.transaction_type === 'refund') return false;
-  const expectedMicros = Math.round(qty * toMicros(unit)) - toMicros(fee);
-  const actualMicros = toMicros(net);
-  return Math.abs(expectedMicros - actualMicros) > 10;
+  const sign = row.transaction_type === 'refund' ? -1 : 1;
+  const expectedMicros = sign * (Math.round(qty * decimalMicros(unit)) - decimalMicros(fee));
+  const actualMicros = decimalMicros(net);
+  return Math.abs(expectedMicros - actualMicros) !== 0;
 }
 
 /**
@@ -96,7 +108,8 @@ export function computeIndependentGroundTruth(
   spec: ScenarioSpecification,
   bundle: GeneratedRawBundle
 ): GroundTruthBundle {
-  const { schema, columns, cleanRows, sourceRows, comparisonColumns, comparisonRows, injectedAnomalies } = bundle;
+  const schema = DOMAIN_SCHEMAS[spec.domain];
+  const { columns, cleanRows, sourceRows, comparisonColumns, comparisonRows, injectedAnomalies } = bundle;
 
   // ---------------------------------------------------------------------------
   // 1. MANAGE & INDEPENDENT INSPECT SCAN PASS
@@ -108,17 +121,27 @@ export function computeIndependentGroundTruth(
   const typeViolationIndices = new Set<number>();
   const quarantineSet = new Set<number>();
 
-  // Independent scanner flags per row index
-  const independentlyDetectedRows = new Map<number, Set<string>>();
-  const markDetected = (rowIdx: number, rule: string) => {
-    let set = independentlyDetectedRows.get(rowIdx);
-    if (!set) {
-      set = new Set<string>();
-      independentlyDetectedRows.set(rowIdx, set);
-    }
-    set.add(rule);
+  const findings: InspectFinding[] = [];
+  const detectedCells = new Set<string>();
+  const rowColumnKey = (rowIndex: number, column: string, rule: string) =>
+    `${rowIndex}:${column}:${rule}`;
+  const sourceColumnIndex = new Map(columns.map((column, index) => [column, index + 1]));
+  const markDetected = (rowIndex: number, column: string, rule: string) => {
+    detectedCells.add(rowColumnKey(rowIndex, column, rule));
+    findings.push({
+      rowIndex,
+      sheetRow: rowIndex + 2,
+      sheetColumn: sourceColumnIndex.get(column)!,
+      column,
+      rule,
+      recordId: String(sourceRows[rowIndex][schema.idColumn] ?? ''),
+    });
   };
 
+  const numericColumns = [...formulaInputs[spec.domain], schema.amountColumn];
+  const precisionColumns = columns.filter(column =>
+    ['unit_price', 'unit_cost', 'unit_amount', schema.amountColumn].includes(column)
+  );
   for (let i = 0; i < sourceRows.length; i++) {
     const row = sourceRows[i];
     const recId = String(row[schema.idColumn] ?? '');
@@ -127,7 +150,7 @@ export function computeIndependentGroundTruth(
     if (recId && seenIds.has(recId)) {
       duplicateIndices.add(i);
       quarantineSet.add(i);
-      markDetected(i, 'MANAGE_DUPLICATE_ID_DETECTION');
+      markDetected(i, schema.idColumn, 'MANAGE_DUPLICATE_ID_DETECTION');
     } else if (recId) {
       seenIds.add(recId);
     }
@@ -138,12 +161,12 @@ export function computeIndependentGroundTruth(
       const val = row[reqCol];
       if (val === null || val === undefined || val === '') {
         hasMissing = true;
+        markDetected(i, reqCol, 'MANAGE_MISSING_REQUIRED_FIELD');
       }
     }
     if (hasMissing) {
       missingReqIndices.add(i);
       quarantineSet.add(i);
-      markDetected(i, 'MANAGE_MISSING_REQUIRED_FIELD');
     }
 
     // Date format & temporal outlier check
@@ -153,55 +176,48 @@ export function computeIndependentGroundTruth(
       if (!ISO_DATE_REGEX.test(dateStr)) {
         nonIsoDateIndices.add(i);
         quarantineSet.add(i);
-        markDetected(i, 'MANAGE_DATE_FORMAT_NORMALIZATION');
+        markDetected(i, schema.dateColumn, 'MANAGE_DATE_FORMAT_NORMALIZATION');
       } else if (dateStr > '2030-01-01') {
-        markDetected(i, 'INSPECT_TEMPORAL_OUTLIER');
+        markDetected(i, schema.dateColumn, 'INSPECT_TEMPORAL_OUTLIER');
       }
     }
 
-    // Numeric type violation check on amount column
     const rawAmt = row[schema.amountColumn];
-    if (rawAmt !== null && rawAmt !== undefined && rawAmt !== '' && !isValidNumber(rawAmt)) {
-      typeViolationIndices.add(i);
-      quarantineSet.add(i);
-      markDetected(i, 'INSPECT_NUMERIC_TYPE_VIOLATION');
+    for (const column of numericColumns) {
+      const value = row[column];
+      if (value !== null && value !== undefined && value !== '' && !isValidNumber(value)) {
+        typeViolationIndices.add(i);
+        quarantineSet.add(i);
+        markDetected(i, column, 'INSPECT_NUMERIC_TYPE_VIOLATION');
+      }
     }
-
     // Line-item formula mismatch check (catches both standalone & balanced-total traps!)
     if (checkLineFormulaMismatch(spec.domain, row)) {
       quarantineSet.add(i);
-      markDetected(i, 'INSPECT_LINE_FORMULA_MISMATCH');
+      markDetected(i, schema.amountColumn, 'INSPECT_LINE_FORMULA_MISMATCH');
     }
 
     // Sub-cent decimal precision check
-    if (
-      hasSubCentPrecision(row.unit_price) ||
-      hasSubCentPrecision(row.unit_cost) ||
-      hasSubCentPrecision(row.unit_amount) ||
-      hasSubCentPrecision(row[schema.amountColumn])
-    ) {
-      markDetected(i, 'INSPECT_HIGH_PRECISION_DECIMAL');
+    for (const column of precisionColumns) {
+      if (hasSubCentPrecision(row[column])) {
+        markDetected(i, column, 'INSPECT_HIGH_PRECISION_DECIMAL');
+      }
     }
 
     // Refund check
-    if (
-      row.status === 'refunded' ||
-      row.status === 'returned_to_vendor' ||
-      row.transaction_type === 'refund' ||
-      row.entry_type === 'refund_credit_memo'
-    ) {
-      markDetected(i, 'SUMMARY_REFUND_TRACKING');
+    if (isRefund(row)) {
+      markDetected(i, spec.domain === 'inventory' ? 'status' : schema.amountColumn, 'SUMMARY_REFUND_TRACKING');
     }
 
     // Whitespace hygiene check
     const catVal = row[schema.categoryColumn];
     if (typeof catVal === 'string' && (catVal !== catVal.trim() || catVal.includes('\u00A0'))) {
-      markDetected(i, 'MANAGE_WHITESPACE_HYGIENE');
+      markDetected(i, schema.categoryColumn, 'MANAGE_WHITESPACE_HYGIENE');
     }
 
     // Zero-value record check
     if (isValidNumber(rawAmt) && rawAmt === 0) {
-      markDetected(i, 'INSPECT_ZERO_VALUE_RECORD');
+      markDetected(i, schema.amountColumn, 'INSPECT_ZERO_VALUE_RECORD');
     }
   }
 
@@ -209,7 +225,7 @@ export function computeIndependentGroundTruth(
     canonicalColumns: columns.slice(),
     sourceColumns: columns.slice(),
     comparisonColumns: comparisonColumns.slice(),
-    columnPermutationMap: { ...bundle.columnPermutationMap },
+    columnPermutationMap: Object.fromEntries((spec.comparison.enabled ? comparisonColumns : columns).map((column, i) => [column, i])),
     rawRowCount: sourceRows.length,
     uniqueRecordIdCount: seenIds.size,
     duplicateRowCount: duplicateIndices.size,
@@ -217,7 +233,7 @@ export function computeIndependentGroundTruth(
     rowsWithNonIsoDates: nonIsoDateIndices.size,
     rowsWithTypeViolations: typeViolationIndices.size,
     cleanValidRowCount: sourceRows.length - quarantineSet.size,
-    quarantineRowIndices: Array.from(quarantineSet).sort((a, b) => a - b).slice(0, 2000),
+    quarantineRowIndices: Array.from(quarantineSet).sort((a, b) => a - b),
   };
 
   // ---------------------------------------------------------------------------
@@ -252,8 +268,10 @@ export function computeIndependentGroundTruth(
 
     if (a.dataset === 'source') {
       sourceInjectedCount++;
-      const detectedRules = independentlyDetectedRows.get(a.rowIndex);
-      if (detectedRules && detectedRules.has(a.expectedDetectionRule)) {
+      const row = sourceRows[a.rowIndex];
+      if (row && row[a.column] === a.mutatedValue &&
+          String(row[schema.idColumn] ?? '') === a.recordId &&
+          detectedCells.has(rowColumnKey(a.rowIndex, a.column, a.expectedDetectionRule))) {
         sourceDetectedByIndependentScanner++;
       }
     }
@@ -278,9 +296,10 @@ export function computeIndependentGroundTruth(
     byType,
     bySeverity,
     anomalies: injectedAnomalies,
+    findings,
     independentScannerDetectedCount: sourceDetectedByIndependentScanner,
     independentRecallRate: Number(recallRate.toFixed(4)),
-    verificationPassed: recallRate >= 0.99,
+    verificationPassed: recallRate === 1,
     verificationNotes,
   };
 
@@ -289,26 +308,33 @@ export function computeIndependentGroundTruth(
   // ---------------------------------------------------------------------------
   let compare: CompareGroundTruth;
 
-  if (spec.comparison.enabled && comparisonRows.length > 0) {
+  if (spec.comparison.enabled) {
     // Build index maps by canonical ID column independent of row order or column order
+    const ambiguousKeys = new Set<string>();
     const cleanMap = new Map<string, DataRow>();
-    let cleanGrandTotalCents = 0;
+    const cleanPositions = new Map<string, number>();
+    let cleanGrandTotalMicros = 0;
     for (let i = 0; i < cleanRows.length; i++) {
       const r = cleanRows[i];
-      const id = String(r[schema.idColumn]);
+      const id = String(r[schema.idColumn] ?? '');
+      if (!id.trim() || cleanMap.has(id)) ambiguousKeys.add(id);
       cleanMap.set(id, r);
+      cleanPositions.set(id, i);
       const amt = r[schema.amountColumn];
-      if (isValidNumber(amt)) cleanGrandTotalCents += toCents(amt);
+      if (isValidNumber(amt)) cleanGrandTotalMicros += decimalMicros(amt);
     }
 
     const compMap = new Map<string, DataRow>();
-    let compGrandTotalCents = 0;
+    const compPositions = new Map<string, number>();
+    let compGrandTotalMicros = 0;
     for (let i = 0; i < comparisonRows.length; i++) {
       const r = comparisonRows[i];
-      const id = String(r[schema.idColumn]);
+      const id = String(r[schema.idColumn] ?? '');
+      if (!id.trim() || compMap.has(id)) ambiguousKeys.add(id);
       compMap.set(id, r);
+      compPositions.set(id, i);
       const amt = r[schema.amountColumn];
-      if (isValidNumber(amt)) compGrandTotalCents += toCents(amt);
+      if (isValidNumber(amt)) compGrandTotalMicros += decimalMicros(amt);
     }
 
     let matchedByRecordId = 0;
@@ -317,56 +343,60 @@ export function computeIndependentGroundTruth(
     let valueMismatchCount = 0;
     const diffSample: CompareDiffItem[] = [];
 
-    // Track offsetting positive/negative deltas on matched records to independently detect balanced traps
-    const deltaCounts = new Map<number, number>();
-    let matchedDeltaSumCents = 0;
+    const deltaRows = new Map<number, string[]>();
+    let matchedDeltaSum = 0;
 
-    for (const [id, srcRow] of cleanMap.entries()) {
+    for (const [id, srcRow] of cleanMap) {
+      if (ambiguousKeys.has(id)) continue;
       const cmpRow = compMap.get(id);
+      const sourceSheetRow = cleanPositions.get(id)! + 2;
       if (!cmpRow) {
         missingInComparisonCount++;
         if (diffSample.length < 200) {
-          diffSample.push({
-            recordId: id,
-            status: 'missing_in_comparison',
-            column: schema.amountColumn,
-            sourceValue: srcRow[schema.amountColumn],
-          });
+          diffSample.push({ recordId: id, status: 'missing_in_comparison', sourceSheetRow });
         }
         continue;
       }
 
       matchedByRecordId++;
-      const sVal = srcRow[schema.amountColumn];
-      const cVal = cmpRow[schema.amountColumn];
-      if (isValidNumber(sVal) && isValidNumber(cVal)) {
-        const dCents = toCents(cVal) - toCents(sVal);
-        if (dCents !== 0) {
-          valueMismatchCount++;
-          matchedDeltaSumCents += dCents;
-          deltaCounts.set(dCents, (deltaCounts.get(dCents) ?? 0) + 1);
-          if (diffSample.length < 200) {
-            diffSample.push({
-              recordId: id,
-              status: 'modified',
-              column: schema.amountColumn,
-              sourceValue: sVal,
-              comparisonValue: cVal,
-              numericDelta: fromCents(dCents),
-              isBalancedPairTrap: true,
-            });
+      const comparisonSheetRow = compPositions.get(id)! + 2;
+      let modified = false;
+      for (const col of columns) {
+        const sourceValue = srcRow[col];
+        const comparisonValue = cmpRow[col];
+        if (sourceValue === comparisonValue) continue;
+        modified = true;
+        let numericDelta: number | undefined;
+        if (isValidNumber(sourceValue) && isValidNumber(comparisonValue)) {
+          const delta = decimalMicros(comparisonValue) - decimalMicros(sourceValue);
+          numericDelta = delta / 10000;
+          if (col === schema.amountColumn && delta !== 0) {
+            matchedDeltaSum += delta;
+            const rows = deltaRows.get(delta) ?? [];
+            rows.push(id);
+            deltaRows.set(delta, rows);
           }
         }
+        if (diffSample.length < 200) {
+          diffSample.push({
+            recordId: id, status: 'modified', column: col, sourceValue, comparisonValue,
+            sourceSheetRow, comparisonSheetRow, comparisonSheetColumn: comparisonColumns.indexOf(col) + 1,
+            numericDelta,
+          });
+        }
       }
+      if (modified) valueMismatchCount++;
     }
 
     for (const [id, cmpRow] of compMap.entries()) {
+      if (ambiguousKeys.has(id)) continue;
       if (!cleanMap.has(id)) {
         addedInComparisonCount++;
         if (diffSample.length < 200) {
           diffSample.push({
             recordId: id,
             status: 'added_in_comparison',
+            comparisonSheetRow: compPositions.get(id)! + 2,
             column: schema.amountColumn,
             comparisonValue: cmpRow[schema.amountColumn],
           });
@@ -374,27 +404,40 @@ export function computeIndependentGroundTruth(
       }
     }
 
-    // Count offsetting pairs (+d and -d)
     let offsettingPairs = 0;
-    for (const [dCents, count] of deltaCounts.entries()) {
-      if (dCents > 0) {
-        const negCount = deltaCounts.get(-dCents) ?? 0;
-        offsettingPairs += Math.min(count, negCount);
+    const pairedIds = new Set<string>();
+    for (const [delta, positive] of deltaRows) {
+      if (delta <= 0) continue;
+      const negative = deltaRows.get(-delta) ?? [];
+      const pairCount = Math.min(positive.length, negative.length);
+      offsettingPairs += pairCount;
+      for (let i = 0; i < pairCount; i++) {
+        pairedIds.add(positive[i]);
+        pairedIds.add(negative[i]);
       }
     }
-
+    for (const diff of diffSample) {
+      if (diff.column === schema.amountColumn && diff.status === 'modified') {
+        diff.isBalancedPairTrap = pairedIds.has(diff.recordId);
+      }
+    }
     const columnsSwapped = columns.some((col, idx) => comparisonColumns[idx] !== col);
     let rowsReordered = false;
-    const minLen = Math.min(cleanRows.length, comparisonRows.length, 50);
-    for (let i = 0; i < minLen; i++) {
-      if (cleanRows[i][schema.idColumn] !== comparisonRows[i][schema.idColumn]) {
+    let previousPosition = -1;
+    for (const id of compMap.keys()) {
+      if (ambiguousKeys.has(id)) continue;
+      const position = cleanPositions.get(id);
+      if (position === undefined) continue;
+      if (position < previousPosition) {
         rowsReordered = true;
         break;
       }
+      previousPosition = position;
     }
 
     compare = {
       enabled: true,
+      sourceBasis: 'clean_reference',
       sourceRowCount: cleanRows.length,
       comparisonRowCount: comparisonRows.length,
       rowsReordered,
@@ -403,17 +446,19 @@ export function computeIndependentGroundTruth(
       missingInComparisonCount,
       addedInComparisonCount,
       valueMismatchCount,
-      sourceGrandTotalCents: cleanGrandTotalCents,
-      comparisonGrandTotalCents: compGrandTotalCents,
-      grandTotalDeltaCents: compGrandTotalCents - cleanGrandTotalCents,
+      ambiguousKeyCount: ambiguousKeys.size,
+      sourceGrandTotalCents: microsToCents(cleanGrandTotalMicros),
+      comparisonGrandTotalCents: microsToCents(compGrandTotalMicros),
+      grandTotalDeltaCents: microsToCents(compGrandTotalMicros - cleanGrandTotalMicros),
       balancedTotalTrapCount: offsettingPairs,
-      balancedTotalTrapDetected: offsettingPairs > 0 && matchedDeltaSumCents === 0,
+      balancedTotalTrapDetected: ambiguousKeys.size === 0 && offsettingPairs > 0 && matchedDeltaSum === 0,
       diffSample,
-      totalDiffCount: missingInComparisonCount + addedInComparisonCount + valueMismatchCount,
+      totalDiffCount: missingInComparisonCount + addedInComparisonCount + valueMismatchCount + ambiguousKeys.size,
     };
   } else {
     compare = {
       enabled: false,
+      sourceBasis: 'clean_reference',
       sourceRowCount: sourceRows.length,
       comparisonRowCount: 0,
       rowsReordered: false,
@@ -422,6 +467,7 @@ export function computeIndependentGroundTruth(
       missingInComparisonCount: 0,
       addedInComparisonCount: 0,
       valueMismatchCount: 0,
+      ambiguousKeyCount: 0,
       sourceGrandTotalCents: 0,
       comparisonGrandTotalCents: 0,
       grandTotalDeltaCents: 0,
@@ -440,7 +486,7 @@ export function computeIndependentGroundTruth(
   for (let i = 0; i < cleanRows.length; i++) {
     const val = cleanRows[i][schema.amountColumn];
     if (isValidNumber(val)) {
-      const m = toMicros(val);
+      const m = decimalMicros(val);
       cleanNetMicros += m;
       if (m > 0) cleanGrossMicros += m;
     }
@@ -479,12 +525,21 @@ export function computeIndependentGroundTruth(
     }
     perBucket.count++;
 
+    if (spec.domain === 'sales') {
+      if (isValidNumber(row.discount_amount)) emittedDiscountMicros += decimalMicros(row.discount_amount);
+      if (isValidNumber(row.tax_amount)) emittedTaxMicros += decimalMicros(row.tax_amount);
+    } else if (spec.domain === 'accounting') {
+      if (isValidNumber(row.debit)) accDebitMicros += decimalMicros(row.debit);
+      if (isValidNumber(row.credit)) accCreditMicros += decimalMicros(row.credit);
+    }
+    if (isRefund(row)) refundCount++;
+
     if (!isValidNumber(amt)) {
       invalidNumericRowCount++;
       continue;
     }
 
-    const m = toMicros(amt);
+    const m = decimalMicros(amt);
     emittedNetMicros += m;
     catBucket.net += m;
     perBucket.net += m;
@@ -495,23 +550,7 @@ export function computeIndependentGroundTruth(
       perBucket.gross += m;
     }
 
-    if (
-      row.status === 'refunded' ||
-      row.status === 'returned_to_vendor' ||
-      row.transaction_type === 'refund' ||
-      row.entry_type === 'refund_credit_memo'
-    ) {
-      refundCount++;
-      refundMicros += Math.abs(m);
-    }
-
-    if (spec.domain === 'sales') {
-      if (isValidNumber(row.discount_amount)) emittedDiscountMicros += toMicros(row.discount_amount);
-      if (isValidNumber(row.tax_amount)) emittedTaxMicros += toMicros(row.tax_amount);
-    } else if (spec.domain === 'accounting') {
-      if (isValidNumber(row.debit)) accDebitMicros += toMicros(row.debit);
-      if (isValidNumber(row.credit)) accCreditMicros += toMicros(row.credit);
-    }
+    if (isRefund(row)) refundMicros += Math.abs(m);
   }
 
   const mapToBreakdown = (
@@ -521,28 +560,28 @@ export function computeIndependentGroundTruth(
       .map(([key, v]) => ({
         key,
         recordCount: v.count,
-        grossTotal: fromMicros(v.gross),
-        netTotal: fromMicros(v.net),
+        grossTotal: roundedMoney(v.gross),
+        netTotal: roundedMoney(v.net),
       }))
       .sort((a, b) => b.recordCount - a.recordCount);
 
   const summary: SummaryGroundTruth = {
     currency: spec.currency,
-    cleanReferenceGrossTotal: fromMicros(cleanGrossMicros),
-    cleanReferenceNetTotal: fromMicros(cleanNetMicros),
-    emittedGrossTotal: fromMicros(emittedGrossMicros),
-    emittedNetTotal: fromMicros(emittedNetMicros),
-    emittedDiscountTotal: fromMicros(emittedDiscountMicros),
-    emittedTaxTotal: fromMicros(emittedTaxMicros),
+    cleanReferenceGrossTotal: roundedMoney(cleanGrossMicros),
+    cleanReferenceNetTotal: roundedMoney(cleanNetMicros),
+    emittedGrossTotal: roundedMoney(emittedGrossMicros),
+    emittedNetTotal: roundedMoney(emittedNetMicros),
+    emittedDiscountTotal: roundedMoney(emittedDiscountMicros),
+    emittedTaxTotal: roundedMoney(emittedTaxMicros),
     refundCount,
-    refundTotal: fromMicros(refundMicros),
+    refundTotal: roundedMoney(refundMicros),
     invalidNumericRowCount,
-    netVarianceFromCleanReference: fromMicros(emittedNetMicros - cleanNetMicros),
+    netVarianceFromCleanReference: roundedMoney(emittedNetMicros - cleanNetMicros),
     ...(spec.domain === 'accounting'
       ? {
-          accountingDebitTotal: fromMicros(accDebitMicros),
-          accountingCreditTotal: fromMicros(accCreditMicros),
-          accountingImbalance: fromMicros(accCreditMicros - accDebitMicros),
+          accountingDebitTotal: roundedMoney(accDebitMicros),
+          accountingCreditTotal: roundedMoney(accCreditMicros),
+          accountingImbalance: roundedMoney(accCreditMicros - accDebitMicros),
         }
       : {}),
     byCategoryOrAccount: mapToBreakdown(categoryAgg),
@@ -555,8 +594,8 @@ export function computeIndependentGroundTruth(
     domain: spec.domain,
     computedIndependently: true,
     arithmeticMethod: 'integer-micro-units',
-    datasetFingerprint: bundle.sourceFingerprint,
-    comparisonFingerprint: bundle.comparisonFingerprint,
+    datasetFingerprint: computeDatasetFingerprint(columns, sourceRows),
+    comparisonFingerprint: spec.comparison.enabled ? computeDatasetFingerprint(comparisonColumns, comparisonRows) : null,
     manage,
     inspect,
     compare,

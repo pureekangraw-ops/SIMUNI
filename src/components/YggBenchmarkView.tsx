@@ -104,6 +104,19 @@ export const YggBenchmarkView: React.FC<YggBenchmarkViewProps> = ({
             </button>
             <button
               type="button"
+              disabled={!gt.compare.enabled}
+              onClick={() => triggerBrowserDownload(
+                `${safeSlug}_clean_reference.csv`,
+                serializeToCsv(result.columns, result.cleanReferenceRows),
+                'text/csv;charset=utf-8'
+              )}
+              className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 disabled:opacity-40 whitespace-nowrap"
+            >
+              <FileText className="w-3.5 h-3.5" />
+              {lang === 'th' ? 'CSV ข้อมูลอ้างอิงสะอาด' : 'Clean Reference CSV'}
+            </button>
+            <button
+              type="button"
               disabled={result.comparisonRows.length === 0}
               onClick={() =>
                 triggerBrowserDownload(
@@ -330,7 +343,7 @@ export const YggBenchmarkView: React.FC<YggBenchmarkViewProps> = ({
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-slate-500">Line Value Mismatches</div>
+                  <div className="text-xs text-slate-500">Modified Records</div>
                   <div className="text-xl font-semibold font-mono tabular-nums text-red-700 mt-1">
                     {gt.compare.valueMismatchCount.toLocaleString()}
                   </div>
@@ -358,7 +371,8 @@ export const YggBenchmarkView: React.FC<YggBenchmarkViewProps> = ({
                     <tr className="border-b border-slate-200 text-slate-500 bg-slate-50 sticky top-0">
                       <th className="py-2 px-3 font-mono">Record ID</th>
                       <th className="py-2 px-3">Status</th>
-                      <th className="py-2 px-3 text-right font-mono">Source</th>
+                      <th className="py-2 px-3">Field</th>
+                      <th className="py-2 px-3 text-right font-mono">Clean Reference</th>
                       <th className="py-2 px-3 text-right font-mono">File B</th>
                       <th className="py-2 px-3 text-right font-mono">Delta</th>
                     </tr>
@@ -369,11 +383,12 @@ export const YggBenchmarkView: React.FC<YggBenchmarkViewProps> = ({
                         <td className="py-2 px-3 font-mono font-medium text-slate-900">{d.recordId}</td>
                         <td className="py-2 px-3 text-slate-700">
                           {d.status === 'modified'
-                            ? 'Modified (Balanced Pair)'
+                            ? d.isBalancedPairTrap ? 'Modified (Balanced Pair)' : 'Modified'
                             : d.status === 'missing_in_comparison'
                               ? 'Missing in File B'
                               : 'Added in File B'}
                         </td>
+                        <td className="py-2 px-3 font-mono">{d.column ?? '—'}</td>
                         <td className="py-2 px-3 text-right font-mono tabular-nums text-slate-600">
                           {d.sourceValue ?? '—'}
                         </td>
@@ -390,7 +405,7 @@ export const YggBenchmarkView: React.FC<YggBenchmarkViewProps> = ({
                           }`}
                         >
                           {d.numericDelta !== undefined
-                            ? `${d.numericDelta > 0 ? '+' : ''}${d.numericDelta.toFixed(2)}`
+                            ? `${d.numericDelta > 0 ? '+' : ''}${d.numericDelta.toString()}`
                             : '—'}
                         </td>
                       </tr>

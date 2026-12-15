@@ -1,68 +1,24 @@
-# Simulated Universe V1.0 — Verification & Benchmark Test Report
+# SIMUNI V1.0 verification
 
-**Date:** 2026-12-14  
-**Execution Mode:** Offline Local Machine Verification (0 External API Calls · 0 Tokens Consumed)  
-**Test Runner:** Vitest `5.1.2` (`npm test`) & CLI Benchmark (`npx tsx scripts/generate-samples.ts`)
+Baseline `6e69c71ca469a9fc6b8e5d07d2ee461e4ee8d208`. The original report remains available [at that commit](https://github.com/pureekangraw-ops/SIMUNI/blob/6e69c71ca469a9fc6b8e5d07d2ee461e4ee8d208/docs/TEST_REPORT.md).
 
----
+The baseline installed with Bun 1.4.5's frozen lockfile. On Node 24.22.2, type-check, build and the original 8 tests passed. The original npm instructions encountered a conflicting Vite/esbuild peer range and provided no npm lockfile. The maintained install path uses the existing Bun lock.
 
-## 1. Acceptance Criteria Summary
+## Reproduced defects
 
-| Acceptance Criterion | Status | Evidence |
-| --- | --- | --- |
-| Generate synthetic data & export JSON, CSV, XLSX | **PASS** | Verified RFC 4180 CSV, JSON, and 5-sheet ExcelJS `.xlsx` round-trip readback (`Source_Data`, `Comparison_Data`, `GT_SUMMARY`, `GT_MANAGE_COMPARE`, `GT_INSPECT_ANOMALIES`) |
-| Identify all intentionally injected anomalies | **PASS** | **100.00% recall** (`1.0000`) across Tiers S, M, L, and XL (up to 14,076 injected faults in 100k rows) |
-| Reference Ground Truth independent & verifiable | **PASS** | Computed via independent integer micro-unit arithmetic (`1 unit = 10,000 micro-units`); zero AI Ground Truth dependency |
-| Reproducible from same Scenario + Seed | **PASS** | Bit-for-bit identical dataset and comparison fingerprints across repeated runs at every tier |
-| Run test suite without external API dependency | **PASS** | 8/8 automated tests passed in 3.63s with 0 external API calls |
-| Portable datasets usable by external software | **PASS** | Sample files generated in `samples/scenarios/`, `samples/datasets/`, and `samples/ground-truth/` |
-| Zero secrets, customer data, or credentials | **PASS** | `.env.example` contains placeholders only; all records are synthetic (`*.example.test` emails, synthetic company names) |
+| Baseline observation | Correction |
+| --- | --- |
+| The manifest still reported 100% recall after changing a fault's column to another field on the same row. File B's fault rows still pointed to their positions before shuffling. | Check record, field and emitted value against cell-level findings. Resolve comparison coordinates after file ordering. |
+| A field value change plus a 0.001 amount change left the comparison mismatch count unchanged. Zero row-change rates still generated an extra row. The comparison answer depended on an internal table. | Compare the emitted clean-reference and comparison files by ID and field, preserve sub-cent deltas, expose their coordinates, and honor zero rates. |
+| A net amount of -1.005 produced -1.00. Generator and validator shared binary-floating-point rounding helpers. | Use separate decimal-to-integer validator arithmetic. Round aggregate results once, half away from zero. Python Decimal checks the exported data and outputs independently. |
+| With a mocked provider, two concurrent calls passed a one-request and 1,000-token limit, consuming 3,700 reported tokens. A failed outbound request consumed zero request slots. | Require external opt-in, validate the exact model, reserve before dispatch, cap output, reconcile usage and retain failed attempts. |
+| The server listened on all interfaces. The quota mutation route accepted unauthenticated writes. The offline page loaded external fonts. | Bind to loopback by default, authenticate quota and external AI calls, and use local font fallbacks. |
+| The offline UI suite displayed an unconditional zero-network success check and labeled a row-count test as a memory test. | Expose measured in-app smoke results. Verify actual server/browser traffic and process RSS externally. |
 
----
+## Retest method
 
-## 2. YGG Excel Data Processor Pilot — Multi-Tier Measured Benchmarks
-
-Each tier executes full dataset generation, persona cohort attribution, 10-class anomaly injection, comparison File B generation (row shuffling, column swapping, balanced-total trap pairs, added/dropped rows), and independent MANAGE/INSPECT/COMPARE/SUMMARY validation.
-
-| Tier | Source Rows | Comparison Rows | Execution Time | Deterministic Fingerprint | Repeatability | Injected Anomalies | Independent Recall | Balanced-Total Trap Pairs |
-| --- | ---: | ---: | ---: | --- | --- | ---: | ---: | ---: |
-| **Tier S** | 100 | 100 | `1.95 ms` | `su_54b7b417fae6bfde` | Identical | 23 | **100.00%** | 2 pairs (Verified) |
-| **Tier M** | 1,000 | 1,000 | `19.96 ms` | `su_0d0083da810b5871` | Identical | 159 | **100.00%** | 6 pairs (Verified) |
-| **Tier L** | 10,000 | 10,001 | `174.08 ms` | `su_03704fdf274ee111` | Identical | 1,446 | **100.00%** | 15 pairs (Verified) |
-| **Tier XL** | 100,000 | 100,004 | `1,883.05 ms` | `su_c69f2743fb15ced5` | Identical | 14,076 | **100.00%** | 25 pairs (Verified) |
-
----
-
-## 3. Automated Vitest Results (`tests/simulation.test.ts`)
-
-```text
-✓ Simulated Universe — Core Deterministic Engine (3/3 passed)
-  ✓ reproduces bit-for-bit identical datasets and ground truth from identical Scenario + Seed
-  ✓ produces distinct datasets when the random seed changes
-  ✓ supports all four data domains with 100% independent anomaly recall
-
-✓ YGG Excel Data Processor Pilot Benchmark (2/2 passed)
-  ✓ injects and independently verifies all 6 mandatory YGG edge cases in Tier S (100) and Tier M (1,000)
-  ✓ scales cleanly to Tier XL (100,000 rows) with independent validation (1,782 ms)
-
-✓ Exporters — CSV, JSON, and Multi-Sheet XLSX (1/1 passed)
-  ✓ exports valid RFC 4180 CSV, JSON, and readable 5-sheet XLSX workbooks (463 ms)
-
-✓ AI Cost Governance & Offline Zero-API Compliance (2/2 passed)
-  ✓ enforces hard request and token ceilings and halts calls once exceeded
-  ✓ compiles scenarios in offline mode with 0 API calls and 0 tokens
-
-Test Files: 1 passed (1)
-Tests:      8 passed (8)
-Duration:   3.63s
-```
-
----
-
-## 4. Generated Sample Artifacts
-
-All sample artifacts below are 100% synthetic and checked into `samples/`:
-
-- **Scenario Specifications**: `samples/scenarios/ygg-excel-pilot-s.spec.json`, `accounting-gl-reconciliation-v1.spec.json`, `inventory-stock-audit-v1.spec.json`
-- **Synthetic Datasets**: `samples/datasets/ygg-excel-pilot-s_source.csv`, `ygg-excel-pilot-s_comparison.csv`, `ygg-excel-pilot-s_bundle.xlsx`, plus Accounting and Inventory CSV pairs
-- **Independent Ground Truth**: `samples/ground-truth/*_ground_truth.json` (MANAGE, INSPECT, COMPARE, SUMMARY answer keys)
+- Run `bun install --frozen-lockfile`, `npm run lint`, `npm test` and `npm run build` on Node 24. The regression suite covers concurrent reservation, both providers with mocked responses, zero-key offline execution, comparison coordinates, false acceptance of a changed manifest, ambiguous IDs, blanks, refunds, and signed half-cent rounding.
+- Run `verification/benchmark.ts` in fresh Node processes. It writes the source, clean reference, File B and answer key, and reports separate generation, validator and export timings plus process RSS. Run `verification/oracle.py` using openpyxl 3.1.5. It reads every row through independent JSON, CSV and XLSX readers and computes expected totals, scan findings and reconciliation with Decimal arithmetic. `verification/mutation_check.py` exercises data and answer tampering.
+- The reference rule set covers the supported synthetic domains and four-decimal calculations. The benchmark includes two sales seeds per tier, an alpha rerun per tier, and additional accounting, inventory and customer runs. Scan confusion counts describe the checked rules and corpus.
+- The shipped workbook writer streams worksheet rows into the ZIP buffer. The engine and final download still hold data in memory. XLSX bytes include ZIP metadata and may change between runs.
+- The npm-registry audit still reports a moderate advisory on the legacy `glob` dependency of ExcelJS's archive stack. The tested export adds worksheet streams. The archiver's directory-glob API has different compatibility requirements, so this patch keeps its upstream dependency range. [Advisory](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g).

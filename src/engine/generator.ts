@@ -471,6 +471,7 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
       row.closing_qty = Math.max(0, Number(row.opening_qty) + Number(row.received_qty) - Number(row.sold_qty) - returnQty);
       const newVal = fromCents(toCents(Number(row.unit_cost)) * Number(row.closing_qty));
       row.stock_value = newVal;
+      const originalStatus = row.status;
       row.status = 'returned_to_vendor';
       pushAnomaly(
         'refund_record',
@@ -478,7 +479,7 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
         'source',
         idx,
         'status',
-        'in_stock',
+        originalStatus,
         'returned_to_vendor',
         `Supplier return / stock credit on ${row.ledger_id} adjusting closing value to ${newVal}.`,
         'SUMMARY_REFUND_TRACKING'
@@ -865,12 +866,12 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
     const compUsed = new Set<number>();
 
     for (let p = 0; p < compPairs; p++) {
-      const idxA = rng.int(0, compCandidates.length - 1);
+      let idxA = rng.int(0, compCandidates.length - 1);
+      while (compUsed.has(idxA)) idxA = (idxA + 1) % compCandidates.length;
       let idxB = rng.int(0, compCandidates.length - 1);
       while (idxB === idxA || compUsed.has(idxB)) {
         idxB = (idxB + 1) % compCandidates.length;
       }
-      if (compUsed.has(idxA)) continue;
       compUsed.add(idxA);
       compUsed.add(idxB);
 
@@ -903,20 +904,21 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
 
     // Drop a small fraction of rows (not used in balanced pairs)
     const dropTarget = Math.min(
-      Math.max(1, Math.round(compCandidates.length * spec.comparison.dropRowRate)),
+      Math.round(compCandidates.length * spec.comparison.dropRowRate),
       Math.floor(compCandidates.length * 0.1)
     );
     const dropSet = new Set<number>();
     for (let d = 0; d < dropTarget; d++) {
-      const idx = rng.int(0, compCandidates.length - 1);
-      if (!compUsed.has(idx)) dropSet.add(idx);
+      let idx = rng.int(0, compCandidates.length - 1);
+      while (compUsed.has(idx) || dropSet.has(idx)) idx = (idx + 1) % compCandidates.length;
+      dropSet.add(idx);
     }
 
     const filteredComp = compCandidates.filter((_, i) => !dropSet.has(i));
 
     // Add extra comparison-only rows
     const addTarget = Math.min(
-      Math.max(1, Math.round(compCandidates.length * spec.comparison.addRowRate)),
+      Math.round(compCandidates.length * spec.comparison.addRowRate),
       Math.floor(compCandidates.length * 0.1)
     );
     for (let a = 0; a < addTarget; a++) {
@@ -942,7 +944,7 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
         'row_column_swap',
         'medium',
         'comparison',
-        0,
+        -1,
         schema.idColumn,
         columns.join(','),
         comparisonColumns.join(','),
@@ -955,6 +957,18 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
     columns.forEach((col, i) => {
       columnPermutationMap[col] = i;
     });
+  }
+
+  const comparisonPositions = new Map(comparisonRows.map((row, index) => [String(row[schema.idColumn]), index]));
+  for (const anomaly of injectedAnomalies) {
+    if (anomaly.recordId === 'FILE_LEVEL') continue;
+    if (anomaly.dataset === 'comparison') {
+      anomaly.rowIndex = comparisonPositions.get(anomaly.recordId)!;
+      if (anomaly.pairRecordId) anomaly.pairSheetRow = comparisonPositions.get(anomaly.pairRecordId)! + 2;
+    }
+    anomaly.sheetRow = anomaly.rowIndex + 2;
+    const sheetColumns = anomaly.dataset === 'source' ? columns : comparisonColumns;
+    anomaly.sheetColumn = sheetColumns.indexOf(anomaly.column) + 1;
   }
 
   const sourceFingerprint = computeDatasetFingerprint(columns, sourceRows);

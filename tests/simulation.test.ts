@@ -93,7 +93,7 @@ describe('YGG Excel Data Processor Pilot Benchmark (100 to 100,000 rows)', () =>
 });
 
 describe('Exporters — CSV, JSON, and Multi-Sheet XLSX', () => {
-  it('exports valid RFC 4180 CSV, JSON, and readable 5-sheet XLSX workbooks', async () => {
+  it('exports valid RFC 4180 CSV, JSON, and readable 6-sheet XLSX workbooks', async () => {
     const spec = createYggBenchmarkSpec('S', 'EXPORT-TEST-SEED');
     const result = runSimulation(spec);
 
@@ -120,6 +120,7 @@ describe('Exporters — CSV, JSON, and Multi-Sheet XLSX', () => {
     expect(sheetNames).toEqual([
       'Source_Data',
       'Comparison_Data',
+      'Clean_Reference',
       'GT_SUMMARY',
       'GT_MANAGE_COMPARE',
       'GT_INSPECT_ANOMALIES',
@@ -131,33 +132,19 @@ describe('Exporters — CSV, JSON, and Multi-Sheet XLSX', () => {
 });
 
 describe('AI Cost Governance & Offline Zero-API Compliance', () => {
-  it('enforces hard request and token ceilings and halts calls once exceeded', () => {
-    const gov = new QuotaGovernor(2, 1000);
-    expect(gov.checkCanProceed().allowed).toBe(true);
-
-    gov.recordUsage({
-      provider: 'openai',
-      model: 'gpt-4.1-mini',
-      promptTokens: 300,
-      completionTokens: 250,
-      totalTokens: 550,
-      scenarioName: 'Test 1',
+  it('reserves maximum usage before dispatch and blocks concurrent overcommit', () => {
+    const gov = new QuotaGovernor(4, 1000);
+    const settle = gov.reserve(500, 400);
+    expect(() => gov.reserve(100, 100)).toThrow(/Remaining quota/);
+    expect(() => gov.configure(500, 2000000, true)).toThrow(/active/);
+    settle({ provider: 'openai', model: 'mock', scenarioName: 'A' }, true,
+      { promptTokens: 300, completionTokens: 250, totalTokens: 550 }, true);
+    const finish = gov.reserve(200, 200);
+    finish({ provider: 'openai', model: 'mock', scenarioName: 'B' }, true, undefined, false);
+    expect(gov.getSnapshot()).toMatchObject({
+      requestCount: 4, totalTokens: 950, ceilingReached: true, allowAutoUpgrade: false,
     });
-    expect(gov.checkCanProceed().allowed).toBe(true);
-
-    gov.recordUsage({
-      provider: 'openai',
-      model: 'gpt-4.1-mini',
-      promptTokens: 300,
-      completionTokens: 250,
-      totalTokens: 550,
-      scenarioName: 'Test 2',
-    });
-
-    const blocked = gov.checkCanProceed();
-    expect(blocked.allowed).toBe(false);
-    expect(gov.getSnapshot().ceilingReached).toBe(true);
-    expect(gov.getSnapshot().allowAutoUpgrade).toBe(false);
+    expect(() => gov.reserve(1, 1)).toThrow(/Remaining quota/);
   });
 
   it('compiles scenarios in offline mode with 0 API calls and 0 tokens', async () => {

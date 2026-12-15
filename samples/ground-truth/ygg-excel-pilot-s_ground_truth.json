@@ -1,6 +1,5 @@
 {
   "schemaVersion": "simulated-universe/ground-truth/v1",
-  "generatedAt": "2026-12-15T02:27:40.475Z",
   "scenarioSpecification": {
     "id": "ygg-excel-pilot-s",
     "name": "YGG Excel Processor Pilot — Tier S — Smoke Suite (100 rows)",
@@ -420,7 +419,9 @@
           "mutatedValue": -129.68,
           "personaArchetype": "non_technical_user",
           "explanation": "Credit note refund reversing sale INV-000031 with negative quantity (-5) and amount (-129.68).",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 32,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00002",
@@ -434,7 +435,9 @@
           "mutatedValue": -1414.33,
           "personaArchetype": "standard_customer",
           "explanation": "Credit note refund reversing sale INV-000090 with negative quantity (-5) and amount (-1414.33).",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 91,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00003",
@@ -448,7 +451,9 @@
           "mutatedValue": -2253.76,
           "personaArchetype": "shop_owner",
           "explanation": "Credit note refund reversing sale INV-000047 with negative quantity (-8) and amount (-2253.76).",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 48,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00004",
@@ -462,7 +467,9 @@
           "mutatedValue": 19.995,
           "personaArchetype": "non_technical_user",
           "explanation": "Sub-cent unit price (19.995) producing 4-decimal line total (128.3679) to test rounding precision.",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 86,
+          "sheetColumn": 10
         },
         {
           "id": "ANM-00005",
@@ -476,7 +483,9 @@
           "mutatedValue": 0.335,
           "personaArchetype": "standard_customer",
           "explanation": "Sub-cent unit price (0.335) producing 4-decimal line total (3.2261) to test rounding precision.",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 85,
+          "sheetColumn": 10
         },
         {
           "id": "ANM-00006",
@@ -492,7 +501,9 @@
           "deltaAmount": 124.14,
           "personaArchetype": "erroneous_user",
           "explanation": "Balanced-total trap (+124.14): line_total altered from 2044.38 to 2168.52; offset by INV-000044 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 62,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00007",
@@ -508,7 +519,9 @@
           "deltaAmount": -124.14,
           "personaArchetype": "standard_customer",
           "explanation": "Balanced-total trap (-124.14): line_total altered from 797.1 to 672.96; offsets INV-000061 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 45,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00008",
@@ -524,7 +537,9 @@
           "deltaAmount": 49.73,
           "personaArchetype": "standard_customer",
           "explanation": "Balanced-total trap (+49.73): line_total altered from 248.58 to 298.31; offset by INV-000035 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 58,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00009",
@@ -540,7 +555,9 @@
           "deltaAmount": -49.73,
           "personaArchetype": "accountant",
           "explanation": "Balanced-total trap (-49.73): line_total altered from 36.77 to -12.96; offsets INV-000057 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 36,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00010",
@@ -555,7 +572,9 @@
           "deltaAmount": -53.05,
           "personaArchetype": "erroneous_user",
           "explanation": "Standalone arithmetic discrepancy: line_total changed from 643.99 to 590.94 (delta -53.05).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 25,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00011",
@@ -570,7 +589,9 @@
           "deltaAmount": 72.08,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: line_total changed from 1247.19 to 1319.27 (delta 72.08).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 99,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00012",
@@ -584,7 +605,9 @@
           "mutatedValue": null,
           "personaArchetype": "shop_owner",
           "explanation": "Required field \"transaction_date\" cleared to null.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 63,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00013",
@@ -598,7 +621,9 @@
           "mutatedValue": "",
           "personaArchetype": "standard_customer",
           "explanation": "Required field \"customer_id\" cleared to empty string.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 64,
+          "sheetColumn": 3
         },
         {
           "id": "ANM-00014",
@@ -612,7 +637,9 @@
           "mutatedValue": "03/03/2026",
           "personaArchetype": "standard_customer",
           "explanation": "Non-ISO date format \"03/03/2026\" injected in place of \"2026-03-03\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 98,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00015",
@@ -626,7 +653,9 @@
           "mutatedValue": "04-15-2026",
           "personaArchetype": "erroneous_user",
           "explanation": "Non-ISO date format \"04-15-2026\" injected in place of \"2026-04-15\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 50,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00016",
@@ -640,7 +669,9 @@
           "mutatedValue": "2026/04/23",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"2026/04/23\" injected in place of \"2026-04-23\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 39,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00017",
@@ -654,7 +685,9 @@
           "mutatedValue": "N/A",
           "personaArchetype": "accountant",
           "explanation": "Non-numeric string \"N/A\" injected into numeric column \"line_total\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 93,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00018",
@@ -668,7 +701,9 @@
           "mutatedValue": "2099-12-31",
           "personaArchetype": "standard_customer",
           "explanation": "Extreme future timestamp \"2099-12-31\" exceeding scenario horizon.",
-          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER"
+          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER",
+          "sheetRow": 68,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00019",
@@ -682,7 +717,9 @@
           "mutatedValue": "INV-000025",
           "personaArchetype": "standard_customer",
           "explanation": "Duplicate record injected at row 28: exact copy of INV-000025 (replaced INV-000029).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 30,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00020",
@@ -696,14 +733,16 @@
           "mutatedValue": "INV-000004",
           "personaArchetype": "standard_customer",
           "explanation": "Duplicate record injected at row 29: exact copy of INV-000004 (replaced INV-000030).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 31,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00021",
           "type": "row_column_swap",
           "severity": "critical",
           "dataset": "comparison",
-          "rowIndex": 81,
+          "rowIndex": 74,
           "recordId": "INV-000082",
           "column": "line_total",
           "originalValue": 502.56,
@@ -712,14 +751,17 @@
           "deltaAmount": 22.79,
           "personaArchetype": "non_technical_user",
           "explanation": "Comparison balanced-total drift (+22.79) on INV-000082, offset by INV-000028 (-22.79).",
-          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP",
+          "pairSheetRow": 16,
+          "sheetRow": 76,
+          "sheetColumn": 7
         },
         {
           "id": "ANM-00022",
           "type": "row_column_swap",
           "severity": "critical",
           "dataset": "comparison",
-          "rowIndex": 52,
+          "rowIndex": 45,
           "recordId": "INV-000053",
           "column": "line_total",
           "originalValue": 2859.48,
@@ -728,21 +770,202 @@
           "deltaAmount": 44.98,
           "personaArchetype": "accountant",
           "explanation": "Comparison balanced-total drift (+44.98) on INV-000053, offset by INV-000093 (-44.98).",
-          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP",
+          "pairSheetRow": 68,
+          "sheetRow": 47,
+          "sheetColumn": 7
         },
         {
           "id": "ANM-00023",
           "type": "row_column_swap",
           "severity": "medium",
           "dataset": "comparison",
-          "rowIndex": 0,
+          "rowIndex": -1,
           "recordId": "FILE_LEVEL",
           "column": "invoice_id",
           "originalValue": "invoice_id,transaction_date,customer_id,customer_name,persona_type,sku,product_name,category,quantity,unit_price,discount_amount,tax_amount,line_total,payment_method,status,currency",
           "mutatedValue": "unit_price,quantity,invoice_id,category,tax_amount,payment_method,line_total,persona_type,product_name,discount_amount,status,customer_id,sku,customer_name,currency,transaction_date",
-          "personaArchetype": "standard_customer",
+          "personaArchetype": "erroneous_user",
           "explanation": "Comparison file has shuffled row order and permuted column positions.",
           "expectedDetectionRule": "MANAGE_AND_COMPARE_SCHEMA_ALIGNMENT"
+        }
+      ],
+      "findings": [
+        {
+          "rowIndex": 23,
+          "sheetRow": 25,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "INV-000024"
+        },
+        {
+          "rowIndex": 28,
+          "sheetRow": 30,
+          "sheetColumn": 1,
+          "column": "invoice_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "INV-000025"
+        },
+        {
+          "rowIndex": 29,
+          "sheetRow": 31,
+          "sheetColumn": 1,
+          "column": "invoice_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "INV-000004"
+        },
+        {
+          "rowIndex": 30,
+          "sheetRow": 32,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "INV-000031"
+        },
+        {
+          "rowIndex": 34,
+          "sheetRow": 36,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "INV-000035"
+        },
+        {
+          "rowIndex": 37,
+          "sheetRow": 39,
+          "sheetColumn": 2,
+          "column": "transaction_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "INV-000038"
+        },
+        {
+          "rowIndex": 43,
+          "sheetRow": 45,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "INV-000044"
+        },
+        {
+          "rowIndex": 46,
+          "sheetRow": 48,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "INV-000047"
+        },
+        {
+          "rowIndex": 48,
+          "sheetRow": 50,
+          "sheetColumn": 2,
+          "column": "transaction_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "INV-000049"
+        },
+        {
+          "rowIndex": 56,
+          "sheetRow": 58,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "INV-000057"
+        },
+        {
+          "rowIndex": 60,
+          "sheetRow": 62,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "INV-000061"
+        },
+        {
+          "rowIndex": 61,
+          "sheetRow": 63,
+          "sheetColumn": 2,
+          "column": "transaction_date",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "INV-000062"
+        },
+        {
+          "rowIndex": 62,
+          "sheetRow": 64,
+          "sheetColumn": 3,
+          "column": "customer_id",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "INV-000063"
+        },
+        {
+          "rowIndex": 66,
+          "sheetRow": 68,
+          "sheetColumn": 2,
+          "column": "transaction_date",
+          "rule": "INSPECT_TEMPORAL_OUTLIER",
+          "recordId": "INV-000067"
+        },
+        {
+          "rowIndex": 83,
+          "sheetRow": 85,
+          "sheetColumn": 10,
+          "column": "unit_price",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "INV-000084"
+        },
+        {
+          "rowIndex": 83,
+          "sheetRow": 85,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "INV-000084"
+        },
+        {
+          "rowIndex": 84,
+          "sheetRow": 86,
+          "sheetColumn": 10,
+          "column": "unit_price",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "INV-000085"
+        },
+        {
+          "rowIndex": 84,
+          "sheetRow": 86,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "INV-000085"
+        },
+        {
+          "rowIndex": 89,
+          "sheetRow": 91,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "INV-000090"
+        },
+        {
+          "rowIndex": 91,
+          "sheetRow": 93,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "INV-000092"
+        },
+        {
+          "rowIndex": 96,
+          "sheetRow": 98,
+          "sheetColumn": 2,
+          "column": "transaction_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "INV-000097"
+        },
+        {
+          "rowIndex": 97,
+          "sheetRow": 99,
+          "sheetColumn": 13,
+          "column": "line_total",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "INV-000098"
         }
       ],
       "independentScannerDetectedCount": 20,
@@ -756,6 +979,7 @@
     },
     "compare": {
       "enabled": true,
+      "sourceBasis": "clean_reference",
       "sourceRowCount": 100,
       "comparisonRowCount": 100,
       "rowsReordered": true,
@@ -764,6 +988,7 @@
       "missingInComparisonCount": 1,
       "addedInComparisonCount": 1,
       "valueMismatchCount": 4,
+      "ambiguousKeyCount": 0,
       "sourceGrandTotalCents": 12397265,
       "comparisonGrandTotalCents": 12829224,
       "grandTotalDeltaCents": 431959,
@@ -776,6 +1001,9 @@
           "column": "line_total",
           "sourceValue": 193.03,
           "comparisonValue": 170.24,
+          "sourceSheetRow": 29,
+          "comparisonSheetRow": 16,
+          "comparisonSheetColumn": 7,
           "numericDelta": -22.79,
           "isBalancedPairTrap": true
         },
@@ -785,14 +1013,16 @@
           "column": "line_total",
           "sourceValue": 2859.48,
           "comparisonValue": 2904.46,
+          "sourceSheetRow": 54,
+          "comparisonSheetRow": 47,
+          "comparisonSheetColumn": 7,
           "numericDelta": 44.98,
           "isBalancedPairTrap": true
         },
         {
           "recordId": "INV-000080",
           "status": "missing_in_comparison",
-          "column": "line_total",
-          "sourceValue": 472.73
+          "sourceSheetRow": 81
         },
         {
           "recordId": "INV-000082",
@@ -800,6 +1030,9 @@
           "column": "line_total",
           "sourceValue": 502.56,
           "comparisonValue": 525.35,
+          "sourceSheetRow": 83,
+          "comparisonSheetRow": 76,
+          "comparisonSheetColumn": 7,
           "numericDelta": 22.79,
           "isBalancedPairTrap": true
         },
@@ -809,12 +1042,16 @@
           "column": "line_total",
           "sourceValue": 717.95,
           "comparisonValue": 672.97,
+          "sourceSheetRow": 94,
+          "comparisonSheetRow": 68,
+          "comparisonSheetColumn": 7,
           "numericDelta": -44.98,
           "isBalancedPairTrap": true
         },
         {
           "recordId": "EXTRA-00001",
           "status": "added_in_comparison",
+          "comparisonSheetRow": 13,
           "column": "line_total",
           "comparisonValue": 4792.32
         }
@@ -828,7 +1065,7 @@
       "emittedGrossTotal": 115110.63,
       "emittedNetTotal": 111299.9,
       "emittedDiscountTotal": 2082.71,
-      "emittedTaxTotal": 7280.1,
+      "emittedTaxTotal": 7287.99,
       "refundCount": 3,
       "refundTotal": 3797.77,
       "invalidNumericRowCount": 1,
