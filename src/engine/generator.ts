@@ -216,9 +216,13 @@ export function generateSyntheticData(spec: ScenarioSpecification): GeneratedRaw
   const schema = DOMAIN_SCHEMAS[spec.domain];
   const columns = schema.columns.slice();
 
-  const personas = buildPersonaCohort(spec.personas, rng);
+  const selectedPersona = spec.personas.find((weight) => weight.archetype === spec.personaFilter);
+  const cohortWeights = spec.personaFilter
+    ? [{ ...selectedPersona, archetype: spec.personaFilter, weight: 1 }]
+    : spec.personas;
+  const personas = buildPersonaCohort(cohortWeights, rng);
   const personaWeights = personas.map((p) => {
-    const match = spec.personas.find((w) => w.archetype === p.archetype);
+    const match = cohortWeights.find((w) => w.archetype === p.archetype);
     return match ? match.weight : 0.2;
   });
 

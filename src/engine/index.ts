@@ -117,6 +117,9 @@ export function sanitizeScenarioSpec(input: Partial<ScenarioSpecification>): Sce
           : '2026-12-31',
     },
     personas: finalPersonas,
+    ...(input.personaFilter && VALID_PERSONAS.includes(input.personaFilter)
+      ? { personaFilter: input.personaFilter }
+      : {}),
     anomalies,
     comparison: {
       enabled: input.comparison?.enabled ?? true,

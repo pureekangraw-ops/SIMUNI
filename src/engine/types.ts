@@ -59,6 +59,7 @@ export interface ScenarioSpecification {
     end: string; // YYYY-MM-DD
   };
   personas: PersonaWeight[];
+  personaFilter?: PersonaArchetype;
   anomalies: AnomalyRule[];
   comparison: ComparisonConfig;
   designedBy: 'preset' | 'openai' | 'gemini' | 'custom';

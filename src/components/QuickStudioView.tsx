@@ -15,13 +15,14 @@ import {
   Shuffle,
   Sparkles,
 } from 'lucide-react';
-import { BUILTIN_PRESETS, createYggBenchmarkSpec, runSimulation } from '../engine/index.ts';
+import { BUILTIN_PRESETS, createYggBenchmarkSpec, PERSONA_DEFINITIONS, runSimulation } from '../engine/index.ts';
 import {
+  serializeDatasetJson,
   serializeGroundTruthBundle,
   serializeToCsv,
   triggerBrowserDownload,
 } from '../engine/exporters.ts';
-import type { DomainType, ScenarioSpecification, SimulationResult } from '../engine/types.ts';
+import type { DomainType, PersonaArchetype, ScenarioSpecification, SimulationResult } from '../engine/types.ts';
 import { UI_COPY, type UiLang } from '../i18n/labels.ts';
 import type { AiProviderStatus, WorkspaceTab } from '../types/ui.ts';
 
@@ -331,7 +332,7 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
             </button>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div>
               <label htmlFor="studio-domain" className="block text-xs font-medium text-slate-700 mb-1.5">
                 {t.domain}
@@ -348,6 +349,26 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
                 <option value="accounting">{t.domains.accounting}</option>
                 <option value="inventory">{t.domains.inventory}</option>
                 <option value="customers">{t.domains.customers}</option>
+              </select>
+            </div>
+
+            <div>
+              <label htmlFor="studio-persona" className="block text-xs font-medium text-slate-700 mb-1.5">
+                {t.persona}
+              </label>
+              <select
+                id="studio-persona"
+                value={result.spec.personaFilter ?? ''}
+                onChange={(event) => onSelectSpec({
+                  ...result.spec,
+                  personaFilter: (event.target.value || undefined) as PersonaArchetype | undefined,
+                })}
+                className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
+              >
+                <option value="">{t.personaMix}</option>
+                {Object.entries(PERSONA_DEFINITIONS).map(([archetype, definition]) => (
+                  <option key={archetype} value={archetype}>{definition.label}</option>
+                ))}
               </select>
             </div>
 
@@ -523,6 +544,19 @@ export const QuickStudioView: React.FC<QuickStudioViewProps> = ({
             >
               <FileText className="w-3.5 h-3.5" />
               {t.downloadCompareCsv}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => triggerBrowserDownload(
+                `${safeSlug}_source.json`,
+                serializeDatasetJson(result.columns, result.rows, { scenarioId: result.spec.id, seed: result.spec.seed }),
+                'application/json;charset=utf-8'
+              )}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 rounded-lg transition-colors whitespace-nowrap shrink-0"
+            >
+              <FileJson className="w-3.5 h-3.5" />
+              {t.downloadSourceJson}
             </button>
 
             <button
