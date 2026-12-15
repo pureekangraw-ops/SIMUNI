@@ -44,7 +44,12 @@ async function main() {
       'utf-8'
     );
 
-    if (res.comparisonRows.length > 0) {
+    if (res.spec.comparison.enabled) {
+      fs.writeFileSync(
+        path.join(datasetsDir, `${spec.id}_clean_reference.csv`),
+        serializeToCsv(res.columns, res.cleanReferenceRows),
+        'utf-8'
+      );
       fs.writeFileSync(
         path.join(datasetsDir, `${spec.id}_comparison.csv`),
         serializeToCsv(res.comparisonColumns, res.comparisonRows),

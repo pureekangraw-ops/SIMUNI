@@ -117,6 +117,9 @@ export function sanitizeScenarioSpec(input: Partial<ScenarioSpecification>): Sce
           : '2026-12-31',
     },
     personas: finalPersonas,
+    ...(input.personaFilter && VALID_PERSONAS.includes(input.personaFilter)
+      ? { personaFilter: input.personaFilter }
+      : {}),
     anomalies,
     comparison: {
       enabled: input.comparison?.enabled ?? true,
@@ -158,6 +161,7 @@ export function runSimulation(rawSpec: ScenarioSpecification): SimulationResult 
     spec,
     columns: bundle.columns,
     rows: bundle.sourceRows,
+    cleanReferenceRows: bundle.cleanRows,
     comparisonColumns: bundle.comparisonColumns,
     comparisonRows: bundle.comparisonRows,
     personas: bundle.personas,

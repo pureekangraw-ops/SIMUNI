@@ -48,7 +48,6 @@ export function serializeGroundTruthBundle(result: SimulationResult): string {
   return JSON.stringify(
     {
       schemaVersion: 'simulated-universe/ground-truth/v1',
-      generatedAt: new Date().toISOString(),
       scenarioSpecification: result.spec,
       personas: result.personas,
       groundTruth: result.groundTruth,

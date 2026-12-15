@@ -373,7 +373,7 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
             <table className="w-full text-left border-collapse text-xs">
               <thead>
                 <tr className="bg-slate-50 border-b border-slate-200 text-slate-500">
-                  <th className="py-2.5 px-4 font-mono">Row</th>
+                  <th className="py-2.5 px-4 font-mono">{lang === 'th' ? 'ชีต · แถว / คอลัมน์' : 'Sheet · Row / Column'}</th>
                   <th className="py-2.5 px-3 font-mono">Record ID</th>
                   <th className="py-2.5 px-3">{lang === 'th' ? 'ประเภทความผิดปกติ' : 'Fault Type'}</th>
                   <th className="py-2.5 px-3 font-mono">{lang === 'th' ? 'คอลัมน์' : 'Column'}</th>
@@ -387,7 +387,7 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
                   .slice(safePage * PAGE_SIZE, (safePage + 1) * PAGE_SIZE)
                   .map((a) => (
                     <tr key={a.id} className="hover:bg-slate-50">
-                      <td className="py-2.5 px-4 font-mono tabular-nums text-slate-500">{a.rowIndex}</td>
+                      <td className="py-2.5 px-4 font-mono tabular-nums text-slate-500">{a.sheetRow ? `${a.dataset === 'source' ? 'Source' : 'B'} · ${a.sheetRow} / ${a.sheetColumn}` : '—'}</td>
                       <td className="py-2.5 px-3 font-mono font-medium text-slate-900 whitespace-nowrap">
                         {a.recordId}
                       </td>

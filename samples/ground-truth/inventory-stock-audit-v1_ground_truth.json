@@ -1,6 +1,5 @@
 {
   "schemaVersion": "simulated-universe/ground-truth/v1",
-  "generatedAt": "2026-12-15T02:27:40.696Z",
   "scenarioSpecification": {
     "id": "inventory-stock-audit-v1",
     "name": "Multi-Warehouse Inventory & Stock Audit",
@@ -408,7 +407,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "accountant",
           "explanation": "Supplier return / stock credit on STK-000094 adjusting closing value to 6573.52.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 95,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00002",
@@ -422,7 +423,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "shop_owner",
           "explanation": "Supplier return / stock credit on STK-000064 adjusting closing value to 13982.64.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 65,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00003",
@@ -432,11 +435,13 @@
           "rowIndex": 144,
           "recordId": "STK-000145",
           "column": "status",
-          "originalValue": "in_stock",
+          "originalValue": "low_stock",
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "erroneous_user",
           "explanation": "Supplier return / stock credit on STK-000145 adjusting closing value to 117.37.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 146,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00004",
@@ -450,7 +455,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "non_technical_user",
           "explanation": "Supplier return / stock credit on STK-000090 adjusting closing value to 76246.8.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 91,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00005",
@@ -464,7 +471,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "shop_owner",
           "explanation": "Supplier return / stock credit on STK-000151 adjusting closing value to 2742.19.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 152,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00006",
@@ -478,7 +487,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "non_technical_user",
           "explanation": "Supplier return / stock credit on STK-000226 adjusting closing value to 4880.7.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 227,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00007",
@@ -492,7 +503,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "non_technical_user",
           "explanation": "Supplier return / stock credit on STK-000297 adjusting closing value to 30096.81.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 298,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00008",
@@ -506,7 +519,9 @@
           "mutatedValue": "returned_to_vendor",
           "personaArchetype": "non_technical_user",
           "explanation": "Supplier return / stock credit on STK-000328 adjusting closing value to 3061.28.",
-          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING",
+          "sheetRow": 329,
+          "sheetColumn": 15
         },
         {
           "id": "ANM-00009",
@@ -520,7 +535,9 @@
           "mutatedValue": 19.995,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (19.995) producing 4-decimal stock valuation (1539.615).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 262,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00010",
@@ -534,7 +551,9 @@
           "mutatedValue": 0.335,
           "personaArchetype": "non_technical_user",
           "explanation": "Fractional unit cost (0.335) producing 4-decimal stock valuation (47.905).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 12,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00011",
@@ -548,7 +567,9 @@
           "mutatedValue": 12.125,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (12.125) producing 4-decimal stock valuation (485).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 160,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00012",
@@ -562,7 +583,9 @@
           "mutatedValue": 100.005,
           "personaArchetype": "non_technical_user",
           "explanation": "Fractional unit cost (100.005) producing 4-decimal stock valuation (14500.725).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 80,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00013",
@@ -576,7 +599,9 @@
           "mutatedValue": 14.285,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (14.285) producing 4-decimal stock valuation (3456.97).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 143,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00014",
@@ -590,7 +615,9 @@
           "mutatedValue": 47.665,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (47.665) producing 4-decimal stock valuation (14442.495).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 104,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00015",
@@ -604,7 +631,9 @@
           "mutatedValue": 19.995,
           "personaArchetype": "non_technical_user",
           "explanation": "Fractional unit cost (19.995) producing 4-decimal stock valuation (59.985).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 389,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00016",
@@ -618,7 +647,9 @@
           "mutatedValue": 0.335,
           "personaArchetype": "non_technical_user",
           "explanation": "Fractional unit cost (0.335) producing 4-decimal stock valuation (87.435).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 299,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00017",
@@ -632,7 +663,9 @@
           "mutatedValue": 12.125,
           "personaArchetype": "non_technical_user",
           "explanation": "Fractional unit cost (12.125) producing 4-decimal stock valuation (2109.75).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 391,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00018",
@@ -646,7 +679,9 @@
           "mutatedValue": 100.005,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (100.005) producing 4-decimal stock valuation (4100.205).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 323,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00019",
@@ -660,7 +695,9 @@
           "mutatedValue": 14.285,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (14.285) producing 4-decimal stock valuation (1128.515).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 58,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00020",
@@ -674,7 +711,9 @@
           "mutatedValue": 47.665,
           "personaArchetype": "shop_owner",
           "explanation": "Fractional unit cost (47.665) producing 4-decimal stock valuation (18923.005).",
-          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "sheetRow": 162,
+          "sheetColumn": 12
         },
         {
           "id": "ANM-00021",
@@ -690,7 +729,9 @@
           "deltaAmount": 62.85,
           "personaArchetype": "accountant",
           "explanation": "Balanced-total trap (+62.85): stock_value altered from 47175.46 to 47238.31; offset by STK-000186 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 6,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00022",
@@ -706,7 +747,9 @@
           "deltaAmount": -62.85,
           "personaArchetype": "non_technical_user",
           "explanation": "Balanced-total trap (-62.85): stock_value altered from 12632.4 to 12569.55; offsets STK-000005 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 187,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00023",
@@ -722,7 +765,9 @@
           "deltaAmount": 144.69,
           "personaArchetype": "shop_owner",
           "explanation": "Balanced-total trap (+144.69): stock_value altered from 24311.28 to 24455.97; offset by STK-000266 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 53,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00024",
@@ -738,7 +783,9 @@
           "deltaAmount": -144.69,
           "personaArchetype": "shop_owner",
           "explanation": "Balanced-total trap (-144.69): stock_value altered from 3473.04 to 3328.35; offsets STK-000052 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 267,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00025",
@@ -754,7 +801,9 @@
           "deltaAmount": 51.11,
           "personaArchetype": "non_technical_user",
           "explanation": "Balanced-total trap (+51.11): stock_value altered from 16651.8 to 16702.91; offset by STK-000026 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 276,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00026",
@@ -770,7 +819,9 @@
           "deltaAmount": -51.11,
           "personaArchetype": "erroneous_user",
           "explanation": "Balanced-total trap (-51.11): stock_value altered from 34739.1 to 34687.99; offsets STK-000275 so column grand total remains unchanged.",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 27,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00027",
@@ -785,7 +836,9 @@
           "deltaAmount": 48.82,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 29667 to 29715.82 (delta 48.82).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 66,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00028",
@@ -800,7 +853,9 @@
           "deltaAmount": 51.07,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 3787.85 to 3838.92 (delta 51.07).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 378,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00029",
@@ -815,7 +870,9 @@
           "deltaAmount": -43.45,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 11434.08 to 11390.63 (delta -43.45).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 321,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00030",
@@ -830,7 +887,9 @@
           "deltaAmount": -11.62,
           "personaArchetype": "erroneous_user",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 1440.45 to 1428.83 (delta -11.62).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 136,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00031",
@@ -845,7 +904,9 @@
           "deltaAmount": -9.2,
           "personaArchetype": "non_technical_user",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 5454.9 to 5445.7 (delta -9.2).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 192,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00032",
@@ -860,7 +921,9 @@
           "deltaAmount": -22.61,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 14878.08 to 14855.47 (delta -22.61).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 48,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00033",
@@ -875,7 +938,9 @@
           "deltaAmount": -35.41,
           "personaArchetype": "non_technical_user",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 32184.45 to 32149.04 (delta -35.41).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 393,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00034",
@@ -890,7 +955,9 @@
           "deltaAmount": 35.89,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 554.84 to 590.73 (delta 35.89).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 251,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00035",
@@ -905,7 +972,9 @@
           "deltaAmount": -86.92,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 29954.1 to 29867.18 (delta -86.92).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 145,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00036",
@@ -920,7 +989,9 @@
           "deltaAmount": 52.21,
           "personaArchetype": "shop_owner",
           "explanation": "Standalone arithmetic discrepancy: stock_value changed from 4880.7 to 4932.91 (delta 52.21).",
-          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "sheetRow": 387,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00037",
@@ -934,7 +1005,9 @@
           "mutatedValue": null,
           "personaArchetype": "non_technical_user",
           "explanation": "Required field \"counted_date\" cleared to null.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 25,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00038",
@@ -948,7 +1021,9 @@
           "mutatedValue": "",
           "personaArchetype": "shop_owner",
           "explanation": "Required field \"sku\" cleared to empty string.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 304,
+          "sheetColumn": 3
         },
         {
           "id": "ANM-00039",
@@ -962,7 +1037,9 @@
           "mutatedValue": null,
           "personaArchetype": "shop_owner",
           "explanation": "Required field \"stock_value\" cleared to null.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 269,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00040",
@@ -976,7 +1053,9 @@
           "mutatedValue": "",
           "personaArchetype": "shop_owner",
           "explanation": "Required field \"counted_date\" cleared to empty string.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 35,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00041",
@@ -990,7 +1069,9 @@
           "mutatedValue": null,
           "personaArchetype": "erroneous_user",
           "explanation": "Required field \"sku\" cleared to null.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 354,
+          "sheetColumn": 3
         },
         {
           "id": "ANM-00042",
@@ -1004,7 +1085,9 @@
           "mutatedValue": "",
           "personaArchetype": "shop_owner",
           "explanation": "Required field \"stock_value\" cleared to empty string.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 383,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00043",
@@ -1018,7 +1101,9 @@
           "mutatedValue": null,
           "personaArchetype": "non_technical_user",
           "explanation": "Required field \"counted_date\" cleared to null.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 175,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00044",
@@ -1032,7 +1117,9 @@
           "mutatedValue": "",
           "personaArchetype": "non_technical_user",
           "explanation": "Required field \"sku\" cleared to empty string.",
-          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "sheetRow": 372,
+          "sheetColumn": 3
         },
         {
           "id": "ANM-00045",
@@ -1046,7 +1133,9 @@
           "mutatedValue": "29/07/2026",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"29/07/2026\" injected in place of \"2026-07-29\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 172,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00046",
@@ -1060,7 +1149,9 @@
           "mutatedValue": "08-07-2026",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"08-07-2026\" injected in place of \"2026-08-07\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 238,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00047",
@@ -1074,7 +1165,9 @@
           "mutatedValue": "2026/10/06",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"2026/10/06\" injected in place of \"2026-10-06\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 111,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00048",
@@ -1088,7 +1181,9 @@
           "mutatedValue": "11 Dec 2026",
           "personaArchetype": "shop_owner",
           "explanation": "Non-ISO date format \"11 Dec 2026\" injected in place of \"2026-12-11\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 317,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00049",
@@ -1102,7 +1197,9 @@
           "mutatedValue": "29/10/2026",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"29/10/2026\" injected in place of \"2026-10-29\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 54,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00050",
@@ -1116,7 +1213,9 @@
           "mutatedValue": "08-06-2026",
           "personaArchetype": "shop_owner",
           "explanation": "Non-ISO date format \"08-06-2026\" injected in place of \"2026-08-06\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 270,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00051",
@@ -1130,7 +1229,9 @@
           "mutatedValue": "2026/11/13",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"2026/11/13\" injected in place of \"2026-11-13\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 183,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00052",
@@ -1144,7 +1245,9 @@
           "mutatedValue": "1 Nov 2026",
           "personaArchetype": "accountant",
           "explanation": "Non-ISO date format \"1 Nov 2026\" injected in place of \"2026-11-01\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 212,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00053",
@@ -1158,7 +1261,9 @@
           "mutatedValue": "01/12/2026",
           "personaArchetype": "erroneous_user",
           "explanation": "Non-ISO date format \"01/12/2026\" injected in place of \"2026-12-01\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 333,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00054",
@@ -1172,7 +1277,9 @@
           "mutatedValue": "06-07-2026",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"06-07-2026\" injected in place of \"2026-06-07\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 228,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00055",
@@ -1186,7 +1293,9 @@
           "mutatedValue": "2026/09/17",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"2026/09/17\" injected in place of \"2026-09-17\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 370,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00056",
@@ -1200,7 +1309,9 @@
           "mutatedValue": "6 Oct 2026",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-ISO date format \"6 Oct 2026\" injected in place of \"2026-10-06\".",
-          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "sheetRow": 98,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00057",
@@ -1214,7 +1325,9 @@
           "mutatedValue": "N/A",
           "personaArchetype": "shop_owner",
           "explanation": "Non-numeric string \"N/A\" injected into numeric column \"stock_value\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 142,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00058",
@@ -1228,7 +1341,9 @@
           "mutatedValue": "TBD",
           "personaArchetype": "shop_owner",
           "explanation": "Non-numeric string \"TBD\" injected into numeric column \"stock_value\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 15,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00059",
@@ -1242,7 +1357,9 @@
           "mutatedValue": "ERR_REF",
           "personaArchetype": "non_technical_user",
           "explanation": "Non-numeric string \"ERR_REF\" injected into numeric column \"stock_value\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 242,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00060",
@@ -1256,7 +1373,9 @@
           "mutatedValue": "1,250.00 THB",
           "personaArchetype": "shop_owner",
           "explanation": "Non-numeric string \"1,250.00 THB\" injected into numeric column \"stock_value\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 217,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00061",
@@ -1270,7 +1389,9 @@
           "mutatedValue": "$499.95",
           "personaArchetype": "erroneous_user",
           "explanation": "Non-numeric string \"$499.95\" injected into numeric column \"stock_value\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 3,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00062",
@@ -1284,7 +1405,9 @@
           "mutatedValue": "N/A",
           "personaArchetype": "shop_owner",
           "explanation": "Non-numeric string \"N/A\" injected into numeric column \"stock_value\".",
-          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "sheetRow": 261,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00063",
@@ -1298,7 +1421,9 @@
           "mutatedValue": "2099-12-31",
           "personaArchetype": "shop_owner",
           "explanation": "Extreme future timestamp \"2099-12-31\" exceeding scenario horizon.",
-          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER"
+          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER",
+          "sheetRow": 168,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00064",
@@ -1312,7 +1437,9 @@
           "mutatedValue": "  WH-BKK-01  ",
           "personaArchetype": "shop_owner",
           "explanation": "Hidden leading/trailing and non-breaking spaces injected into \"warehouse_code\" causing grouping splits.",
-          "expectedDetectionRule": "MANAGE_WHITESPACE_HYGIENE"
+          "expectedDetectionRule": "MANAGE_WHITESPACE_HYGIENE",
+          "sheetRow": 74,
+          "sheetColumn": 5
         },
         {
           "id": "ANM-00065",
@@ -1326,7 +1453,9 @@
           "mutatedValue": 0,
           "personaArchetype": "non_technical_user",
           "explanation": "Zero-value transaction (STK-000310) testing divide-by-zero and empty-order edge handling.",
-          "expectedDetectionRule": "INSPECT_ZERO_VALUE_RECORD"
+          "expectedDetectionRule": "INSPECT_ZERO_VALUE_RECORD",
+          "sheetRow": 311,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00066",
@@ -1340,7 +1469,9 @@
           "mutatedValue": "2099-12-31",
           "personaArchetype": "shop_owner",
           "explanation": "Extreme future timestamp \"2099-12-31\" exceeding scenario horizon.",
-          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER"
+          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER",
+          "sheetRow": 174,
+          "sheetColumn": 2
         },
         {
           "id": "ANM-00067",
@@ -1354,7 +1485,9 @@
           "mutatedValue": "  WH-TYO-04  ",
           "personaArchetype": "shop_owner",
           "explanation": "Hidden leading/trailing and non-breaking spaces injected into \"warehouse_code\" causing grouping splits.",
-          "expectedDetectionRule": "MANAGE_WHITESPACE_HYGIENE"
+          "expectedDetectionRule": "MANAGE_WHITESPACE_HYGIENE",
+          "sheetRow": 344,
+          "sheetColumn": 5
         },
         {
           "id": "ANM-00068",
@@ -1368,7 +1501,9 @@
           "mutatedValue": 0,
           "personaArchetype": "accountant",
           "explanation": "Zero-value transaction (STK-000358) testing divide-by-zero and empty-order edge handling.",
-          "expectedDetectionRule": "INSPECT_ZERO_VALUE_RECORD"
+          "expectedDetectionRule": "INSPECT_ZERO_VALUE_RECORD",
+          "sheetRow": 359,
+          "sheetColumn": 13
         },
         {
           "id": "ANM-00069",
@@ -1382,7 +1517,9 @@
           "mutatedValue": "STK-000061",
           "personaArchetype": "non_technical_user",
           "explanation": "Duplicate record injected at row 343: exact copy of STK-000061 (replaced STK-000344).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 345,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00070",
@@ -1396,7 +1533,9 @@
           "mutatedValue": "STK-000050",
           "personaArchetype": "shop_owner",
           "explanation": "Duplicate record injected at row 100: exact copy of STK-000050 (replaced STK-000101).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 102,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00071",
@@ -1410,7 +1549,9 @@
           "mutatedValue": "STK-000037",
           "personaArchetype": "non_technical_user",
           "explanation": "Duplicate record injected at row 50: exact copy of STK-000037 (replaced STK-000051).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 52,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00072",
@@ -1424,7 +1565,9 @@
           "mutatedValue": "STK-000001",
           "personaArchetype": "shop_owner",
           "explanation": "Duplicate record injected at row 154: exact copy of STK-000001 (replaced STK-000155).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 156,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00073",
@@ -1438,7 +1581,9 @@
           "mutatedValue": "STK-000064",
           "personaArchetype": "erroneous_user",
           "explanation": "Duplicate record injected at row 303: exact copy of STK-000064 (replaced STK-000304).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 305,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00074",
@@ -1452,7 +1597,9 @@
           "mutatedValue": "STK-000212",
           "personaArchetype": "non_technical_user",
           "explanation": "Duplicate record injected at row 228: exact copy of STK-000212 (replaced STK-000229).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 230,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00075",
@@ -1466,7 +1613,9 @@
           "mutatedValue": "STK-000189",
           "personaArchetype": "erroneous_user",
           "explanation": "Duplicate record injected at row 247: exact copy of STK-000189 (replaced STK-000248).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 249,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00076",
@@ -1480,14 +1629,16 @@
           "mutatedValue": "STK-000160",
           "personaArchetype": "non_technical_user",
           "explanation": "Duplicate record injected at row 397: exact copy of STK-000160 (replaced STK-000398).",
-          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "sheetRow": 399,
+          "sheetColumn": 1
         },
         {
           "id": "ANM-00077",
           "type": "row_column_swap",
           "severity": "critical",
           "dataset": "comparison",
-          "rowIndex": 273,
+          "rowIndex": 233,
           "recordId": "STK-000274",
           "column": "stock_value",
           "originalValue": 19391.14,
@@ -1496,14 +1647,17 @@
           "deltaAmount": 2.78,
           "personaArchetype": "shop_owner",
           "explanation": "Comparison balanced-total drift (+2.78) on STK-000274, offset by STK-000110 (-2.78).",
-          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP",
+          "pairSheetRow": 358,
+          "sheetRow": 235,
+          "sheetColumn": 4
         },
         {
           "id": "ANM-00078",
           "type": "row_column_swap",
           "severity": "critical",
           "dataset": "comparison",
-          "rowIndex": 69,
+          "rowIndex": 24,
           "recordId": "STK-000070",
           "column": "stock_value",
           "originalValue": 37758,
@@ -1512,14 +1666,17 @@
           "deltaAmount": 79.45,
           "personaArchetype": "non_technical_user",
           "explanation": "Comparison balanced-total drift (+79.45) on STK-000070, offset by STK-000099 (-79.45).",
-          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP",
+          "pairSheetRow": 291,
+          "sheetRow": 26,
+          "sheetColumn": 4
         },
         {
           "id": "ANM-00079",
           "type": "row_column_swap",
           "severity": "critical",
           "dataset": "comparison",
-          "rowIndex": 108,
+          "rowIndex": 156,
           "recordId": "STK-000109",
           "column": "stock_value",
           "originalValue": 23913.12,
@@ -1528,21 +1685,746 @@
           "deltaAmount": 73.99,
           "personaArchetype": "shop_owner",
           "explanation": "Comparison balanced-total drift (+73.99) on STK-000109, offset by STK-000082 (-73.99).",
-          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP",
+          "pairSheetRow": 101,
+          "sheetRow": 158,
+          "sheetColumn": 4
         },
         {
           "id": "ANM-00080",
           "type": "row_column_swap",
           "severity": "medium",
           "dataset": "comparison",
-          "rowIndex": 0,
+          "rowIndex": -1,
           "recordId": "FILE_LEVEL",
           "column": "ledger_id",
           "originalValue": "ledger_id,counted_date,sku,product_name,warehouse_code,category,opening_qty,received_qty,sold_qty,adjustment_qty,closing_qty,unit_cost,stock_value,persona_type,status",
           "mutatedValue": "warehouse_code,status,ledger_id,stock_value,counted_date,adjustment_qty,product_name,received_qty,sold_qty,persona_type,category,closing_qty,opening_qty,unit_cost,sku",
-          "personaArchetype": "shop_owner",
+          "personaArchetype": "erroneous_user",
           "explanation": "Comparison file has shuffled row order and permuted column positions.",
           "expectedDetectionRule": "MANAGE_AND_COMPARE_SCHEMA_ALIGNMENT"
+        }
+      ],
+      "findings": [
+        {
+          "rowIndex": 1,
+          "sheetRow": 3,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "STK-000002"
+        },
+        {
+          "rowIndex": 4,
+          "sheetRow": 6,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000005"
+        },
+        {
+          "rowIndex": 10,
+          "sheetRow": 12,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000011"
+        },
+        {
+          "rowIndex": 10,
+          "sheetRow": 12,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000011"
+        },
+        {
+          "rowIndex": 13,
+          "sheetRow": 15,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "STK-000014"
+        },
+        {
+          "rowIndex": 23,
+          "sheetRow": 25,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000024"
+        },
+        {
+          "rowIndex": 25,
+          "sheetRow": 27,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000026"
+        },
+        {
+          "rowIndex": 33,
+          "sheetRow": 35,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000034"
+        },
+        {
+          "rowIndex": 46,
+          "sheetRow": 48,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000047"
+        },
+        {
+          "rowIndex": 50,
+          "sheetRow": 52,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000037"
+        },
+        {
+          "rowIndex": 51,
+          "sheetRow": 53,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000052"
+        },
+        {
+          "rowIndex": 52,
+          "sheetRow": 54,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000053"
+        },
+        {
+          "rowIndex": 56,
+          "sheetRow": 58,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000057"
+        },
+        {
+          "rowIndex": 56,
+          "sheetRow": 58,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000057"
+        },
+        {
+          "rowIndex": 63,
+          "sheetRow": 65,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000064"
+        },
+        {
+          "rowIndex": 64,
+          "sheetRow": 66,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000065"
+        },
+        {
+          "rowIndex": 72,
+          "sheetRow": 74,
+          "sheetColumn": 5,
+          "column": "warehouse_code",
+          "rule": "MANAGE_WHITESPACE_HYGIENE",
+          "recordId": "STK-000073"
+        },
+        {
+          "rowIndex": 78,
+          "sheetRow": 80,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000079"
+        },
+        {
+          "rowIndex": 78,
+          "sheetRow": 80,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000079"
+        },
+        {
+          "rowIndex": 89,
+          "sheetRow": 91,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000090"
+        },
+        {
+          "rowIndex": 93,
+          "sheetRow": 95,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000094"
+        },
+        {
+          "rowIndex": 96,
+          "sheetRow": 98,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000097"
+        },
+        {
+          "rowIndex": 100,
+          "sheetRow": 102,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000050"
+        },
+        {
+          "rowIndex": 102,
+          "sheetRow": 104,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000103"
+        },
+        {
+          "rowIndex": 102,
+          "sheetRow": 104,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000103"
+        },
+        {
+          "rowIndex": 109,
+          "sheetRow": 111,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000110"
+        },
+        {
+          "rowIndex": 134,
+          "sheetRow": 136,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000135"
+        },
+        {
+          "rowIndex": 140,
+          "sheetRow": 142,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "STK-000141"
+        },
+        {
+          "rowIndex": 141,
+          "sheetRow": 143,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000142"
+        },
+        {
+          "rowIndex": 143,
+          "sheetRow": 145,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000144"
+        },
+        {
+          "rowIndex": 144,
+          "sheetRow": 146,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000145"
+        },
+        {
+          "rowIndex": 150,
+          "sheetRow": 152,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000151"
+        },
+        {
+          "rowIndex": 154,
+          "sheetRow": 156,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000001"
+        },
+        {
+          "rowIndex": 158,
+          "sheetRow": 160,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000159"
+        },
+        {
+          "rowIndex": 160,
+          "sheetRow": 162,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000161"
+        },
+        {
+          "rowIndex": 160,
+          "sheetRow": 162,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000161"
+        },
+        {
+          "rowIndex": 166,
+          "sheetRow": 168,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "INSPECT_TEMPORAL_OUTLIER",
+          "recordId": "STK-000167"
+        },
+        {
+          "rowIndex": 170,
+          "sheetRow": 172,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000171"
+        },
+        {
+          "rowIndex": 172,
+          "sheetRow": 174,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "INSPECT_TEMPORAL_OUTLIER",
+          "recordId": "STK-000173"
+        },
+        {
+          "rowIndex": 173,
+          "sheetRow": 175,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000174"
+        },
+        {
+          "rowIndex": 181,
+          "sheetRow": 183,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000182"
+        },
+        {
+          "rowIndex": 185,
+          "sheetRow": 187,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000186"
+        },
+        {
+          "rowIndex": 190,
+          "sheetRow": 192,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000191"
+        },
+        {
+          "rowIndex": 210,
+          "sheetRow": 212,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000211"
+        },
+        {
+          "rowIndex": 215,
+          "sheetRow": 217,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "STK-000216"
+        },
+        {
+          "rowIndex": 225,
+          "sheetRow": 227,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000226"
+        },
+        {
+          "rowIndex": 226,
+          "sheetRow": 228,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000227"
+        },
+        {
+          "rowIndex": 228,
+          "sheetRow": 230,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000212"
+        },
+        {
+          "rowIndex": 236,
+          "sheetRow": 238,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000237"
+        },
+        {
+          "rowIndex": 240,
+          "sheetRow": 242,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "STK-000241"
+        },
+        {
+          "rowIndex": 247,
+          "sheetRow": 249,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000189"
+        },
+        {
+          "rowIndex": 249,
+          "sheetRow": 251,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000250"
+        },
+        {
+          "rowIndex": 259,
+          "sheetRow": 261,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_NUMERIC_TYPE_VIOLATION",
+          "recordId": "STK-000260"
+        },
+        {
+          "rowIndex": 260,
+          "sheetRow": 262,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000261"
+        },
+        {
+          "rowIndex": 260,
+          "sheetRow": 262,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000261"
+        },
+        {
+          "rowIndex": 265,
+          "sheetRow": 267,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000266"
+        },
+        {
+          "rowIndex": 267,
+          "sheetRow": 269,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000268"
+        },
+        {
+          "rowIndex": 268,
+          "sheetRow": 270,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000269"
+        },
+        {
+          "rowIndex": 274,
+          "sheetRow": 276,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000275"
+        },
+        {
+          "rowIndex": 296,
+          "sheetRow": 298,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000297"
+        },
+        {
+          "rowIndex": 297,
+          "sheetRow": 299,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000298"
+        },
+        {
+          "rowIndex": 297,
+          "sheetRow": 299,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000298"
+        },
+        {
+          "rowIndex": 302,
+          "sheetRow": 304,
+          "sheetColumn": 3,
+          "column": "sku",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000303"
+        },
+        {
+          "rowIndex": 303,
+          "sheetRow": 305,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000064"
+        },
+        {
+          "rowIndex": 303,
+          "sheetRow": 305,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000064"
+        },
+        {
+          "rowIndex": 309,
+          "sheetRow": 311,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000310"
+        },
+        {
+          "rowIndex": 309,
+          "sheetRow": 311,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_ZERO_VALUE_RECORD",
+          "recordId": "STK-000310"
+        },
+        {
+          "rowIndex": 315,
+          "sheetRow": 317,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000316"
+        },
+        {
+          "rowIndex": 319,
+          "sheetRow": 321,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000320"
+        },
+        {
+          "rowIndex": 321,
+          "sheetRow": 323,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000322"
+        },
+        {
+          "rowIndex": 321,
+          "sheetRow": 323,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000322"
+        },
+        {
+          "rowIndex": 327,
+          "sheetRow": 329,
+          "sheetColumn": 15,
+          "column": "status",
+          "rule": "SUMMARY_REFUND_TRACKING",
+          "recordId": "STK-000328"
+        },
+        {
+          "rowIndex": 331,
+          "sheetRow": 333,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000332"
+        },
+        {
+          "rowIndex": 331,
+          "sheetRow": 333,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_ZERO_VALUE_RECORD",
+          "recordId": "STK-000332"
+        },
+        {
+          "rowIndex": 342,
+          "sheetRow": 344,
+          "sheetColumn": 5,
+          "column": "warehouse_code",
+          "rule": "MANAGE_WHITESPACE_HYGIENE",
+          "recordId": "STK-000343"
+        },
+        {
+          "rowIndex": 343,
+          "sheetRow": 345,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000061"
+        },
+        {
+          "rowIndex": 352,
+          "sheetRow": 354,
+          "sheetColumn": 3,
+          "column": "sku",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000353"
+        },
+        {
+          "rowIndex": 357,
+          "sheetRow": 359,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000358"
+        },
+        {
+          "rowIndex": 357,
+          "sheetRow": 359,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_ZERO_VALUE_RECORD",
+          "recordId": "STK-000358"
+        },
+        {
+          "rowIndex": 362,
+          "sheetRow": 364,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_ZERO_VALUE_RECORD",
+          "recordId": "STK-000363"
+        },
+        {
+          "rowIndex": 368,
+          "sheetRow": 370,
+          "sheetColumn": 2,
+          "column": "counted_date",
+          "rule": "MANAGE_DATE_FORMAT_NORMALIZATION",
+          "recordId": "STK-000369"
+        },
+        {
+          "rowIndex": 370,
+          "sheetRow": 372,
+          "sheetColumn": 3,
+          "column": "sku",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000371"
+        },
+        {
+          "rowIndex": 376,
+          "sheetRow": 378,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000377"
+        },
+        {
+          "rowIndex": 381,
+          "sheetRow": 383,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "MANAGE_MISSING_REQUIRED_FIELD",
+          "recordId": "STK-000382"
+        },
+        {
+          "rowIndex": 385,
+          "sheetRow": 387,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000386"
+        },
+        {
+          "rowIndex": 387,
+          "sheetRow": 389,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000388"
+        },
+        {
+          "rowIndex": 387,
+          "sheetRow": 389,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000388"
+        },
+        {
+          "rowIndex": 389,
+          "sheetRow": 391,
+          "sheetColumn": 12,
+          "column": "unit_cost",
+          "rule": "INSPECT_HIGH_PRECISION_DECIMAL",
+          "recordId": "STK-000390"
+        },
+        {
+          "rowIndex": 391,
+          "sheetRow": 393,
+          "sheetColumn": 13,
+          "column": "stock_value",
+          "rule": "INSPECT_LINE_FORMULA_MISMATCH",
+          "recordId": "STK-000392"
+        },
+        {
+          "rowIndex": 397,
+          "sheetRow": 399,
+          "sheetColumn": 1,
+          "column": "ledger_id",
+          "rule": "MANAGE_DUPLICATE_ID_DETECTION",
+          "recordId": "STK-000160"
         }
       ],
       "independentScannerDetectedCount": 76,
@@ -1556,6 +2438,7 @@
     },
     "compare": {
       "enabled": true,
+      "sourceBasis": "clean_reference",
       "sourceRowCount": 400,
       "comparisonRowCount": 398,
       "rowsReordered": true,
@@ -1564,6 +2447,7 @@
       "missingInComparisonCount": 6,
       "addedInComparisonCount": 4,
       "valueMismatchCount": 6,
+      "ambiguousKeyCount": 0,
       "sourceGrandTotalCents": 864054944,
       "comparisonGrandTotalCents": 857774086,
       "grandTotalDeltaCents": -6280858,
@@ -1576,6 +2460,9 @@
           "column": "stock_value",
           "sourceValue": 37758,
           "comparisonValue": 37837.45,
+          "sourceSheetRow": 71,
+          "comparisonSheetRow": 26,
+          "comparisonSheetColumn": 4,
           "numericDelta": 79.45,
           "isBalancedPairTrap": true
         },
@@ -1585,6 +2472,9 @@
           "column": "stock_value",
           "sourceValue": 8229.84,
           "comparisonValue": 8155.85,
+          "sourceSheetRow": 83,
+          "comparisonSheetRow": 101,
+          "comparisonSheetColumn": 4,
           "numericDelta": -73.99,
           "isBalancedPairTrap": true
         },
@@ -1594,6 +2484,9 @@
           "column": "stock_value",
           "sourceValue": 4011.92,
           "comparisonValue": 3932.47,
+          "sourceSheetRow": 100,
+          "comparisonSheetRow": 291,
+          "comparisonSheetColumn": 4,
           "numericDelta": -79.45,
           "isBalancedPairTrap": true
         },
@@ -1603,6 +2496,9 @@
           "column": "stock_value",
           "sourceValue": 23913.12,
           "comparisonValue": 23987.11,
+          "sourceSheetRow": 110,
+          "comparisonSheetRow": 158,
+          "comparisonSheetColumn": 4,
           "numericDelta": 73.99,
           "isBalancedPairTrap": true
         },
@@ -1612,26 +2508,26 @@
           "column": "stock_value",
           "sourceValue": 37270.8,
           "comparisonValue": 37268.02,
+          "sourceSheetRow": 111,
+          "comparisonSheetRow": 358,
+          "comparisonSheetColumn": 4,
           "numericDelta": -2.78,
           "isBalancedPairTrap": true
         },
         {
           "recordId": "STK-000178",
           "status": "missing_in_comparison",
-          "column": "stock_value",
-          "sourceValue": 8038.8
+          "sourceSheetRow": 179
         },
         {
           "recordId": "STK-000222",
           "status": "missing_in_comparison",
-          "column": "stock_value",
-          "sourceValue": 42100.74
+          "sourceSheetRow": 223
         },
         {
           "recordId": "STK-000258",
           "status": "missing_in_comparison",
-          "column": "stock_value",
-          "sourceValue": 24181.83
+          "sourceSheetRow": 259
         },
         {
           "recordId": "STK-000274",
@@ -1639,48 +2535,52 @@
           "column": "stock_value",
           "sourceValue": 19391.14,
           "comparisonValue": 19393.92,
+          "sourceSheetRow": 275,
+          "comparisonSheetRow": 235,
+          "comparisonSheetColumn": 4,
           "numericDelta": 2.78,
           "isBalancedPairTrap": true
         },
         {
           "recordId": "STK-000276",
           "status": "missing_in_comparison",
-          "column": "stock_value",
-          "sourceValue": 1824.57
+          "sourceSheetRow": 277
         },
         {
           "recordId": "STK-000298",
           "status": "missing_in_comparison",
-          "column": "stock_value",
-          "sourceValue": 13509.36
+          "sourceSheetRow": 299
         },
         {
           "recordId": "STK-000352",
           "status": "missing_in_comparison",
-          "column": "stock_value",
-          "sourceValue": 34591.2
+          "sourceSheetRow": 353
         },
         {
           "recordId": "EXTRA-00001",
           "status": "added_in_comparison",
+          "comparisonSheetRow": 42,
           "column": "stock_value",
           "comparisonValue": 48043.72
         },
         {
           "recordId": "EXTRA-00003",
           "status": "added_in_comparison",
+          "comparisonSheetRow": 170,
           "column": "stock_value",
           "comparisonValue": 1718.36
         },
         {
           "recordId": "EXTRA-00004",
           "status": "added_in_comparison",
+          "comparisonSheetRow": 271,
           "column": "stock_value",
           "comparisonValue": 9265.04
         },
         {
           "recordId": "EXTRA-00002",
           "status": "added_in_comparison",
+          "comparisonSheetRow": 377,
           "column": "stock_value",
           "comparisonValue": 2410.8
         }
@@ -1698,7 +2598,7 @@
       "refundCount": 9,
       "refundTotal": 151683.95,
       "invalidNumericRowCount": 8,
-      "netVarianceFromCleanReference": -356930.5,
+      "netVarianceFromCleanReference": -356930.51,
       "byCategoryOrAccount": [
         {
           "key": "WH-SGP-03",

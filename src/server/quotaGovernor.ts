@@ -1,129 +1,123 @@
-export interface AiUsageRecord {
+interface TokenUsage {
+  promptTokens: number;
+  completionTokens: number;
+  totalTokens: number;
+}
+
+export interface AiUsageRecord extends TokenUsage {
   id: string;
   timestamp: string;
   provider: 'openai' | 'gemini';
   model: string;
-  promptTokens: number;
-  completionTokens: number;
-  totalTokens: number;
   scenarioName: string;
-}
-
-export interface QuotaSnapshot {
-  requestCount: number;
-  maxRequests: number;
-  promptTokens: number;
-  completionTokens: number;
-  totalTokens: number;
-  maxTokens: number;
-  remainingRequests: number;
-  remainingTokens: number;
-  ceilingReached: boolean;
-  ceilingReason: string | null;
-  allowAutoUpgrade: false;
-  history: AiUsageRecord[];
-  billingDisclaimer: string;
+  outcome: 'success' | 'failed' | 'unreported';
 }
 
 export const BILLING_DISCLAIMER =
-  'In-app request and token ceilings are local guardrails only and cannot guarantee zero billing. Always verify project permissions and configure hard spending limits in your OpenAI or Google Cloud billing dashboard before live API testing.';
+  'These limits apply to this server process. Provider pricing, rate limits and billing controls apply independently.';
 
-export const ALLOWED_OPENAI_MINI_NANO_MODELS = [
-  'gpt-4.1-mini',
-  'gpt-4.1-nano',
-  'gpt-4o-mini',
-  'gpt-5-mini',
-  'gpt-5-nano',
-] as const;
+export const ALLOWED_OPENAI_MINI_NANO_MODELS = ['gpt-5.4-mini-2026-03-17'] as const;
+export const ALLOWED_GEMINI_FAST_MODELS = ['gemini-3.5-flash-lite'] as const;
 
-export const ALLOWED_GEMINI_FAST_MODELS = [
-  'gemini-4-hydrogen',
-  'gemini-3.5-flash-lite',
-] as const;
+const zero = { promptTokens: 0, completionTokens: 0, totalTokens: 0 };
+
+export function requestError(statusCode: number, message: string) {
+  return Object.assign(new Error(message), { statusCode });
+}
+
+function limit(value: number, max: number): number {
+  if (!Number.isSafeInteger(value) || value < 0 || value > max) {
+    throw requestError(400, `Quota must be an integer between 0 and ${max}.`);
+  }
+  return value;
+}
 
 export class QuotaGovernor {
   private requestCount = 0;
-  private promptTokens = 0;
-  private completionTokens = 0;
+  private used = { ...zero };
+  private reservedRequests = 0;
+  private reservedTokens = 0;
+  private usageExceededReservation = false;
+  private history: AiUsageRecord[] = [];
   private maxRequests: number;
   private maxTokens: number;
-  private history: AiUsageRecord[] = [];
 
   constructor(maxRequests = 25, maxTokens = 50000) {
-    this.maxRequests = Math.max(1, Math.min(500, Math.floor(maxRequests)));
-    this.maxTokens = Math.max(1000, Math.min(2000000, Math.floor(maxTokens)));
+    this.maxRequests = limit(maxRequests, 500);
+    this.maxTokens = limit(maxTokens, 2000000);
   }
 
-  public checkCanProceed(): { allowed: boolean; reason?: string } {
-    if (this.requestCount >= this.maxRequests) {
-      return {
-        allowed: false,
-        reason: `Request ceiling reached (${this.requestCount}/${this.maxRequests} requests). Further external API calls are halted.`,
-      };
+  reserve(inputCeiling: number, outputCeiling: number) {
+    // Reserve the model lookup and generation together before any network I/O.
+    const tokens = inputCeiling + outputCeiling;
+    const snapshot = this.getSnapshot();
+    if (snapshot.remainingRequests < 2 || snapshot.remainingTokens < tokens || this.usageExceededReservation) {
+      throw requestError(429, 'Remaining quota cannot cover model verification and maximum generation usage.');
     }
-    const total = this.promptTokens + this.completionTokens;
-    if (total >= this.maxTokens) {
-      return {
-        allowed: false,
-        reason: `Token ceiling reached (${total.toLocaleString()}/${this.maxTokens.toLocaleString()} tokens). Further external API calls are halted.`,
-      };
-    }
-    return { allowed: true };
-  }
+    this.reservedRequests += 2;
+    this.reservedTokens += tokens;
+    let finished = false;
 
-  public recordUsage(entry: Omit<AiUsageRecord, 'id' | 'timestamp'>): AiUsageRecord {
-    this.requestCount += 1;
-    this.promptTokens += Math.max(0, Math.floor(entry.promptTokens));
-    this.completionTokens += Math.max(0, Math.floor(entry.completionTokens));
-    const record: AiUsageRecord = {
-      id: `req_${Date.now()}_${this.requestCount}`,
-      timestamp: new Date().toISOString(),
-      ...entry,
-      totalTokens: Math.max(0, Math.floor(entry.totalTokens)),
+    return (entry: Pick<AiUsageRecord, 'provider' | 'model' | 'scenarioName'>,
+            generationAttempted: boolean, usage: TokenUsage | undefined, succeeded: boolean) => {
+      if (finished) throw new Error('Quota reservation already settled.');
+      finished = true;
+      this.reservedRequests -= 2;
+      this.reservedTokens -= tokens;
+      this.requestCount += generationAttempted ? 2 : 1;
+      const validUsage = usage && Object.values(usage).every(token => Number.isSafeInteger(token) && token >= 0)
+        && usage.totalTokens === usage.promptTokens + usage.completionTokens ? usage : undefined;
+      const accounted = generationAttempted
+        ? validUsage ?? { promptTokens: inputCeiling, completionTokens: outputCeiling, totalTokens: tokens }
+        : zero;
+      this.used.promptTokens += accounted.promptTokens;
+      this.used.completionTokens += accounted.completionTokens;
+      this.used.totalTokens += accounted.totalTokens;
+      const exceeded = accounted.promptTokens > inputCeiling || accounted.completionTokens > outputCeiling;
+      this.usageExceededReservation ||= exceeded;
+      const outcome: AiUsageRecord['outcome'] = !succeeded || exceeded ? 'failed' : validUsage ? 'success' : 'unreported';
+      this.history = [{
+        ...entry, ...accounted, outcome, id: `req_${this.requestCount}`, timestamp: new Date().toISOString(),
+      }, ...this.history].slice(0, 50);
+      if (exceeded) throw requestError(502, 'Provider usage exceeded the reserved token ceiling. AI calls are suspended.');
+      return accounted;
     };
-    this.history = [record, ...this.history].slice(0, 50);
-    return record;
   }
 
-  public updateLimits(maxRequests?: number, maxTokens?: number): void {
-    if (typeof maxRequests === 'number' && Number.isFinite(maxRequests)) {
-      this.maxRequests = Math.max(1, Math.min(500, Math.floor(maxRequests)));
+  configure(maxRequests = this.maxRequests, maxTokens = this.maxTokens, reset = false) {
+    if (this.reservedRequests > 0) throw requestError(409, 'Wait for active provider requests before changing quota.');
+    const requests = limit(maxRequests, 500);
+    const tokens = limit(maxTokens, 2000000);
+    this.maxRequests = requests;
+    this.maxTokens = tokens;
+    if (reset) {
+      this.requestCount = 0;
+      this.used = { ...zero };
+      this.history = [];
+      this.usageExceededReservation = false;
     }
-    if (typeof maxTokens === 'number' && Number.isFinite(maxTokens)) {
-      this.maxTokens = Math.max(1000, Math.min(2000000, Math.floor(maxTokens)));
-    }
   }
 
-  public resetUsage(): void {
-    this.requestCount = 0;
-    this.promptTokens = 0;
-    this.completionTokens = 0;
-    this.history = [];
-  }
-
-  public getSnapshot(): QuotaSnapshot {
-    const totalTokens = this.promptTokens + this.completionTokens;
-    const check = this.checkCanProceed();
+  getSnapshot() {
+    const remainingRequests = Math.max(0, this.maxRequests - this.requestCount - this.reservedRequests);
+    const remainingTokens = Math.max(0, this.maxTokens - this.used.totalTokens - this.reservedTokens);
+    const ceilingReached = this.usageExceededReservation || remainingRequests < 2 || remainingTokens === 0;
     return {
-      requestCount: this.requestCount,
-      maxRequests: this.maxRequests,
-      promptTokens: this.promptTokens,
-      completionTokens: this.completionTokens,
-      totalTokens,
-      maxTokens: this.maxTokens,
-      remainingRequests: Math.max(0, this.maxRequests - this.requestCount),
-      remainingTokens: Math.max(0, this.maxTokens - totalTokens),
-      ceilingReached: !check.allowed,
-      ceilingReason: check.allowed ? null : (check.reason ?? null),
-      allowAutoUpgrade: false,
-      history: this.history,
-      billingDisclaimer: BILLING_DISCLAIMER,
+      ...this.used,
+      requestCount: this.requestCount, maxRequests: this.maxRequests, maxTokens: this.maxTokens,
+      reservedRequests: this.reservedRequests, reservedTokens: this.reservedTokens,
+      remainingRequests, remainingTokens, ceilingReached,
+      ceilingReason: ceilingReached ? 'AI quota exhausted, reserved, or suspended after a usage discrepancy.' : null,
+      allowAutoUpgrade: false as const, history: this.history, billingDisclaimer: BILLING_DISCLAIMER,
     };
   }
 }
 
-export function createDefaultQuotaGovernor(): QuotaGovernor {
-  const maxReq = Number(process.env.AI_MAX_REQUESTS_PER_SESSION) || 25;
-  const maxTok = Number(process.env.AI_MAX_TOKENS_PER_SESSION) || 50000;
-  return new QuotaGovernor(maxReq, maxTok);
+export function createDefaultQuotaGovernor() {
+  return new QuotaGovernor(
+    Number(process.env.AI_MAX_REQUESTS_PER_SESSION ?? 25),
+    Number(process.env.AI_MAX_TOKENS_PER_SESSION ?? 50000)
+  );
 }
+
+export type QuotaSnapshot = ReturnType<QuotaGovernor['getSnapshot']>;

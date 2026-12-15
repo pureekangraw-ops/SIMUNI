@@ -40,6 +40,8 @@ export const GovernanceTestsView: React.FC<GovernanceTestsViewProps> = ({
     aiStatus?.quota.maxTokens ?? 50000
   );
   const [savingLimits, setSavingLimits] = useState(false);
+  const [adminToken, setAdminToken] = useState('');
+  const [quotaError, setQuotaError] = useState<string | null>(null);
   const [runningSuite, setRunningSuite] = useState(false);
   const [verifyReport, setVerifyReport] = useState<OfflineVerifyReport | null>(null);
   const [verifyError, setVerifyError] = useState<string | null>(null);
@@ -47,17 +49,21 @@ export const GovernanceTestsView: React.FC<GovernanceTestsViewProps> = ({
 
   const handleUpdateQuota = async (reset = false) => {
     setSavingLimits(true);
+    setQuotaError(null);
     try {
-      await fetch('/api/ai/quota/config', {
+      const response = await fetch('/api/ai/quota/config', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${adminToken}` },
         body: JSON.stringify({
           maxRequests: maxRequestsInput,
           maxTokens: maxTokensInput,
           reset,
         }),
       });
+      if (!response.ok) throw new Error((await response.json()).error ?? `HTTP ${response.status}`);
       await onRefreshAiStatus();
+    } catch (error) {
+      setQuotaError(error instanceof Error ? error.message : 'Could not update quota.');
     } finally {
       setSavingLimits(false);
     }
@@ -258,10 +264,10 @@ export const GovernanceTestsView: React.FC<GovernanceTestsViewProps> = ({
               <input
                 id="cap-req"
                 type="number"
-                min={1}
+                min={0}
                 max={500}
                 value={maxRequestsInput}
-                onChange={(e) => setMaxRequestsInput(Number(e.target.value) || 1)}
+                onChange={(e) => setMaxRequestsInput(Number(e.target.value))}
                 className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-mono tabular-nums text-slate-900"
               />
             </div>
@@ -272,20 +278,28 @@ export const GovernanceTestsView: React.FC<GovernanceTestsViewProps> = ({
               <input
                 id="cap-tok"
                 type="number"
-                min={1000}
+                min={0}
                 max={2000000}
                 step={1000}
                 value={maxTokensInput}
-                onChange={(e) => setMaxTokensInput(Number(e.target.value) || 1000)}
+                onChange={(e) => setMaxTokensInput(Number(e.target.value))}
                 className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-mono tabular-nums text-slate-900"
               />
             </div>
           </div>
 
+          <label className="block text-xs text-slate-700">
+            {lang === 'th' ? 'โทเคนผู้ดูแลเซิร์ฟเวอร์' : 'Server administrator token'}
+            <input type="password" autoComplete="off" value={adminToken}
+              disabled={!aiStatus?.adminConfigured}
+              onChange={event => setAdminToken(event.target.value)}
+              className="mt-1 block w-full rounded border border-slate-300 px-3 py-2" />
+          </label>
+          {quotaError && <p role="alert" className="text-xs text-red-700">{quotaError}</p>}
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              disabled={savingLimits}
+              disabled={savingLimits || !aiStatus?.adminConfigured || !adminToken}
               onClick={() => handleUpdateQuota(false)}
               className="px-3.5 py-2 text-xs font-medium text-white bg-slate-900 rounded-lg hover:bg-slate-800 disabled:opacity-50"
             >
@@ -293,7 +307,7 @@ export const GovernanceTestsView: React.FC<GovernanceTestsViewProps> = ({
             </button>
             <button
               type="button"
-              disabled={savingLimits}
+              disabled={savingLimits || !aiStatus?.adminConfigured || !adminToken}
               onClick={() => handleUpdateQuota(true)}
               className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-slate-700 border border-slate-300 rounded-lg hover:bg-slate-50 disabled:opacity-50"
             >
