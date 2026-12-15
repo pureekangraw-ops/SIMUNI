@@ -1,0 +1,109 @@
+{
+  "id": "accounting-gl-reconciliation-v1",
+  "name": "General Ledger Period-End Reconciliation",
+  "version": "1.0.0",
+  "objective": "Validate accounting ledger ingestion for debit/credit equilibrium, duplicate voucher IDs, mixed posting date formats, and balanced-total line-item masking.",
+  "domain": "accounting",
+  "rowCount": 500,
+  "seed": "GL-RECON-2026-Q4",
+  "currency": "USD",
+  "dateRange": {
+    "start": "2026-10-01",
+    "end": "2026-12-31"
+  },
+  "personas": [
+    {
+      "archetype": "accountant",
+      "weight": 0.55
+    },
+    {
+      "archetype": "shop_owner",
+      "weight": 0.2
+    },
+    {
+      "archetype": "non_technical_user",
+      "weight": 0.15
+    },
+    {
+      "archetype": "erroneous_user",
+      "weight": 0.1
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "balanced_total_mismatch",
+      "enabled": true,
+      "rate": 4,
+      "severity": "critical"
+    },
+    {
+      "type": "amount_mismatch",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "high"
+    },
+    {
+      "type": "decimal_precision",
+      "enabled": true,
+      "rate": 0.03,
+      "severity": "medium"
+    },
+    {
+      "type": "refund_record",
+      "enabled": true,
+      "rate": 0.04,
+      "severity": "medium"
+    },
+    {
+      "type": "duplicate_record",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "high"
+    },
+    {
+      "type": "missing_data",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "high"
+    },
+    {
+      "type": "mixed_date_format",
+      "enabled": true,
+      "rate": 0.04,
+      "severity": "medium"
+    },
+    {
+      "type": "type_mismatch",
+      "enabled": true,
+      "rate": 0.01,
+      "severity": "high"
+    },
+    {
+      "type": "row_column_swap",
+      "enabled": true,
+      "rate": 1,
+      "severity": "medium"
+    },
+    {
+      "type": "unexpected_behavior",
+      "enabled": true,
+      "rate": 0.01,
+      "severity": "low"
+    }
+  ],
+  "comparison": {
+    "enabled": true,
+    "shuffleRows": true,
+    "swapColumns": true,
+    "dropRowRate": 0.01,
+    "addRowRate": 0.01,
+    "balancedDriftPairs": 4
+  },
+  "designedBy": "preset",
+  "createdAt": "2026-12-14T00:00:00.000Z",
+  "tags": [
+    "accounting",
+    "general-ledger",
+    "reconciliation"
+  ]
+}

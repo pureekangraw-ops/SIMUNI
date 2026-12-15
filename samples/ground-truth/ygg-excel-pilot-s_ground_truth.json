@@ -1,0 +1,890 @@
+{
+  "schemaVersion": "simulated-universe/ground-truth/v1",
+  "generatedAt": "2026-12-15T02:27:40.475Z",
+  "scenarioSpecification": {
+    "id": "ygg-excel-pilot-s",
+    "name": "YGG Excel Processor Pilot — Tier S — Smoke Suite (100 rows)",
+    "version": "1.0.0",
+    "objective": "Benchmark spreadsheet ingestion, MANAGE normalization, INSPECT anomaly detection, COMPARE reconciliation (including balanced-total traps and row/column swaps), and SUMMARY financial rollups without using confidential client data.",
+    "domain": "sales",
+    "rowCount": 100,
+    "seed": "YGG-PILOT-2026-S",
+    "currency": "THB",
+    "dateRange": {
+      "start": "2026-01-01",
+      "end": "2026-12-31"
+    },
+    "personas": [
+      {
+        "archetype": "standard_customer",
+        "weight": 0.35,
+        "errorRateMultiplier": 1
+      },
+      {
+        "archetype": "accountant",
+        "weight": 0.2,
+        "errorRateMultiplier": 1
+      },
+      {
+        "archetype": "shop_owner",
+        "weight": 0.2,
+        "errorRateMultiplier": 1
+      },
+      {
+        "archetype": "non_technical_user",
+        "weight": 0.15,
+        "errorRateMultiplier": 1
+      },
+      {
+        "archetype": "erroneous_user",
+        "weight": 0.1,
+        "errorRateMultiplier": 1
+      }
+    ],
+    "anomalies": [
+      {
+        "type": "balanced_total_mismatch",
+        "enabled": true,
+        "rate": 2,
+        "severity": "critical",
+        "description": "Perturbs paired line items by +delta and -delta so grand totals still match while line amounts are wrong."
+      },
+      {
+        "type": "amount_mismatch",
+        "enabled": true,
+        "rate": 0.015,
+        "severity": "high",
+        "description": "Line total disagrees with (quantity * unit_price) - discount + tax."
+      },
+      {
+        "type": "decimal_precision",
+        "enabled": true,
+        "rate": 0.02,
+        "severity": "medium",
+        "description": "Sub-cent fractional prices (e.g., .335, .995, 0.1+0.2 edge values) testing rounding consistency."
+      },
+      {
+        "type": "refund_record",
+        "enabled": true,
+        "rate": 0.03,
+        "severity": "medium",
+        "description": "Credit notes and refund records with negative quantities/amounts referencing sales."
+      },
+      {
+        "type": "duplicate_record",
+        "enabled": true,
+        "rate": 0.015,
+        "severity": "high",
+        "description": "Duplicate invoice IDs and copied rows simulating manual paste errors."
+      },
+      {
+        "type": "missing_data",
+        "enabled": true,
+        "rate": 0.015,
+        "severity": "high",
+        "description": "Null/empty values injected into required identifier, date, or amount columns."
+      },
+      {
+        "type": "mixed_date_format",
+        "enabled": true,
+        "rate": 0.03,
+        "severity": "medium",
+        "description": "Mixes DD/MM/YYYY, MM-DD-YYYY, YYYY/MM/DD, and text dates into ISO date column."
+      },
+      {
+        "type": "type_mismatch",
+        "enabled": true,
+        "rate": 0.01,
+        "severity": "high",
+        "description": "Currency-formatted text or non-numeric placeholders in numeric fields."
+      },
+      {
+        "type": "row_column_swap",
+        "enabled": true,
+        "rate": 1,
+        "severity": "medium",
+        "description": "Comparison dataset permutes column headers and shuffles row ordering."
+      },
+      {
+        "type": "unexpected_behavior",
+        "enabled": true,
+        "rate": 0.005,
+        "severity": "low",
+        "description": "Developer blind spots: trailing whitespace, zero-value invoices, future timestamps."
+      }
+    ],
+    "comparison": {
+      "enabled": true,
+      "shuffleRows": true,
+      "swapColumns": true,
+      "dropRowRate": 0.01,
+      "addRowRate": 0.01,
+      "balancedDriftPairs": 2
+    },
+    "designedBy": "preset",
+    "createdAt": "2026-12-14T00:00:00.000Z",
+    "tags": [
+      "ygg-pilot",
+      "excel-processor",
+      "accounting-sales",
+      "tier-s"
+    ]
+  },
+  "personas": [
+    {
+      "personaId": "PER-001",
+      "displayName": "Kenji Mercer",
+      "archetype": "standard_customer",
+      "archetypeLabel": "Standard Customer",
+      "departmentOrSegment": "Retail / Direct Buyer",
+      "technicalLiteracy": "medium",
+      "typicalBehaviors": [
+        "Completes standard checkout flows with valid ISO formatting",
+        "Occasionally submits partial returns or coupon discounts",
+        "Predictable order basket sizes and payment methods"
+      ],
+      "errorPropensity": 0.02,
+      "assignedRecordCount": 18
+    },
+    {
+      "personaId": "PER-002",
+      "displayName": "Sora Tanaka",
+      "archetype": "standard_customer",
+      "archetypeLabel": "Standard Customer",
+      "departmentOrSegment": "Retail / Direct Buyer",
+      "technicalLiteracy": "medium",
+      "typicalBehaviors": [
+        "Completes standard checkout flows with valid ISO formatting",
+        "Occasionally submits partial returns or coupon discounts",
+        "Predictable order basket sizes and payment methods"
+      ],
+      "errorPropensity": 0.02,
+      "assignedRecordCount": 19
+    },
+    {
+      "personaId": "PER-003",
+      "displayName": "Noah Novak",
+      "archetype": "accountant",
+      "archetypeLabel": "Accountant",
+      "departmentOrSegment": "Finance & General Ledger",
+      "technicalLiteracy": "high",
+      "typicalBehaviors": [
+        "Posts multi-decimal journal entries and period-end accruals",
+        "Issues credit memos and adjusting entries referencing prior invoices",
+        "Reconciles debit/credit balances using strict account codes"
+      ],
+      "errorPropensity": 0.04,
+      "assignedRecordCount": 11
+    },
+    {
+      "personaId": "PER-004",
+      "displayName": "Rohan Srisai",
+      "archetype": "accountant",
+      "archetypeLabel": "Accountant",
+      "departmentOrSegment": "Finance & General Ledger",
+      "technicalLiteracy": "high",
+      "typicalBehaviors": [
+        "Posts multi-decimal journal entries and period-end accruals",
+        "Issues credit memos and adjusting entries referencing prior invoices",
+        "Reconciles debit/credit balances using strict account codes"
+      ],
+      "errorPropensity": 0.04,
+      "assignedRecordCount": 8
+    },
+    {
+      "personaId": "PER-005",
+      "displayName": "Amina Haddad",
+      "archetype": "shop_owner",
+      "archetypeLabel": "Shop Owner",
+      "departmentOrSegment": "Store Operations",
+      "technicalLiteracy": "medium",
+      "typicalBehaviors": [
+        "Applies ad-hoc manual price overrides and rounding adjustments",
+        "Imports end-of-day POS exports with mixed regional date formats",
+        "Performs manual stock adjustments during peak sales periods"
+      ],
+      "errorPropensity": 0.08,
+      "assignedRecordCount": 10
+    },
+    {
+      "personaId": "PER-006",
+      "displayName": "Narin Bauer",
+      "archetype": "shop_owner",
+      "archetypeLabel": "Shop Owner",
+      "departmentOrSegment": "Store Operations",
+      "technicalLiteracy": "medium",
+      "typicalBehaviors": [
+        "Applies ad-hoc manual price overrides and rounding adjustments",
+        "Imports end-of-day POS exports with mixed regional date formats",
+        "Performs manual stock adjustments during peak sales periods"
+      ],
+      "errorPropensity": 0.08,
+      "assignedRecordCount": 10
+    },
+    {
+      "personaId": "PER-007",
+      "displayName": "Nattapong Srisai",
+      "archetype": "non_technical_user",
+      "archetypeLabel": "Non-Technical User",
+      "departmentOrSegment": "Back-Office Data Entry",
+      "technicalLiteracy": "low",
+      "typicalBehaviors": [
+        "Copies spreadsheet rows accidentally creating exact duplicates",
+        "Types currency symbols and commas directly inside numeric cells",
+        "Leaves optional or unfamiliar required columns blank"
+      ],
+      "errorPropensity": 0.16,
+      "assignedRecordCount": 6
+    },
+    {
+      "personaId": "PER-008",
+      "displayName": "Nattapong Patel",
+      "archetype": "non_technical_user",
+      "archetypeLabel": "Non-Technical User",
+      "departmentOrSegment": "Back-Office Data Entry",
+      "technicalLiteracy": "low",
+      "typicalBehaviors": [
+        "Copies spreadsheet rows accidentally creating exact duplicates",
+        "Types currency symbols and commas directly inside numeric cells",
+        "Leaves optional or unfamiliar required columns blank"
+      ],
+      "errorPropensity": 0.16,
+      "assignedRecordCount": 7
+    },
+    {
+      "personaId": "PER-009",
+      "displayName": "Nattapong Srisai",
+      "archetype": "erroneous_user",
+      "archetypeLabel": "Erroneous / Out-of-Sequence Operator",
+      "departmentOrSegment": "Unvalidated Manual Upload",
+      "technicalLiteracy": "low",
+      "typicalBehaviors": [
+        "Reorders spreadsheet columns or pastes rows out of sequence",
+        "Enters text strings such as \"TBD\" or \"ERR\" into numeric fields",
+        "Inverts refund signs or overrides totals without recalculating lines"
+      ],
+      "errorPropensity": 0.3,
+      "assignedRecordCount": 5
+    },
+    {
+      "personaId": "PER-010",
+      "displayName": "Kenji Vong",
+      "archetype": "erroneous_user",
+      "archetypeLabel": "Erroneous / Out-of-Sequence Operator",
+      "departmentOrSegment": "Unvalidated Manual Upload",
+      "technicalLiteracy": "low",
+      "typicalBehaviors": [
+        "Reorders spreadsheet columns or pastes rows out of sequence",
+        "Enters text strings such as \"TBD\" or \"ERR\" into numeric fields",
+        "Inverts refund signs or overrides totals without recalculating lines"
+      ],
+      "errorPropensity": 0.3,
+      "assignedRecordCount": 6
+    }
+  ],
+  "groundTruth": {
+    "specId": "ygg-excel-pilot-s",
+    "seed": "YGG-PILOT-2026-S",
+    "domain": "sales",
+    "computedIndependently": true,
+    "arithmeticMethod": "integer-micro-units",
+    "datasetFingerprint": "su_54b7b417fae6bfde",
+    "comparisonFingerprint": "su_453def5469f144c2",
+    "manage": {
+      "canonicalColumns": [
+        "invoice_id",
+        "transaction_date",
+        "customer_id",
+        "customer_name",
+        "persona_type",
+        "sku",
+        "product_name",
+        "category",
+        "quantity",
+        "unit_price",
+        "discount_amount",
+        "tax_amount",
+        "line_total",
+        "payment_method",
+        "status",
+        "currency"
+      ],
+      "sourceColumns": [
+        "invoice_id",
+        "transaction_date",
+        "customer_id",
+        "customer_name",
+        "persona_type",
+        "sku",
+        "product_name",
+        "category",
+        "quantity",
+        "unit_price",
+        "discount_amount",
+        "tax_amount",
+        "line_total",
+        "payment_method",
+        "status",
+        "currency"
+      ],
+      "comparisonColumns": [
+        "unit_price",
+        "quantity",
+        "invoice_id",
+        "category",
+        "tax_amount",
+        "payment_method",
+        "line_total",
+        "persona_type",
+        "product_name",
+        "discount_amount",
+        "status",
+        "customer_id",
+        "sku",
+        "customer_name",
+        "currency",
+        "transaction_date"
+      ],
+      "columnPermutationMap": {
+        "unit_price": 0,
+        "quantity": 1,
+        "invoice_id": 2,
+        "category": 3,
+        "tax_amount": 4,
+        "payment_method": 5,
+        "line_total": 6,
+        "persona_type": 7,
+        "product_name": 8,
+        "discount_amount": 9,
+        "status": 10,
+        "customer_id": 11,
+        "sku": 12,
+        "customer_name": 13,
+        "currency": 14,
+        "transaction_date": 15
+      },
+      "rawRowCount": 100,
+      "uniqueRecordIdCount": 98,
+      "duplicateRowCount": 2,
+      "rowsWithMissingRequiredFields": 2,
+      "rowsWithNonIsoDates": 3,
+      "rowsWithTypeViolations": 1,
+      "cleanValidRowCount": 86,
+      "quarantineRowIndices": [
+        23,
+        28,
+        29,
+        34,
+        37,
+        43,
+        48,
+        56,
+        60,
+        61,
+        62,
+        91,
+        96,
+        97
+      ]
+    },
+    "inspect": {
+      "totalInjectedAnomalies": 23,
+      "byType": {
+        "balanced_total_mismatch": 4,
+        "amount_mismatch": 2,
+        "row_column_swap": 3,
+        "decimal_precision": 2,
+        "refund_record": 3,
+        "duplicate_record": 2,
+        "missing_data": 2,
+        "mixed_date_format": 3,
+        "type_mismatch": 1,
+        "unexpected_behavior": 1
+      },
+      "bySeverity": {
+        "low": 1,
+        "medium": 9,
+        "high": 7,
+        "critical": 6
+      },
+      "anomalies": [
+        {
+          "id": "ANM-00001",
+          "type": "refund_record",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 30,
+          "recordId": "INV-000031",
+          "column": "line_total",
+          "originalValue": 129.68,
+          "mutatedValue": -129.68,
+          "personaArchetype": "non_technical_user",
+          "explanation": "Credit note refund reversing sale INV-000031 with negative quantity (-5) and amount (-129.68).",
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+        },
+        {
+          "id": "ANM-00002",
+          "type": "refund_record",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 89,
+          "recordId": "INV-000090",
+          "column": "line_total",
+          "originalValue": 1414.33,
+          "mutatedValue": -1414.33,
+          "personaArchetype": "standard_customer",
+          "explanation": "Credit note refund reversing sale INV-000090 with negative quantity (-5) and amount (-1414.33).",
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+        },
+        {
+          "id": "ANM-00003",
+          "type": "refund_record",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 46,
+          "recordId": "INV-000047",
+          "column": "line_total",
+          "originalValue": 2253.76,
+          "mutatedValue": -2253.76,
+          "personaArchetype": "shop_owner",
+          "explanation": "Credit note refund reversing sale INV-000047 with negative quantity (-8) and amount (-2253.76).",
+          "expectedDetectionRule": "SUMMARY_REFUND_TRACKING"
+        },
+        {
+          "id": "ANM-00004",
+          "type": "decimal_precision",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 84,
+          "recordId": "INV-000085",
+          "column": "unit_price",
+          "originalValue": 394.74,
+          "mutatedValue": 19.995,
+          "personaArchetype": "non_technical_user",
+          "explanation": "Sub-cent unit price (19.995) producing 4-decimal line total (128.3679) to test rounding precision.",
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+        },
+        {
+          "id": "ANM-00005",
+          "type": "decimal_precision",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 83,
+          "recordId": "INV-000084",
+          "column": "unit_price",
+          "originalValue": 273.1,
+          "mutatedValue": 0.335,
+          "personaArchetype": "standard_customer",
+          "explanation": "Sub-cent unit price (0.335) producing 4-decimal line total (3.2261) to test rounding precision.",
+          "expectedDetectionRule": "INSPECT_HIGH_PRECISION_DECIMAL"
+        },
+        {
+          "id": "ANM-00006",
+          "type": "balanced_total_mismatch",
+          "severity": "critical",
+          "dataset": "source",
+          "rowIndex": 60,
+          "recordId": "INV-000061",
+          "column": "line_total",
+          "originalValue": 2044.38,
+          "mutatedValue": 2168.52,
+          "pairRecordId": "INV-000044",
+          "deltaAmount": 124.14,
+          "personaArchetype": "erroneous_user",
+          "explanation": "Balanced-total trap (+124.14): line_total altered from 2044.38 to 2168.52; offset by INV-000044 so column grand total remains unchanged.",
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+        },
+        {
+          "id": "ANM-00007",
+          "type": "balanced_total_mismatch",
+          "severity": "critical",
+          "dataset": "source",
+          "rowIndex": 43,
+          "recordId": "INV-000044",
+          "column": "line_total",
+          "originalValue": 797.1,
+          "mutatedValue": 672.96,
+          "pairRecordId": "INV-000061",
+          "deltaAmount": -124.14,
+          "personaArchetype": "standard_customer",
+          "explanation": "Balanced-total trap (-124.14): line_total altered from 797.1 to 672.96; offsets INV-000061 so column grand total remains unchanged.",
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+        },
+        {
+          "id": "ANM-00008",
+          "type": "balanced_total_mismatch",
+          "severity": "critical",
+          "dataset": "source",
+          "rowIndex": 56,
+          "recordId": "INV-000057",
+          "column": "line_total",
+          "originalValue": 248.58,
+          "mutatedValue": 298.31,
+          "pairRecordId": "INV-000035",
+          "deltaAmount": 49.73,
+          "personaArchetype": "standard_customer",
+          "explanation": "Balanced-total trap (+49.73): line_total altered from 248.58 to 298.31; offset by INV-000035 so column grand total remains unchanged.",
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+        },
+        {
+          "id": "ANM-00009",
+          "type": "balanced_total_mismatch",
+          "severity": "critical",
+          "dataset": "source",
+          "rowIndex": 34,
+          "recordId": "INV-000035",
+          "column": "line_total",
+          "originalValue": 36.77,
+          "mutatedValue": -12.96,
+          "pairRecordId": "INV-000057",
+          "deltaAmount": -49.73,
+          "personaArchetype": "accountant",
+          "explanation": "Balanced-total trap (-49.73): line_total altered from 36.77 to -12.96; offsets INV-000057 so column grand total remains unchanged.",
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+        },
+        {
+          "id": "ANM-00010",
+          "type": "amount_mismatch",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 23,
+          "recordId": "INV-000024",
+          "column": "line_total",
+          "originalValue": 643.99,
+          "mutatedValue": 590.94,
+          "deltaAmount": -53.05,
+          "personaArchetype": "erroneous_user",
+          "explanation": "Standalone arithmetic discrepancy: line_total changed from 643.99 to 590.94 (delta -53.05).",
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+        },
+        {
+          "id": "ANM-00011",
+          "type": "amount_mismatch",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 97,
+          "recordId": "INV-000098",
+          "column": "line_total",
+          "originalValue": 1247.19,
+          "mutatedValue": 1319.27,
+          "deltaAmount": 72.08,
+          "personaArchetype": "shop_owner",
+          "explanation": "Standalone arithmetic discrepancy: line_total changed from 1247.19 to 1319.27 (delta 72.08).",
+          "expectedDetectionRule": "INSPECT_LINE_FORMULA_MISMATCH"
+        },
+        {
+          "id": "ANM-00012",
+          "type": "missing_data",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 61,
+          "recordId": "INV-000062",
+          "column": "transaction_date",
+          "originalValue": "2026-08-26",
+          "mutatedValue": null,
+          "personaArchetype": "shop_owner",
+          "explanation": "Required field \"transaction_date\" cleared to null.",
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+        },
+        {
+          "id": "ANM-00013",
+          "type": "missing_data",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 62,
+          "recordId": "INV-000063",
+          "column": "customer_id",
+          "originalValue": "CUST-0105",
+          "mutatedValue": "",
+          "personaArchetype": "standard_customer",
+          "explanation": "Required field \"customer_id\" cleared to empty string.",
+          "expectedDetectionRule": "MANAGE_MISSING_REQUIRED_FIELD"
+        },
+        {
+          "id": "ANM-00014",
+          "type": "mixed_date_format",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 96,
+          "recordId": "INV-000097",
+          "column": "transaction_date",
+          "originalValue": "2026-03-03",
+          "mutatedValue": "03/03/2026",
+          "personaArchetype": "standard_customer",
+          "explanation": "Non-ISO date format \"03/03/2026\" injected in place of \"2026-03-03\".",
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+        },
+        {
+          "id": "ANM-00015",
+          "type": "mixed_date_format",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 48,
+          "recordId": "INV-000049",
+          "column": "transaction_date",
+          "originalValue": "2026-04-15",
+          "mutatedValue": "04-15-2026",
+          "personaArchetype": "erroneous_user",
+          "explanation": "Non-ISO date format \"04-15-2026\" injected in place of \"2026-04-15\".",
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+        },
+        {
+          "id": "ANM-00016",
+          "type": "mixed_date_format",
+          "severity": "medium",
+          "dataset": "source",
+          "rowIndex": 37,
+          "recordId": "INV-000038",
+          "column": "transaction_date",
+          "originalValue": "2026-04-23",
+          "mutatedValue": "2026/04/23",
+          "personaArchetype": "non_technical_user",
+          "explanation": "Non-ISO date format \"2026/04/23\" injected in place of \"2026-04-23\".",
+          "expectedDetectionRule": "MANAGE_DATE_FORMAT_NORMALIZATION"
+        },
+        {
+          "id": "ANM-00017",
+          "type": "type_mismatch",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 91,
+          "recordId": "INV-000092",
+          "column": "line_total",
+          "originalValue": 120.64,
+          "mutatedValue": "N/A",
+          "personaArchetype": "accountant",
+          "explanation": "Non-numeric string \"N/A\" injected into numeric column \"line_total\".",
+          "expectedDetectionRule": "INSPECT_NUMERIC_TYPE_VIOLATION"
+        },
+        {
+          "id": "ANM-00018",
+          "type": "unexpected_behavior",
+          "severity": "low",
+          "dataset": "source",
+          "rowIndex": 66,
+          "recordId": "INV-000067",
+          "column": "transaction_date",
+          "originalValue": "2026-04-07",
+          "mutatedValue": "2099-12-31",
+          "personaArchetype": "standard_customer",
+          "explanation": "Extreme future timestamp \"2099-12-31\" exceeding scenario horizon.",
+          "expectedDetectionRule": "INSPECT_TEMPORAL_OUTLIER"
+        },
+        {
+          "id": "ANM-00019",
+          "type": "duplicate_record",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 28,
+          "recordId": "INV-000025",
+          "column": "invoice_id",
+          "originalValue": "INV-000029",
+          "mutatedValue": "INV-000025",
+          "personaArchetype": "standard_customer",
+          "explanation": "Duplicate record injected at row 28: exact copy of INV-000025 (replaced INV-000029).",
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+        },
+        {
+          "id": "ANM-00020",
+          "type": "duplicate_record",
+          "severity": "high",
+          "dataset": "source",
+          "rowIndex": 29,
+          "recordId": "INV-000004",
+          "column": "invoice_id",
+          "originalValue": "INV-000030",
+          "mutatedValue": "INV-000004",
+          "personaArchetype": "standard_customer",
+          "explanation": "Duplicate record injected at row 29: exact copy of INV-000004 (replaced INV-000030).",
+          "expectedDetectionRule": "MANAGE_DUPLICATE_ID_DETECTION"
+        },
+        {
+          "id": "ANM-00021",
+          "type": "row_column_swap",
+          "severity": "critical",
+          "dataset": "comparison",
+          "rowIndex": 81,
+          "recordId": "INV-000082",
+          "column": "line_total",
+          "originalValue": 502.56,
+          "mutatedValue": 525.35,
+          "pairRecordId": "INV-000028",
+          "deltaAmount": 22.79,
+          "personaArchetype": "non_technical_user",
+          "explanation": "Comparison balanced-total drift (+22.79) on INV-000082, offset by INV-000028 (-22.79).",
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+        },
+        {
+          "id": "ANM-00022",
+          "type": "row_column_swap",
+          "severity": "critical",
+          "dataset": "comparison",
+          "rowIndex": 52,
+          "recordId": "INV-000053",
+          "column": "line_total",
+          "originalValue": 2859.48,
+          "mutatedValue": 2904.46,
+          "pairRecordId": "INV-000093",
+          "deltaAmount": 44.98,
+          "personaArchetype": "accountant",
+          "explanation": "Comparison balanced-total drift (+44.98) on INV-000053, offset by INV-000093 (-44.98).",
+          "expectedDetectionRule": "COMPARE_BALANCED_TOTAL_TRAP"
+        },
+        {
+          "id": "ANM-00023",
+          "type": "row_column_swap",
+          "severity": "medium",
+          "dataset": "comparison",
+          "rowIndex": 0,
+          "recordId": "FILE_LEVEL",
+          "column": "invoice_id",
+          "originalValue": "invoice_id,transaction_date,customer_id,customer_name,persona_type,sku,product_name,category,quantity,unit_price,discount_amount,tax_amount,line_total,payment_method,status,currency",
+          "mutatedValue": "unit_price,quantity,invoice_id,category,tax_amount,payment_method,line_total,persona_type,product_name,discount_amount,status,customer_id,sku,customer_name,currency,transaction_date",
+          "personaArchetype": "standard_customer",
+          "explanation": "Comparison file has shuffled row order and permuted column positions.",
+          "expectedDetectionRule": "MANAGE_AND_COMPARE_SCHEMA_ALIGNMENT"
+        }
+      ],
+      "independentScannerDetectedCount": 20,
+      "independentRecallRate": 1,
+      "verificationPassed": true,
+      "verificationNotes": [
+        "Independent scanner audited 100 source rows using integer micro-unit arithmetic.",
+        "Matched 20 / 20 source-level injected anomalies (100.00% recall).",
+        "Detected 4 balanced-total trap records (2 offsetting pairs) via line-level formula validation."
+      ]
+    },
+    "compare": {
+      "enabled": true,
+      "sourceRowCount": 100,
+      "comparisonRowCount": 100,
+      "rowsReordered": true,
+      "columnsSwapped": true,
+      "matchedByRecordId": 99,
+      "missingInComparisonCount": 1,
+      "addedInComparisonCount": 1,
+      "valueMismatchCount": 4,
+      "sourceGrandTotalCents": 12397265,
+      "comparisonGrandTotalCents": 12829224,
+      "grandTotalDeltaCents": 431959,
+      "balancedTotalTrapCount": 2,
+      "balancedTotalTrapDetected": true,
+      "diffSample": [
+        {
+          "recordId": "INV-000028",
+          "status": "modified",
+          "column": "line_total",
+          "sourceValue": 193.03,
+          "comparisonValue": 170.24,
+          "numericDelta": -22.79,
+          "isBalancedPairTrap": true
+        },
+        {
+          "recordId": "INV-000053",
+          "status": "modified",
+          "column": "line_total",
+          "sourceValue": 2859.48,
+          "comparisonValue": 2904.46,
+          "numericDelta": 44.98,
+          "isBalancedPairTrap": true
+        },
+        {
+          "recordId": "INV-000080",
+          "status": "missing_in_comparison",
+          "column": "line_total",
+          "sourceValue": 472.73
+        },
+        {
+          "recordId": "INV-000082",
+          "status": "modified",
+          "column": "line_total",
+          "sourceValue": 502.56,
+          "comparisonValue": 525.35,
+          "numericDelta": 22.79,
+          "isBalancedPairTrap": true
+        },
+        {
+          "recordId": "INV-000093",
+          "status": "modified",
+          "column": "line_total",
+          "sourceValue": 717.95,
+          "comparisonValue": 672.97,
+          "numericDelta": -44.98,
+          "isBalancedPairTrap": true
+        },
+        {
+          "recordId": "EXTRA-00001",
+          "status": "added_in_comparison",
+          "column": "line_total",
+          "comparisonValue": 4792.32
+        }
+      ],
+      "totalDiffCount": 6
+    },
+    "summary": {
+      "currency": "THB",
+      "cleanReferenceGrossTotal": 123972.65,
+      "cleanReferenceNetTotal": 123972.65,
+      "emittedGrossTotal": 115110.63,
+      "emittedNetTotal": 111299.9,
+      "emittedDiscountTotal": 2082.71,
+      "emittedTaxTotal": 7280.1,
+      "refundCount": 3,
+      "refundTotal": 3797.77,
+      "invalidNumericRowCount": 1,
+      "netVarianceFromCleanReference": -12672.75,
+      "byCategoryOrAccount": [
+        {
+          "key": "Hardware",
+          "recordCount": 44,
+          "grossTotal": 38596.52,
+          "netTotal": 34928.43
+        },
+        {
+          "key": "Supplies",
+          "recordCount": 30,
+          "grossTotal": 4101.01,
+          "netTotal": 3958.37
+        },
+        {
+          "key": "Software",
+          "recordCount": 26,
+          "grossTotal": 72413.11,
+          "netTotal": 72413.11
+        }
+      ],
+      "byPersona": [
+        {
+          "key": "standard_customer",
+          "recordCount": 36,
+          "grossTotal": 55182.52,
+          "netTotal": 53768.19
+        },
+        {
+          "key": "shop_owner",
+          "recordCount": 21,
+          "grossTotal": 20424.29,
+          "netTotal": 18170.53
+        },
+        {
+          "key": "accountant",
+          "recordCount": 19,
+          "grossTotal": 16663.22,
+          "netTotal": 16650.26
+        },
+        {
+          "key": "non_technical_user",
+          "recordCount": 13,
+          "grossTotal": 13310.29,
+          "netTotal": 13180.61
+        },
+        {
+          "key": "erroneous_user",
+          "recordCount": 11,
+          "grossTotal": 9530.32,
+          "netTotal": 9530.32
+        }
+      ]
+    }
+  }
+}

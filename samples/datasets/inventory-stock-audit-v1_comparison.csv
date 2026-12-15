@@ -1,0 +1,399 @@
+warehouse_code,status,ledger_id,stock_value,counted_date,adjustment_qty,product_name,received_qty,sold_qty,persona_type,category,closing_qty,opening_qty,unit_cost,sku
+WH-TYO-04,in_stock,STK-000133,35983.2,2026-08-06,0,Countertop Cash Drawer,32,47,non_technical_user,Hardware,376,391,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000396,12605.04,2026-08-11,2,Barcode Handheld Scanner,9,25,shop_owner,Hardware,183,197,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000140,28879.02,2026-07-09,0,Inventory Analytics Module,50,2,non_technical_user,Software,166,118,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000123,20082.88,2026-08-20,0,NFC Tap Payment Dock,54,58,shop_owner,Hardware,388,392,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000116,2667.5,2026-10-20,0,Thermal Shipping Labels,53,9,shop_owner,Supplies,250,206,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000153,19825.27,2026-07-10,0,Thermal Label Printer,68,125,non_technical_user,Hardware,137,194,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000229,24529.77,2026-08-08,-5,Inventory Analytics Module,96,86,non_technical_user,Software,141,136,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000184,108889.2,2026-07-14,0,Cloud POS Annual Seat,114,51,shop_owner,Software,447,384,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000015,62514.72,2026-06-22,0,Thermal Label Printer,74,28,shop_owner,Hardware,432,386,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000380,2225.68,2026-06-23,0,NFC Tap Payment Dock,22,28,non_technical_user,Hardware,43,49,51.76,SKU-1007
+WH-TYO-04,low_stock,STK-000231,574.2,2026-09-27,0,Countertop Cash Drawer,4,92,shop_owner,Hardware,6,94,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000150,80875.2,2026-10-12,0,Cloud POS Annual Seat,118,36,non_technical_user,Software,332,250,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000230,16179.21,2026-08-07,0,Inventory Analytics Module,12,116,shop_owner,Software,93,197,173.97,SKU-1006
+WH-CNX-02,in_stock,STK-000377,3787.85,2026-08-12,0,Thermal Shipping Labels,95,92,shop_owner,Supplies,355,352,10.67,SKU-1008
+WH-CNX-02,low_stock,STK-000326,1447.1,2026-11-24,0,Thermal Label Printer,11,46,shop_owner,Hardware,10,45,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000382,34967.97,2026-06-09,0,Inventory Analytics Module,53,59,shop_owner,Software,201,207,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000103,15683.28,2026-10-27,0,NFC Tap Payment Dock,24,73,shop_owner,Hardware,303,352,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000033,4821.6,2026-06-19,0,Barcode Handheld Scanner,93,65,non_technical_user,Hardware,70,42,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000183,5241.72,2026-09-25,5,Receipt Paper Roll Pack,81,10,shop_owner,Supplies,363,287,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000129,8816.64,2026-07-22,0,Barcode Handheld Scanner,110,144,shop_owner,Hardware,128,162,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000295,26312.16,2026-12-01,0,Barcode Handheld Scanner,62,36,shop_owner,Hardware,382,356,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000205,4577.48,2026-06-12,0,Receipt Paper Roll Pack,42,66,non_technical_user,Supplies,317,341,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000009,21480.4,2026-07-27,0,NFC Tap Payment Dock,47,23,shop_owner,Hardware,415,391,51.76,SKU-1007
+WH-SGP-03,low_stock,STK-000257,96.03,2026-10-22,0,Thermal Shipping Labels,31,131,non_technical_user,Supplies,9,109,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000070,37837.45,2026-11-15,0,Cloud POS Annual Seat,33,112,non_technical_user,Software,155,234,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000316,23625.84,2026-12-11,-2,Barcode Handheld Scanner,6,25,shop_owner,Hardware,343,364,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000285,35743.37,2026-12-02,0,Thermal Label Printer,99,85,erroneous_user,Hardware,247,233,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000321,24786.3,2026-06-24,0,Countertop Cash Drawer,4,134,accountant,Hardware,259,389,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000143,38488.8,2026-07-11,5,Cloud POS Annual Seat,37,34,accountant,Software,158,150,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000280,7380.21,2026-06-28,2,Thermal Label Printer,37,34,non_technical_user,Hardware,51,46,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000080,41404.86,2026-08-14,0,Inventory Analytics Module,54,68,shop_owner,Software,238,252,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000155,51661.47,2026-06-29,0,Thermal Label Printer,18,36,shop_owner,Hardware,357,375,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000367,57489.6,2026-12-01,0,Cloud POS Annual Seat,71,9,accountant,Software,236,174,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000297,30618.72,2026-10-09,0,Inventory Analytics Module,41,85,non_technical_user,Software,176,220,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000264,55858.06,2026-09-12,0,Thermal Label Printer,111,50,non_technical_user,Hardware,386,325,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000172,36533.7,2026-07-03,0,Inventory Analytics Module,6,30,shop_owner,Software,210,234,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000031,44404.8,2026-11-20,0,Countertop Cash Drawer,118,46,shop_owner,Hardware,464,392,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000146,14265.54,2026-09-21,0,Inventory Analytics Module,68,32,erroneous_user,Software,82,46,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000213,10352,2026-10-26,0,NFC Tap Payment Dock,49,44,non_technical_user,Hardware,200,195,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000001,48043.72,2026-09-09,0,Thermal Label Printer,83,46,shop_owner,Hardware,332,295,144.71,SKU-1001
+WH-SGP-03,in_stock,EXTRA-00001,48043.72,2026-09-09,0,Thermal Label Printer,83,46,shop_owner,Hardware,332,295,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000252,25647.6,2026-10-04,0,Countertop Cash Drawer,103,100,shop_owner,Hardware,268,265,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000141,2844.68,2026-06-02,-2,Receipt Paper Roll Pack,81,136,shop_owner,Supplies,197,254,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000226,4976.4,2026-10-26,0,Countertop Cash Drawer,78,143,non_technical_user,Hardware,52,117,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000187,31257.36,2026-08-09,0,Thermal Label Printer,40,7,shop_owner,Hardware,216,183,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000259,88426.8,2026-10-29,0,Cloud POS Annual Seat,62,84,shop_owner,Software,363,385,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000215,19358.24,2026-07-25,0,NFC Tap Payment Dock,23,28,shop_owner,Hardware,374,379,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000314,757.57,2026-08-01,4,Thermal Shipping Labels,4,69,shop_owner,Supplies,71,132,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000256,18470.1,2026-07-06,0,Countertop Cash Drawer,55,109,shop_owner,Hardware,193,247,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000054,5643.69,2026-07-24,0,Thermal Label Printer,2,116,shop_owner,Hardware,39,153,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000277,28797.29,2026-08-05,0,Thermal Label Printer,76,150,accountant,Hardware,199,273,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000300,4779.64,2026-06-16,0,Receipt Paper Roll Pack,77,93,shop_owner,Supplies,331,347,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000071,12423.6,2026-06-26,0,Cloud POS Annual Seat,8,143,shop_owner,Software,51,186,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000073,37418.7,2026-10-04,0,Countertop Cash Drawer,86,50,shop_owner,Hardware,391,355,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000381,17075.78,2026-10-26,0,Thermal Label Printer,62,24,non_technical_user,Hardware,118,80,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000126,170.72,2026-10-08,0,Thermal Shipping Labels,15,94,accountant,Supplies,16,95,10.67,SKU-1008
+WH-TYO-04,in_stock,STK-000372,3809.19,2026-06-06,0,Thermal Shipping Labels,63,52,shop_owner,Supplies,357,346,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000289,60922.91,2026-08-08,0,Thermal Label Printer,95,57,non_technical_user,Hardware,421,383,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000364,48015.72,2026-09-18,0,Inventory Analytics Module,60,73,shop_owner,Software,276,289,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000051,4192.56,2026-08-06,0,NFC Tap Payment Dock,46,2,non_technical_user,Hardware,81,37,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000008,21687.44,2026-06-25,0,NFC Tap Payment Dock,92,64,shop_owner,Hardware,419,391,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000324,34834.8,2026-07-26,0,Cloud POS Annual Seat,106,149,non_technical_user,Software,143,186,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000210,14067.9,2026-10-22,0,Countertop Cash Drawer,82,56,shop_owner,Hardware,147,121,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000241,53592,2026-07-31,0,Cloud POS Annual Seat,68,11,non_technical_user,Software,220,163,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000255,1493.8,2026-06-05,0,Thermal Shipping Labels,77,32,shop_owner,Supplies,140,95,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000351,19000.8,2026-10-27,0,Cloud POS Annual Seat,98,140,non_technical_user,Software,78,120,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000237,30967.94,2026-08-07,0,Thermal Label Printer,56,22,non_technical_user,Hardware,214,180,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000399,12589.77,2026-09-17,0,Thermal Label Printer,5,85,accountant,Hardware,87,167,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000294,5434.8,2026-07-18,0,NFC Tap Payment Dock,68,4,shop_owner,Hardware,105,41,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000296,2475.44,2026-07-20,0,Thermal Shipping Labels,16,0,shop_owner,Supplies,232,216,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000273,19427.1,2026-06-27,0,Countertop Cash Drawer,78,111,shop_owner,Hardware,203,236,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000102,2749.49,2026-10-18,0,Thermal Label Printer,81,117,shop_owner,Hardware,19,55,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000224,1617.28,2026-07-23,0,Receipt Paper Roll Pack,1,77,shop_owner,Supplies,112,188,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000160,16324.56,2026-09-19,0,Barcode Handheld Scanner,31,10,non_technical_user,Hardware,237,216,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000291,20354.49,2026-10-06,-4,Inventory Analytics Module,65,129,shop_owner,Software,117,185,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000349,384.12,2026-12-10,0,Thermal Shipping Labels,56,97,shop_owner,Supplies,36,77,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000398,3062.4,2026-09-07,0,Countertop Cash Drawer,62,102,non_technical_user,Hardware,32,72,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000173,20862.6,2026-06-13,-3,Countertop Cash Drawer,53,45,shop_owner,Hardware,218,213,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000028,2155.34,2026-06-15,0,Thermal Shipping Labels,35,40,shop_owner,Supplies,202,207,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000246,4086.52,2026-10-07,0,Receipt Paper Roll Pack,108,26,non_technical_user,Supplies,283,201,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000375,4418.64,2026-11-30,0,Receipt Paper Roll Pack,31,27,non_technical_user,Supplies,306,302,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000075,20097,2026-11-04,0,Countertop Cash Drawer,112,65,shop_owner,Hardware,210,163,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000234,5933.11,2026-08-22,0,Thermal Label Printer,23,8,non_technical_user,Hardware,41,26,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000319,1653.85,2026-11-28,0,Thermal Shipping Labels,5,131,shop_owner,Supplies,155,281,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000069,46017.78,2026-08-29,5,Thermal Label Printer,1,16,non_technical_user,Hardware,318,328,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000064,14327.04,2026-10-31,2,Barcode Handheld Scanner,60,93,shop_owner,Hardware,208,239,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000337,61237.44,2026-11-23,0,Inventory Analytics Module,108,28,non_technical_user,Software,352,272,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000374,1212.96,2026-07-13,0,Receipt Paper Roll Pack,102,114,shop_owner,Supplies,84,96,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000196,63092.4,2026-08-25,0,Cloud POS Annual Seat,116,42,shop_owner,Software,259,185,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000040,8885.52,2026-11-02,-4,Barcode Handheld Scanner,76,110,non_technical_user,Hardware,129,167,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000004,9265.04,2026-08-27,0,NFC Tap Payment Dock,8,136,non_technical_user,Hardware,179,307,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000359,69240.06,2026-09-28,0,Inventory Analytics Module,111,5,erroneous_user,Software,398,292,173.97,SKU-1006
+WH-CNX-02,in_stock,STK-000041,37229.58,2026-06-02,0,Inventory Analytics Module,5,108,non_technical_user,Software,214,317,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000278,7308,2026-07-18,0,Cloud POS Annual Seat,40,59,shop_owner,Software,30,49,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000063,736.23,2026-07-12,0,Thermal Shipping Labels,59,139,shop_owner,Supplies,69,149,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000266,3473.04,2026-12-08,0,Thermal Label Printer,12,92,shop_owner,Hardware,24,104,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000204,6405.84,2026-06-07,2,Barcode Handheld Scanner,37,24,non_technical_user,Hardware,93,78,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000373,2731.52,2026-08-02,0,Thermal Shipping Labels,2,36,shop_owner,Supplies,256,290,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000340,1328.48,2026-11-20,0,Receipt Paper Roll Pack,44,136,non_technical_user,Supplies,92,184,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000082,8155.85,2026-06-03,-1,NFC Tap Payment Dock,7,89,non_technical_user,Hardware,159,242,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000090,77708.4,2026-06-04,0,Cloud POS Annual Seat,43,79,non_technical_user,Software,319,355,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000088,35887.5,2026-08-03,3,Countertop Cash Drawer,91,31,non_technical_user,Hardware,375,312,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000030,38447.37,2026-07-01,0,Inventory Analytics Module,11,129,shop_owner,Software,221,339,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000195,2974.64,2026-06-06,0,Receipt Paper Roll Pack,60,9,accountant,Supplies,206,155,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000387,28860.72,2026-07-03,0,Barcode Handheld Scanner,107,62,accountant,Hardware,419,374,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000283,18757.2,2026-09-06,0,Cloud POS Annual Seat,29,26,shop_owner,Software,77,74,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000181,12632.4,2026-08-13,0,Countertop Cash Drawer,64,144,shop_owner,Hardware,132,212,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000162,31102.5,2026-07-03,0,Countertop Cash Drawer,107,55,shop_owner,Hardware,325,273,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000345,102068.4,2026-07-09,0,Cloud POS Annual Seat,70,16,shop_owner,Software,419,365,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000020,5212.84,2026-12-07,0,Receipt Paper Roll Pack,101,6,shop_owner,Supplies,361,266,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000147,24108,2026-11-10,0,Barcode Handheld Scanner,61,29,accountant,Hardware,350,318,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000379,1285.16,2026-12-14,0,Receipt Paper Roll Pack,95,41,non_technical_user,Supplies,89,35,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000346,9256.8,2026-06-01,0,Cloud POS Annual Seat,45,142,erroneous_user,Software,38,135,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000271,85990.8,2026-06-28,0,Cloud POS Annual Seat,76,72,shop_owner,Software,353,349,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000194,22202.4,2026-11-02,0,Countertop Cash Drawer,58,50,non_technical_user,Hardware,232,224,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000233,373.45,2026-07-11,0,Thermal Shipping Labels,12,74,shop_owner,Supplies,35,97,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000260,67720.8,2026-11-20,0,Cloud POS Annual Seat,47,99,shop_owner,Software,278,330,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000042,30823.23,2026-11-11,0,Thermal Label Printer,117,9,shop_owner,Hardware,213,105,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000021,981.92,2026-06-06,0,Receipt Paper Roll Pack,82,70,shop_owner,Supplies,68,56,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000343,58951.2,2026-08-23,0,Cloud POS Annual Seat,48,142,shop_owner,Software,242,336,243.6,SKU-1003
+WH-TYO-04,low_stock,STK-000243,115.52,2026-11-04,0,Receipt Paper Roll Pack,26,69,shop_owner,Supplies,8,51,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000212,15834,2026-10-03,0,Cloud POS Annual Seat,50,39,shop_owner,Software,65,54,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000395,34104,2026-08-12,0,Cloud POS Annual Seat,45,16,shop_owner,Software,140,111,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000378,35743.37,2026-08-05,0,Thermal Label Printer,106,102,non_technical_user,Hardware,247,243,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000287,6794.7,2026-07-10,0,Countertop Cash Drawer,73,95,accountant,Hardware,71,93,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000100,2686.32,2026-07-09,0,Barcode Handheld Scanner,15,113,non_technical_user,Hardware,39,137,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000106,21739.2,2026-06-28,-4,NFC Tap Payment Dock,97,65,accountant,Hardware,420,392,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000167,25324.25,2026-07-05,0,Thermal Label Printer,81,109,shop_owner,Hardware,175,203,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000383,2204.16,2026-08-12,0,Barcode Handheld Scanner,26,41,accountant,Hardware,32,47,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000177,15483.97,2026-06-01,0,Thermal Label Printer,36,118,non_technical_user,Hardware,107,189,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000247,2166,2026-08-07,0,Receipt Paper Roll Pack,36,9,erroneous_user,Supplies,150,123,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000320,11434.08,2026-08-28,0,Barcode Handheld Scanner,113,38,shop_owner,Hardware,166,91,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000092,16808.4,2026-09-25,0,Cloud POS Annual Seat,61,18,shop_owner,Software,69,26,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000208,32346.6,2026-08-31,0,Countertop Cash Drawer,84,89,non_technical_user,Hardware,338,343,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000186,12632.4,2026-10-24,0,Countertop Cash Drawer,26,20,non_technical_user,Hardware,132,126,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000107,15269.2,2026-08-29,0,NFC Tap Payment Dock,79,5,accountant,Hardware,295,221,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000046,19461.76,2026-09-22,0,NFC Tap Payment Dock,109,33,shop_owner,Hardware,376,300,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000157,44715.39,2026-10-01,0,Thermal Label Printer,18,69,shop_owner,Hardware,309,360,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000027,30582.72,2026-11-26,5,Barcode Handheld Scanner,88,16,shop_owner,Hardware,444,367,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000312,43065,2026-12-04,0,Countertop Cash Drawer,118,36,non_technical_user,Hardware,450,368,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000293,8074.56,2026-11-30,0,NFC Tap Payment Dock,31,6,shop_owner,Hardware,156,131,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000267,7162.24,2026-10-09,0,Receipt Paper Roll Pack,106,9,accountant,Supplies,496,399,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000333,6820.8,2026-12-12,0,Cloud POS Annual Seat,45,91,shop_owner,Software,28,74,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000032,22041.6,2026-07-14,0,Barcode Handheld Scanner,47,118,non_technical_user,Hardware,320,391,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000313,828.16,2026-12-05,0,NFC Tap Payment Dock,56,83,non_technical_user,Hardware,16,43,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000171,8613,2026-07-29,0,Countertop Cash Drawer,16,15,non_technical_user,Hardware,90,89,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000065,29667,2026-08-30,2,Countertop Cash Drawer,93,86,shop_owner,Hardware,310,301,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000305,30244.39,2026-11-06,0,Thermal Label Printer,90,54,non_technical_user,Hardware,209,173,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000175,1458.44,2026-06-14,1,Receipt Paper Roll Pack,49,54,non_technical_user,Supplies,101,105,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000097,32398.8,2026-10-06,0,Cloud POS Annual Seat,87,99,non_technical_user,Software,133,145,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000188,1099.01,2026-06-10,0,Thermal Shipping Labels,97,126,non_technical_user,Supplies,103,132,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000198,8248.47,2026-07-03,0,Thermal Label Printer,66,109,shop_owner,Hardware,57,100,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000060,11571.84,2026-10-05,0,Barcode Handheld Scanner,7,60,non_technical_user,Hardware,168,221,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000010,2838.22,2026-07-08,-3,Thermal Shipping Labels,44,120,erroneous_user,Supplies,266,345,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000228,234.74,2026-10-29,0,Thermal Shipping Labels,76,141,shop_owner,Supplies,22,87,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000288,3162.36,2026-06-19,0,Receipt Paper Roll Pack,46,75,non_technical_user,Supplies,219,248,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000109,23987.11,2026-07-23,0,NFC Tap Payment Dock,110,0,shop_owner,Hardware,462,352,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000119,38375.7,2026-11-12,0,Countertop Cash Drawer,52,40,shop_owner,Hardware,401,389,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000334,23281.44,2026-07-14,0,Barcode Handheld Scanner,77,70,erroneous_user,Hardware,338,331,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000096,29922.84,2026-06-12,0,Inventory Analytics Module,18,55,shop_owner,Software,172,209,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000348,14389.28,2026-09-21,0,NFC Tap Payment Dock,48,137,erroneous_user,Hardware,278,367,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000128,74054.4,2026-09-02,1,Cloud POS Annual Seat,88,80,non_technical_user,Software,304,295,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000052,24311.28,2026-07-01,0,Thermal Label Printer,107,132,shop_owner,Hardware,168,193,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000304,21894.48,2026-09-02,0,NFC Tap Payment Dock,108,10,erroneous_user,Hardware,423,325,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000217,18440.82,2026-12-06,0,Inventory Analytics Module,23,145,erroneous_user,Software,106,228,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000158,17236.08,2026-10-20,1,NFC Tap Payment Dock,34,10,shop_owner,Hardware,333,308,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000062,2816.88,2026-07-01,0,Thermal Shipping Labels,0,101,non_technical_user,Supplies,264,365,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000044,64716.84,2026-11-02,0,Inventory Analytics Module,37,1,non_technical_user,Software,372,336,173.97,SKU-1006
+WH-TYO-04,in_stock,EXTRA-00003,1718.36,2026-10-11,0,Receipt Paper Roll Pack,48,115,non_technical_user,Supplies,119,186,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000156,9643.2,2026-11-17,0,Barcode Handheld Scanner,76,81,shop_owner,Hardware,140,145,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000091,23446.5,2026-08-12,0,Countertop Cash Drawer,97,81,shop_owner,Hardware,245,229,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000130,25573.59,2026-06-28,0,Inventory Analytics Module,12,12,accountant,Software,147,147,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000262,8385.12,2026-10-03,0,NFC Tap Payment Dock,87,102,non_technical_user,Hardware,162,177,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000077,20862.6,2026-09-21,0,Countertop Cash Drawer,120,148,accountant,Hardware,218,246,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000209,45149.52,2026-08-15,0,Thermal Label Printer,104,42,shop_owner,Hardware,312,250,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000174,33782.1,2026-09-19,0,Countertop Cash Drawer,100,5,non_technical_user,Hardware,353,258,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000048,14372.4,2026-06-01,0,Cloud POS Annual Seat,91,144,non_technical_user,Software,59,112,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000134,28797.29,2026-06-15,0,Thermal Label Printer,34,137,non_technical_user,Hardware,199,302,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000202,19136.7,2026-10-11,0,Inventory Analytics Module,91,147,shop_owner,Software,110,166,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000236,722,2026-06-20,0,Receipt Paper Roll Pack,79,129,non_technical_user,Supplies,50,100,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000084,714.89,2026-10-16,0,Thermal Shipping Labels,33,63,non_technical_user,Supplies,67,97,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000344,4270.56,2026-06-25,0,Barcode Handheld Scanner,15,40,non_technical_user,Hardware,62,87,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000303,17633.28,2026-11-24,-2,Barcode Handheld Scanner,88,77,shop_owner,Hardware,256,247,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000034,17654.62,2026-08-27,0,Thermal Label Printer,91,63,shop_owner,Hardware,122,94,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000197,15635.76,2026-06-07,0,Barcode Handheld Scanner,49,104,non_technical_user,Hardware,227,282,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000200,3243.68,2026-09-06,0,Thermal Shipping Labels,67,67,erroneous_user,Supplies,304,304,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000335,4684.13,2026-06-29,0,Thermal Shipping Labels,101,30,non_technical_user,Supplies,439,368,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000038,63092.4,2026-08-06,0,Cloud POS Annual Seat,98,19,shop_owner,Software,259,180,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000306,52364.97,2026-10-25,0,Inventory Analytics Module,16,114,shop_owner,Software,301,399,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000336,9575.6,2026-12-02,0,NFC Tap Payment Dock,75,111,non_technical_user,Hardware,185,221,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000087,4505.28,2026-11-30,0,Receipt Paper Roll Pack,20,56,erroneous_user,Supplies,312,348,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000149,16770.24,2026-08-19,0,NFC Tap Payment Dock,115,135,shop_owner,Hardware,324,344,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000148,6946.08,2026-08-10,0,Thermal Label Printer,19,74,non_technical_user,Hardware,48,103,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000093,54452.61,2026-08-30,0,Inventory Analytics Module,62,37,erroneous_user,Software,313,288,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000022,48963.6,2026-10-01,0,Cloud POS Annual Seat,113,137,shop_owner,Software,201,225,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000137,18513.6,2026-10-11,0,Cloud POS Annual Seat,24,136,accountant,Software,76,188,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000138,14182.24,2026-09-06,4,NFC Tap Payment Dock,29,142,erroneous_user,Hardware,274,383,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000218,4037.28,2026-09-03,0,NFC Tap Payment Dock,20,9,non_technical_user,Hardware,78,67,51.76,SKU-1007
+WH-CNX-02,low_stock,STK-000221,1302.39,2026-07-05,4,Thermal Label Printer,13,77,shop_owner,Hardware,9,69,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000139,4303.12,2026-07-28,0,Receipt Paper Roll Pack,23,105,shop_owner,Supplies,298,380,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000272,8678.88,2026-09-09,0,Barcode Handheld Scanner,39,113,non_technical_user,Hardware,126,200,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000018,9474.3,2026-11-01,0,Countertop Cash Drawer,58,68,shop_owner,Hardware,99,109,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000059,22489.5,2026-08-06,0,Countertop Cash Drawer,95,66,shop_owner,Hardware,235,206,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000323,3133.48,2026-12-14,0,Receipt Paper Roll Pack,82,11,erroneous_user,Supplies,217,146,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000251,25934.7,2026-08-30,0,Countertop Cash Drawer,91,40,non_technical_user,Hardware,271,220,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000245,42834.16,2026-10-23,-2,Thermal Label Printer,15,116,shop_owner,Hardware,296,399,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000310,15911.28,2026-06-30,0,Barcode Handheld Scanner,25,35,non_technical_user,Hardware,231,241,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000067,8526,2026-09-24,0,Cloud POS Annual Seat,71,66,non_technical_user,Software,35,30,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000355,20595.12,2026-10-28,0,Barcode Handheld Scanner,68,49,accountant,Hardware,299,280,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000101,5124.24,2026-06-03,2,NFC Tap Payment Dock,50,87,shop_owner,Hardware,99,134,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000131,18666.48,2026-06-03,-2,Barcode Handheld Scanner,102,149,shop_owner,Hardware,271,320,68.88,SKU-1002
+WH-BKK-01,low_stock,STK-000350,68.88,2026-12-04,0,Barcode Handheld Scanner,69,144,non_technical_user,Hardware,1,76,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000327,35309.24,2026-06-29,0,Thermal Label Printer,5,123,shop_owner,Hardware,244,362,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000368,48189.69,2026-09-07,0,Inventory Analytics Module,1,96,shop_owner,Software,277,372,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000169,85747.2,2026-06-07,0,Cloud POS Annual Seat,68,62,shop_owner,Software,352,346,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000376,8827.31,2026-11-23,0,Thermal Label Printer,96,80,erroneous_user,Hardware,61,45,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000269,6801.37,2026-08-06,0,Thermal Label Printer,30,138,shop_owner,Hardware,47,155,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000261,11142.67,2026-10-29,0,Thermal Label Printer,24,33,shop_owner,Hardware,77,86,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000244,6470,2026-07-07,-2,NFC Tap Payment Dock,26,60,shop_owner,Hardware,125,161,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000366,8230.2,2026-10-04,0,Countertop Cash Drawer,80,35,erroneous_user,Hardware,86,41,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000329,11853.04,2026-12-13,0,NFC Tap Payment Dock,16,57,erroneous_user,Hardware,229,270,51.76,SKU-1007
+WH-CNX-02,low_stock,STK-000388,730.8,2026-06-28,0,Cloud POS Annual Seat,1,18,non_technical_user,Software,3,20,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000115,52529.73,2026-07-26,0,Thermal Label Printer,113,78,accountant,Hardware,363,328,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000016,41676.48,2026-08-29,0,Thermal Label Printer,32,62,non_technical_user,Hardware,288,318,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000341,49233.51,2026-11-22,3,Inventory Analytics Module,85,80,shop_owner,Software,283,275,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000164,27827.52,2026-10-03,5,Barcode Handheld Scanner,110,80,shop_owner,Hardware,404,369,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000240,8178.08,2026-07-17,0,NFC Tap Payment Dock,28,108,shop_owner,Hardware,158,238,51.76,SKU-1007
+WH-CNX-02,low_stock,STK-000014,95.7,2026-08-28,0,Countertop Cash Drawer,8,58,shop_owner,Hardware,1,51,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000111,6262.96,2026-08-04,0,NFC Tap Payment Dock,90,40,shop_owner,Hardware,121,71,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000191,5454.9,2026-08-11,0,Countertop Cash Drawer,56,24,non_technical_user,Hardware,57,25,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000342,3179.66,2026-06-25,2,Thermal Shipping Labels,102,10,shop_owner,Supplies,298,204,10.67,SKU-1008
+WH-TYO-04,in_stock,STK-000095,24403.5,2026-07-07,0,Countertop Cash Drawer,14,10,shop_owner,Hardware,255,251,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000170,20097,2026-11-24,0,Countertop Cash Drawer,86,146,accountant,Hardware,210,270,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000274,19393.92,2026-09-17,0,Thermal Label Printer,60,74,shop_owner,Hardware,134,148,144.71,SKU-1001
+WH-SGP-03,in_stock,STK-000122,5443.88,2026-07-16,0,Receipt Paper Roll Pack,103,118,accountant,Supplies,377,392,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000023,8954.4,2026-11-18,0,Barcode Handheld Scanner,43,82,non_technical_user,Hardware,130,169,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000013,18322.08,2026-08-07,0,Barcode Handheld Scanner,70,83,shop_owner,Hardware,266,279,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000079,25225.65,2026-07-24,0,Inventory Analytics Module,21,146,non_technical_user,Software,145,270,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000037,1461.79,2026-07-10,0,Thermal Shipping Labels,88,20,shop_owner,Supplies,137,69,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000338,58462.84,2026-08-08,0,Thermal Label Printer,37,28,non_technical_user,Hardware,404,395,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000393,41899.2,2026-07-20,-2,Cloud POS Annual Seat,38,102,shop_owner,Software,172,238,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000057,13743.63,2026-10-07,0,Inventory Analytics Module,20,49,shop_owner,Software,79,108,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000238,14546.4,2026-08-29,0,Countertop Cash Drawer,105,142,erroneous_user,Hardware,152,189,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000026,34739.1,2026-10-05,0,Countertop Cash Drawer,15,14,erroneous_user,Hardware,363,362,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000151,2784.87,2026-09-25,0,Thermal Shipping Labels,16,138,shop_owner,Supplies,261,383,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000024,65528.4,2026-06-12,0,Cloud POS Annual Seat,34,89,non_technical_user,Software,269,324,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000235,12058.2,2026-06-21,0,Countertop Cash Drawer,38,23,non_technical_user,Hardware,126,111,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000058,5167.8,2026-07-08,0,Countertop Cash Drawer,16,16,shop_owner,Hardware,54,54,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000203,34296.27,2026-10-23,0,Thermal Label Printer,15,139,shop_owner,Hardware,237,361,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000250,554.84,2026-10-11,0,Thermal Shipping Labels,6,27,shop_owner,Supplies,52,73,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000370,72545.49,2026-12-01,0,Inventory Analytics Module,91,46,shop_owner,Software,417,372,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000369,2368.16,2026-09-17,0,Receipt Paper Roll Pack,77,25,non_technical_user,Supplies,164,112,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000165,4449.39,2026-09-12,0,Thermal Shipping Labels,109,67,shop_owner,Supplies,417,375,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000386,4880.7,2026-08-26,0,Countertop Cash Drawer,28,113,shop_owner,Hardware,51,136,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000118,65041.2,2026-08-08,0,Cloud POS Annual Seat,38,1,shop_owner,Software,267,230,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000309,12873.78,2026-08-21,0,Inventory Analytics Module,90,75,non_technical_user,Software,74,59,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000389,4968.96,2026-06-04,-2,NFC Tap Payment Dock,69,81,shop_owner,Hardware,96,110,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000105,19975.2,2026-10-02,-4,Cloud POS Annual Seat,103,37,shop_owner,Software,82,20,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000249,27526.8,2026-07-07,0,Cloud POS Annual Seat,79,82,shop_owner,Software,113,116,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000331,4385.37,2026-07-05,-4,Thermal Shipping Labels,88,50,non_technical_user,Supplies,411,377,10.67,SKU-1008
+WH-TYO-04,in_stock,STK-000339,2752.86,2026-10-08,-3,Thermal Shipping Labels,57,127,erroneous_user,Supplies,258,331,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000085,29665.55,2026-08-07,2,Thermal Label Printer,52,45,accountant,Hardware,205,196,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000302,4037.28,2026-08-11,-2,NFC Tap Payment Dock,60,79,shop_owner,Hardware,78,99,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000392,32184.45,2026-07-14,0,Inventory Analytics Module,117,42,non_technical_user,Software,185,110,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000356,5573.84,2026-07-07,0,Receipt Paper Roll Pack,83,45,accountant,Supplies,386,348,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000216,1299.6,2026-06-17,0,Receipt Paper Roll Pack,117,83,shop_owner,Supplies,90,56,14.44,SKU-1004
+WH-BKK-01,low_stock,STK-000353,310.56,2026-08-20,0,NFC Tap Payment Dock,2,103,erroneous_user,Hardware,6,107,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000286,40535.01,2026-11-24,0,Inventory Analytics Module,39,45,erroneous_user,Software,233,239,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000056,5952.4,2026-09-11,0,NFC Tap Payment Dock,5,41,shop_owner,Hardware,115,151,51.76,SKU-1007
+WH-BKK-01,in_stock,EXTRA-00004,9265.04,2026-08-27,0,NFC Tap Payment Dock,8,136,non_technical_user,Hardware,179,307,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000281,6685.72,2026-08-22,0,Receipt Paper Roll Pack,103,16,non_technical_user,Supplies,463,376,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000142,12525.92,2026-10-01,0,NFC Tap Payment Dock,93,21,shop_owner,Hardware,242,170,51.76,SKU-1007
+WH-SGP-03,in_stock,STK-000189,3115.64,2026-11-23,0,Thermal Shipping Labels,12,91,accountant,Supplies,292,371,10.67,SKU-1008
+WH-TYO-04,in_stock,STK-000135,1440.45,2026-08-24,0,Thermal Shipping Labels,19,87,erroneous_user,Supplies,135,203,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000089,6890.4,2026-08-10,0,Countertop Cash Drawer,37,63,shop_owner,Hardware,72,98,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000124,1458.44,2026-11-24,0,Receipt Paper Roll Pack,75,107,erroneous_user,Supplies,101,133,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000299,63336,2026-11-12,0,Cloud POS Annual Seat,96,128,non_technical_user,Software,260,292,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000047,14878.08,2026-07-19,0,Barcode Handheld Scanner,41,6,shop_owner,Hardware,216,181,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000253,27487.26,2026-11-10,0,Inventory Analytics Module,66,76,non_technical_user,Software,158,168,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000127,4100.96,2026-12-12,0,Receipt Paper Roll Pack,61,136,non_technical_user,Supplies,284,359,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000223,17857.2,2026-08-11,0,NFC Tap Payment Dock,31,80,erroneous_user,Hardware,345,394,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000163,6436.89,2026-08-30,0,Inventory Analytics Module,26,96,shop_owner,Software,37,107,173.97,SKU-1006
+WH-CNX-02,in_stock,STK-000053,4274.24,2026-10-29,0,Receipt Paper Roll Pack,86,99,non_technical_user,Supplies,296,309,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000136,76246.8,2026-11-14,0,Cloud POS Annual Seat,51,21,non_technical_user,Software,313,283,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000025,19906.32,2026-07-23,0,Barcode Handheld Scanner,99,107,non_technical_user,Hardware,289,297,68.88,SKU-1002
+WH-CNX-02,low_stock,STK-000360,344.4,2026-10-16,0,Barcode Handheld Scanner,87,119,accountant,Hardware,5,37,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000199,15498,2026-07-01,0,Barcode Handheld Scanner,48,65,non_technical_user,Hardware,225,242,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000045,18266.85,2026-11-16,1,Inventory Analytics Module,28,125,non_technical_user,Software,105,201,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000328,3061.28,2026-09-11,-4,Receipt Paper Roll Pack,28,61,non_technical_user,Supplies,212,249,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000099,3932.47,2026-08-07,0,Thermal Shipping Labels,45,40,non_technical_user,Supplies,376,371,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000050,4630.78,2026-11-06,-2,Thermal Shipping Labels,106,7,non_technical_user,Supplies,434,337,10.67,SKU-1008
+WH-TYO-04,in_stock,STK-000061,23153.6,2026-12-01,0,Thermal Label Printer,110,52,non_technical_user,Hardware,160,102,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000219,61585.38,2026-11-27,-2,Inventory Analytics Module,115,71,non_technical_user,Software,354,312,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000384,9046.44,2026-11-12,-1,Inventory Analytics Module,87,132,non_technical_user,Software,52,98,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000397,96709.2,2026-06-12,0,Cloud POS Annual Seat,73,26,shop_owner,Software,397,350,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000201,5538.32,2026-09-11,-1,NFC Tap Payment Dock,1,9,shop_owner,Hardware,107,116,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000361,1138.72,2026-10-03,0,NFC Tap Payment Dock,32,65,shop_owner,Hardware,22,55,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000003,1718.36,2026-10-11,0,Receipt Paper Roll Pack,48,115,non_technical_user,Supplies,119,186,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000112,26965.35,2026-07-21,0,Inventory Analytics Module,13,125,accountant,Software,155,267,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000214,52712.91,2026-07-15,0,Inventory Analytics Module,87,45,non_technical_user,Software,303,261,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000391,375.44,2026-11-06,0,Receipt Paper Roll Pack,11,28,non_technical_user,Supplies,26,43,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000190,2588,2026-07-03,0,NFC Tap Payment Dock,103,105,erroneous_user,Hardware,50,52,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000114,4938.48,2026-10-31,0,Receipt Paper Roll Pack,106,16,non_technical_user,Supplies,342,252,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000311,64194.93,2026-10-28,0,Inventory Analytics Module,102,65,shop_owner,Software,369,332,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000017,3638.47,2026-08-23,0,Thermal Shipping Labels,35,91,accountant,Supplies,341,397,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000268,31293.9,2026-09-16,0,Countertop Cash Drawer,63,37,shop_owner,Hardware,327,301,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000317,15062.16,2026-07-12,0,NFC Tap Payment Dock,84,137,shop_owner,Hardware,291,344,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000182,3275.69,2026-11-13,-1,Thermal Shipping Labels,34,9,non_technical_user,Supplies,307,283,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000086,22616.1,2026-06-09,0,Inventory Analytics Module,88,66,shop_owner,Software,130,108,173.97,SKU-1006
+WH-CNX-02,in_stock,STK-000081,35663.85,2026-08-16,0,Inventory Analytics Module,87,67,shop_owner,Software,205,185,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000400,3947.9,2026-06-03,0,Thermal Shipping Labels,93,120,non_technical_user,Supplies,370,397,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000232,37758,2026-08-16,0,Cloud POS Annual Seat,103,84,non_technical_user,Software,155,136,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000002,2410.8,2026-10-29,0,Barcode Handheld Scanner,22,28,erroneous_user,Hardware,35,41,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000315,5155.08,2026-09-22,0,Receipt Paper Roll Pack,88,49,shop_owner,Supplies,357,318,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000220,90862.8,2026-09-29,2,Cloud POS Annual Seat,21,32,non_technical_user,Software,373,382,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000270,1790.56,2026-10-07,0,Receipt Paper Roll Pack,61,134,non_technical_user,Supplies,124,197,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000108,17220,2026-07-04,0,Barcode Handheld Scanner,60,76,shop_owner,Hardware,250,266,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000159,2070.4,2026-08-06,0,NFC Tap Payment Dock,60,45,shop_owner,Hardware,40,25,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000227,61759.35,2026-06-07,0,Inventory Analytics Module,99,30,non_technical_user,Software,355,286,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000176,20181.84,2026-08-20,0,Barcode Handheld Scanner,15,51,non_technical_user,Hardware,293,329,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000035,29226.96,2026-08-13,0,Inventory Analytics Module,110,60,non_technical_user,Software,168,118,173.97,SKU-1006
+WH-TYO-04,in_stock,STK-000282,14740.32,2026-07-27,0,Barcode Handheld Scanner,91,89,shop_owner,Hardware,214,212,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000185,59475.81,2026-10-19,0,Thermal Label Printer,114,51,non_technical_user,Hardware,411,348,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000322,7132.77,2026-07-19,-4,Inventory Analytics Module,32,10,shop_owner,Software,41,23,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000083,41899.2,2026-06-28,0,Cloud POS Annual Seat,117,26,non_technical_user,Software,172,81,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000072,8265.6,2026-08-01,0,Barcode Handheld Scanner,52,145,shop_owner,Hardware,120,213,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000117,9023.28,2026-10-31,0,Barcode Handheld Scanner,108,120,non_technical_user,Hardware,131,143,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000121,16527.15,2026-10-20,0,Inventory Analytics Module,20,36,shop_owner,Software,95,111,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000275,16651.8,2026-07-15,0,Countertop Cash Drawer,62,97,non_technical_user,Hardware,174,209,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000358,1487.32,2026-08-27,0,Receipt Paper Roll Pack,1,84,accountant,Supplies,103,186,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000284,17226,2026-12-13,0,Countertop Cash Drawer,70,2,non_technical_user,Hardware,180,112,95.7,SKU-1005
+WH-TYO-04,in_stock,STK-000074,39839.13,2026-08-11,0,Inventory Analytics Module,101,32,non_technical_user,Software,229,160,173.97,SKU-1006
+WH-CNX-02,in_stock,STK-000043,51321.15,2026-09-05,0,Inventory Analytics Module,100,72,shop_owner,Software,295,267,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000354,39219.6,2026-06-17,5,Cloud POS Annual Seat,27,44,accountant,Software,161,173,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000207,10538.64,2026-10-31,0,Barcode Handheld Scanner,58,121,shop_owner,Hardware,153,216,68.88,SKU-1002
+WH-CNX-02,in_stock,STK-000168,12811.68,2026-06-25,0,Barcode Handheld Scanner,49,46,shop_owner,Hardware,186,183,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000066,50451.3,2026-09-03,0,Inventory Analytics Module,73,2,accountant,Software,290,219,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000206,231.04,2026-10-02,4,Receipt Paper Roll Pack,43,138,shop_owner,Supplies,16,107,14.44,SKU-1004
+WH-SGP-03,in_stock,STK-000039,72592.8,2026-08-09,0,Cloud POS Annual Seat,77,127,non_technical_user,Software,298,348,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000362,9261.44,2026-07-01,0,Thermal Label Printer,81,64,non_technical_user,Hardware,64,47,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000104,39141.3,2026-11-24,0,Countertop Cash Drawer,97,15,accountant,Hardware,409,327,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000325,13569.36,2026-06-05,-1,Barcode Handheld Scanner,65,65,accountant,Hardware,197,198,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000125,9989.68,2026-09-20,0,NFC Tap Payment Dock,13,144,non_technical_user,Hardware,193,324,51.76,SKU-1007
+WH-BKK-01,in_stock,STK-000357,6780.56,2026-08-20,0,NFC Tap Payment Dock,43,114,shop_owner,Hardware,131,202,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000011,2064.92,2026-08-10,0,Receipt Paper Roll Pack,75,125,non_technical_user,Supplies,143,193,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000078,8954.48,2026-10-13,0,NFC Tap Payment Dock,54,58,shop_owner,Hardware,173,177,51.76,SKU-1007
+WH-CNX-02,in_stock,STK-000279,1703.92,2026-06-04,0,Receipt Paper Roll Pack,11,149,non_technical_user,Supplies,118,256,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000371,49059.54,2026-06-22,0,Inventory Analytics Module,4,118,non_technical_user,Software,282,396,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000180,6124.8,2026-08-25,0,Countertop Cash Drawer,102,89,shop_owner,Hardware,64,51,95.7,SKU-1005
+WH-CNX-02,in_stock,STK-000307,2209.32,2026-06-02,0,Receipt Paper Roll Pack,20,9,accountant,Supplies,153,142,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000049,90619.2,2026-11-22,0,Cloud POS Annual Seat,59,76,shop_owner,Software,372,389,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000265,15483.97,2026-10-28,0,Thermal Label Printer,13,44,non_technical_user,Hardware,107,138,144.71,SKU-1001
+WH-TYO-04,in_stock,STK-000029,3286.36,2026-07-24,0,Thermal Shipping Labels,69,64,shop_owner,Supplies,308,303,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000132,19561.92,2026-06-22,5,Barcode Handheld Scanner,27,54,non_technical_user,Hardware,284,306,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000365,27178.8,2026-11-13,2,Countertop Cash Drawer,107,67,shop_owner,Hardware,284,242,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000239,26617.41,2026-08-07,0,Inventory Analytics Module,30,121,non_technical_user,Software,153,244,173.97,SKU-1006
+WH-BKK-01,in_stock,STK-000110,37268.02,2026-10-06,0,Cloud POS Annual Seat,66,84,non_technical_user,Software,153,171,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000292,22430.05,2026-08-07,-5,Thermal Label Printer,116,36,accountant,Hardware,155,80,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000154,30241.2,2026-12-12,0,Countertop Cash Drawer,119,150,erroneous_user,Hardware,316,347,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000036,2772.48,2026-09-06,0,Receipt Paper Roll Pack,46,53,accountant,Supplies,192,199,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000161,96709.2,2026-11-15,0,Cloud POS Annual Seat,68,49,shop_owner,Software,397,378,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000263,19079.76,2026-08-21,0,Barcode Handheld Scanner,98,2,non_technical_user,Hardware,277,181,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000254,37027.2,2026-10-21,4,Cloud POS Annual Seat,37,64,shop_owner,Software,152,175,243.6,SKU-1003
+WH-BKK-01,low_stock,STK-000332,0,2026-12-01,-2,Thermal Shipping Labels,12,128,erroneous_user,Supplies,0,117,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000301,30099.68,2026-08-06,0,Thermal Label Printer,68,145,non_technical_user,Hardware,208,285,144.71,SKU-1001
+WH-CNX-02,in_stock,STK-000007,28988.4,2026-07-30,0,Cloud POS Annual Seat,37,29,accountant,Software,119,111,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000318,23625.84,2026-06-10,1,Barcode Handheld Scanner,12,12,shop_owner,Hardware,343,342,68.88,SKU-1002
+WH-TYO-04,in_stock,STK-000211,43604.4,2026-11-01,0,Cloud POS Annual Seat,78,51,accountant,Software,179,152,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000290,101337.6,2026-06-23,0,Cloud POS Annual Seat,115,84,accountant,Software,416,385,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000019,16938.9,2026-06-09,1,Countertop Cash Drawer,12,85,shop_owner,Hardware,177,249,95.7,SKU-1005
+WH-SGP-03,in_stock,STK-000152,1891.64,2026-10-25,0,Receipt Paper Roll Pack,77,62,non_technical_user,Supplies,131,116,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000330,79413.6,2026-07-06,1,Cloud POS Annual Seat,115,2,shop_owner,Software,326,212,243.6,SKU-1003
+WH-BKK-01,in_stock,STK-000390,1856.58,2026-10-18,-2,Thermal Shipping Labels,7,116,non_technical_user,Supplies,174,285,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000005,47175.46,2026-09-15,1,Thermal Label Printer,77,123,accountant,Hardware,326,371,144.71,SKU-1001
+WH-BKK-01,in_stock,STK-000055,14602.56,2026-06-21,0,Barcode Handheld Scanner,65,44,shop_owner,Hardware,212,191,68.88,SKU-1002
+WH-BKK-01,in_stock,EXTRA-00002,2410.8,2026-10-29,0,Barcode Handheld Scanner,22,28,erroneous_user,Hardware,35,41,68.88,SKU-1002
+WH-SGP-03,in_stock,STK-000179,63579.6,2026-07-16,0,Cloud POS Annual Seat,57,36,accountant,Software,261,240,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000120,924.16,2026-06-04,0,Receipt Paper Roll Pack,10,32,non_technical_user,Supplies,64,86,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000094,6780.56,2026-06-20,0,NFC Tap Payment Dock,20,56,accountant,Hardware,131,167,51.76,SKU-1007
+WH-SGP-03,low_stock,STK-000225,487.2,2026-06-16,0,Cloud POS Annual Seat,7,31,accountant,Software,2,26,243.6,SKU-1003
+WH-BKK-01,low_stock,STK-000363,0,2026-07-15,0,Cloud POS Annual Seat,91,130,non_technical_user,Software,0,39,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000347,1034.99,2026-12-13,0,Thermal Shipping Labels,48,23,erroneous_user,Supplies,97,72,10.67,SKU-1008
+WH-CNX-02,in_stock,STK-000385,25578,2026-09-01,0,Cloud POS Annual Seat,28,95,shop_owner,Software,105,172,243.6,SKU-1003
+WH-CNX-02,in_stock,STK-000098,32155.2,2026-11-05,0,Cloud POS Annual Seat,76,141,shop_owner,Software,132,197,243.6,SKU-1003
+WH-TYO-04,in_stock,STK-000076,4406.71,2026-07-11,1,Thermal Shipping Labels,43,26,shop_owner,Supplies,413,395,10.67,SKU-1008
+WH-SGP-03,in_stock,STK-000113,6281.4,2026-07-09,0,Receipt Paper Roll Pack,84,7,shop_owner,Supplies,435,358,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000144,29954.1,2026-07-04,-2,Countertop Cash Drawer,44,118,shop_owner,Hardware,313,389,95.7,SKU-1005
+WH-BKK-01,in_stock,STK-000166,1256.28,2026-11-16,0,Receipt Paper Roll Pack,21,138,accountant,Supplies,87,204,14.44,SKU-1004
+WH-CNX-02,in_stock,STK-000012,1992.72,2026-08-19,0,Receipt Paper Roll Pack,4,5,shop_owner,Supplies,138,139,14.44,SKU-1004
+WH-TYO-04,in_stock,STK-000242,27552,2026-10-23,3,Barcode Handheld Scanner,108,47,erroneous_user,Hardware,400,336,68.88,SKU-1002
+WH-BKK-01,in_stock,STK-000068,2560.8,2026-07-16,-1,Thermal Shipping Labels,74,91,erroneous_user,Supplies,240,258,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000248,12888.24,2026-10-14,0,NFC Tap Payment Dock,43,110,erroneous_user,Hardware,249,316,51.76,SKU-1007
+WH-TYO-04,in_stock,STK-000394,1140.76,2026-09-07,0,Receipt Paper Roll Pack,53,4,shop_owner,Supplies,79,30,14.44,SKU-1004
+WH-BKK-01,in_stock,STK-000192,9742.32,2026-09-08,0,Inventory Analytics Module,3,43,shop_owner,Software,56,96,173.97,SKU-1006
+WH-SGP-03,in_stock,STK-000193,54810,2026-09-29,0,Cloud POS Annual Seat,98,24,non_technical_user,Software,225,151,243.6,SKU-1003
+WH-SGP-03,in_stock,STK-000308,43847.13,2026-10-18,0,Thermal Label Printer,77,132,erroneous_user,Hardware,303,358,144.71,SKU-1001
+WH-CNX-02,low_stock,STK-000145,138.71,2026-09-02,0,Thermal Shipping Labels,13,95,erroneous_user,Supplies,13,95,10.67,SKU-1008
+WH-BKK-01,in_stock,STK-000006,17598.4,2026-11-16,0,NFC Tap Payment Dock,100,44,accountant,Hardware,340,284,51.76,SKU-1007

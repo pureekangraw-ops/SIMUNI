@@ -1,0 +1,101 @@
+invoice_id,transaction_date,customer_id,customer_name,persona_type,sku,product_name,category,quantity,unit_price,discount_amount,tax_amount,line_total,payment_method,status,currency
+INV-000001,2026-03-11,CUST-0102,Kestrel Retail Group,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,10,447.88,0,313.52,4792.32,Bank Transfer,completed,THB
+INV-000002,2026-11-27,CUST-0104,Silverline Studio,accountant,SKU-1005,Countertop Cash Drawer,Hardware,1,160.79,0,11.26,172.05,PromptPay,completed,THB
+INV-000003,2026-03-12,CUST-0111,Solstice Electronics,standard_customer,SKU-1007,NFC Tap Payment Dock,Hardware,5,86.81,0,30.38,464.43,Bank Transfer,completed,THB
+INV-000004,2026-09-12,CUST-0109,Crescent Coffee Roasters,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,10,462.34,0,323.64,4947.04,Invoice Net-30,completed,THB
+INV-000005,2026-12-07,CUST-0101,Northstar Supply Co.,standard_customer,SKU-1008,Thermal Shipping Labels,Supplies,1,18.64,1.86,1.17,17.95,Bank Transfer,completed,THB
+INV-000006,2026-11-03,CUST-0103,Mekong Goods Trading,standard_customer,SKU-1006,Inventory Analytics Module,Software,3,306.35,0,64.33,983.38,Invoice Net-30,completed,THB
+INV-000007,2026-04-08,CUST-0107,Lanna Craft House,shop_owner,SKU-1006,Inventory Analytics Module,Software,2,308.6,0,43.2,660.4,Credit Card,completed,THB
+INV-000008,2026-06-12,CUST-0109,Crescent Coffee Roasters,erroneous_user,SKU-1005,Countertop Cash Drawer,Hardware,1,171.99,0,12.04,184.03,Invoice Net-30,completed,THB
+INV-000009,2026-04-02,CUST-0108,Apex Office Systems,standard_customer,SKU-1006,Inventory Analytics Module,Software,8,334.37,0,187.25,2862.21,Bank Transfer,completed,THB
+INV-000010,2026-11-27,CUST-0101,Northstar Supply Co.,accountant,SKU-1008,Thermal Shipping Labels,Supplies,10,17.22,0,12.05,184.25,Invoice Net-30,completed,THB
+INV-000011,2026-05-31,CUST-0106,Bluefin Logistics,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,5,381.1,0,133.39,2038.89,PromptPay,completed,THB
+INV-000012,2026-12-11,CUST-0107,Lanna Craft House,non_technical_user,SKU-1005,Countertop Cash Drawer,Hardware,10,158.09,0,110.66,1691.56,Bank Transfer,completed,THB
+INV-000013,2026-01-08,CUST-0111,Solstice Electronics,shop_owner,SKU-1003,Cloud POS Annual Seat,Software,12,456.22,821.2,325.74,4979.18,Invoice Net-30,completed,THB
+INV-000014,2026-04-05,CUST-0112,Banyan Home Goods,standard_customer,SKU-1005,Countertop Cash Drawer,Hardware,4,169.2,0,47.38,724.18,Bank Transfer,completed,THB
+INV-000015,2026-12-22,CUST-0101,Northstar Supply Co.,shop_owner,SKU-1004,Receipt Paper Roll Pack,Supplies,11,25.44,0,19.59,299.43,PromptPay,completed,THB
+INV-000016,2026-12-25,CUST-0102,Kestrel Retail Group,accountant,SKU-1004,Receipt Paper Roll Pack,Supplies,1,28.62,0,2,30.62,Bank Transfer,completed,THB
+INV-000017,2026-11-24,CUST-0110,Veridian Apparel,shop_owner,SKU-1008,Thermal Shipping Labels,Supplies,1,18,0,1.26,19.26,Invoice Net-30,completed,THB
+INV-000018,2026-01-09,CUST-0105,Harborview Mart,shop_owner,SKU-1003,Cloud POS Annual Seat,Software,4,444.34,0,124.42,1901.78,Invoice Net-30,completed,THB
+INV-000019,2026-12-24,CUST-0103,Mekong Goods Trading,accountant,SKU-1004,Receipt Paper Roll Pack,Supplies,1,24.55,0,1.72,26.27,Invoice Net-30,completed,THB
+INV-000020,2026-05-26,CUST-0102,Kestrel Retail Group,non_technical_user,SKU-1003,Cloud POS Annual Seat,Software,8,478.18,0,267.78,4093.22,Credit Card,completed,THB
+INV-000021,2026-10-07,CUST-0107,Lanna Craft House,accountant,SKU-1001,Thermal Label Printer,Hardware,5,279.92,0,97.97,1497.57,PromptPay,completed,THB
+INV-000022,2026-01-08,CUST-0112,Banyan Home Goods,accountant,SKU-1002,Barcode Handheld Scanner,Hardware,1,113.78,0,7.96,121.74,Invoice Net-30,completed,THB
+INV-000023,2026-07-09,CUST-0110,Veridian Apparel,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,7,422.81,177.58,194.75,2976.84,Bank Transfer,completed,THB
+INV-000024,2026-09-01,CUST-0102,Kestrel Retail Group,erroneous_user,SKU-1007,NFC Tap Payment Dock,Hardware,6,100.31,0,42.13,590.94,Bank Transfer,completed,THB
+INV-000025,2026-09-15,CUST-0103,Mekong Goods Trading,shop_owner,SKU-1008,Thermal Shipping Labels,Supplies,5,20.67,0,7.23,110.58,Credit Card,completed,THB
+INV-000026,2026-07-09,CUST-0103,Mekong Goods Trading,standard_customer,SKU-1008,Thermal Shipping Labels,Supplies,6,18.14,0,7.62,116.46,PromptPay,completed,THB
+INV-000027,2026-01-09,CUST-0110,Veridian Apparel,shop_owner,SKU-1002,Barcode Handheld Scanner,Hardware,11,135.31,163.73,92.73,1417.41,Bank Transfer,completed,THB
+INV-000028,2026-12-27,CUST-0104,Silverline Studio,standard_customer,SKU-1008,Thermal Shipping Labels,Supplies,10,18.04,0,12.63,193.03,Bank Transfer,completed,THB
+INV-000025,2026-09-15,CUST-0103,Mekong Goods Trading,shop_owner,SKU-1008,Thermal Shipping Labels,Supplies,5,20.67,0,7.23,110.58,Credit Card,completed,THB
+INV-000004,2026-09-12,CUST-0109,Crescent Coffee Roasters,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,10,462.34,0,323.64,4947.04,Invoice Net-30,completed,THB
+INV-000031,2026-06-23,CUST-0104,Silverline Studio,non_technical_user,SKU-1004,Receipt Paper Roll Pack,Supplies,-5,24.24,0,-8.48,-129.68,Credit Card,refunded,THB
+INV-000032,2026-08-29,CUST-0108,Apex Office Systems,standard_customer,SKU-1005,Countertop Cash Drawer,Hardware,2,156.86,0,21.96,335.68,Credit Card,completed,THB
+INV-000033,2026-06-12,CUST-0105,Harborview Mart,shop_owner,SKU-1004,Receipt Paper Roll Pack,Supplies,8,23.96,0,13.42,205.1,Credit Card,completed,THB
+INV-000034,2026-07-08,CUST-0107,Lanna Craft House,non_technical_user,SKU-1001,Thermal Label Printer,Hardware,7,278.83,97.59,129.8,1984.02,PromptPay,completed,THB
+INV-000035,2026-03-08,CUST-0108,Apex Office Systems,accountant,SKU-1008,Thermal Shipping Labels,Supplies,2,17.18,0,2.41,-12.96,Credit Card,completed,THB
+INV-000036,2026-05-29,CUST-0103,Mekong Goods Trading,erroneous_user,SKU-1006,Inventory Analytics Module,Software,3,279.36,0,58.67,896.75,PromptPay,completed,THB
+INV-000037,2026-06-14,CUST-0105,Harborview Mart,non_technical_user,SKU-1004,Receipt Paper Roll Pack,Supplies,8,22.57,0,12.64,193.2,Credit Card,completed,THB
+INV-000038,2026/04/23,CUST-0102,Kestrel Retail Group,non_technical_user,SKU-1004,Receipt Paper Roll Pack,Supplies,10,25.75,0,18.03,275.53,Invoice Net-30,completed,THB
+INV-000039,2026-02-20,CUST-0103,Mekong Goods Trading,standard_customer,SKU-1005,Countertop Cash Drawer,Hardware,9,177.24,0,111.66,1706.82,Credit Card,completed,THB
+INV-000040,2026-06-12,CUST-0106,Bluefin Logistics,standard_customer,SKU-1008,Thermal Shipping Labels,Supplies,12,20.13,0,16.91,258.47,Bank Transfer,completed,THB
+INV-000041,2026-08-15,CUST-0110,Veridian Apparel,accountant,SKU-1001,Thermal Label Printer,Hardware,10,279.48,0,195.64,2990.44,Bank Transfer,completed,THB
+INV-000042,2026-03-20,CUST-0104,Silverline Studio,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,9,387.7,0,244.25,3733.55,Invoice Net-30,completed,THB
+INV-000043,2026-11-27,CUST-0103,Mekong Goods Trading,standard_customer,SKU-1005,Countertop Cash Drawer,Hardware,9,183.71,0,115.74,1769.13,Bank Transfer,completed,THB
+INV-000044,2026-08-28,CUST-0107,Lanna Craft House,standard_customer,SKU-1007,NFC Tap Payment Dock,Hardware,9,95.14,111.31,52.15,672.96,Invoice Net-30,completed,THB
+INV-000045,2026-08-28,CUST-0104,Silverline Studio,erroneous_user,SKU-1004,Receipt Paper Roll Pack,Supplies,4,28.37,2.27,7.78,118.99,Credit Card,completed,THB
+INV-000046,2026-05-12,CUST-0103,Mekong Goods Trading,shop_owner,SKU-1003,Cloud POS Annual Seat,Software,6,480.61,0,201.86,3085.52,Bank Transfer,completed,THB
+INV-000047,2026-05-12,CUST-0104,Silverline Studio,shop_owner,SKU-1001,Thermal Label Printer,Hardware,-8,274.26,-87.76,-147.44,-2253.76,PromptPay,refunded,THB
+INV-000048,2026-11-03,CUST-0109,Crescent Coffee Roasters,standard_customer,SKU-1007,NFC Tap Payment Dock,Hardware,2,98.78,0,13.83,211.39,Credit Card,completed,THB
+INV-000049,04-15-2026,CUST-0103,Mekong Goods Trading,erroneous_user,SKU-1002,Barcode Handheld Scanner,Hardware,9,112.42,0,70.82,1082.6,Invoice Net-30,completed,THB
+INV-000050,2026-11-11,CUST-0110,Veridian Apparel,accountant,SKU-1007,NFC Tap Payment Dock,Hardware,8,101.87,0,57.05,872.01,PromptPay,completed,THB
+INV-000051,2026-06-07,CUST-0107,Lanna Craft House,accountant,SKU-1007,NFC Tap Payment Dock,Hardware,2,85.13,0,11.92,182.18,PromptPay,completed,THB
+INV-000052,2026-03-16,CUST-0104,Silverline Studio,erroneous_user,SKU-1001,Thermal Label Printer,Hardware,8,268.25,0,150.22,2296.22,Bank Transfer,completed,THB
+INV-000053,2026-04-25,CUST-0106,Bluefin Logistics,accountant,SKU-1003,Cloud POS Annual Seat,Software,6,463.96,111.35,187.07,2859.48,Invoice Net-30,completed,THB
+INV-000054,2026-11-13,CUST-0105,Harborview Mart,accountant,SKU-1002,Barcode Handheld Scanner,Hardware,10,128.16,0,89.71,1371.31,PromptPay,completed,THB
+INV-000055,2026-04-21,CUST-0105,Harborview Mart,non_technical_user,SKU-1007,NFC Tap Payment Dock,Hardware,1,81.14,0,5.68,86.82,Credit Card,completed,THB
+INV-000056,2026-03-12,CUST-0102,Kestrel Retail Group,erroneous_user,SKU-1008,Thermal Shipping Labels,Supplies,7,19.85,0,9.73,148.68,Bank Transfer,completed,THB
+INV-000057,2026-11-30,CUST-0104,Silverline Studio,standard_customer,SKU-1008,Thermal Shipping Labels,Supplies,11,21.12,0,16.26,298.31,Credit Card,completed,THB
+INV-000058,2026-08-01,CUST-0112,Banyan Home Goods,standard_customer,SKU-1005,Countertop Cash Drawer,Hardware,11,148.98,0,114.71,1753.49,Bank Transfer,completed,THB
+INV-000059,2026-02-14,CUST-0102,Kestrel Retail Group,standard_customer,SKU-1001,Thermal Label Printer,Hardware,2,257.2,0,36.01,550.41,Invoice Net-30,completed,THB
+INV-000060,2026-07-02,CUST-0106,Bluefin Logistics,erroneous_user,SKU-1002,Barcode Handheld Scanner,Hardware,10,119.96,0,83.97,1283.57,Credit Card,completed,THB
+INV-000061,2026-07-19,CUST-0106,Bluefin Logistics,erroneous_user,SKU-1003,Cloud POS Annual Seat,Software,4,477.66,0,133.74,2168.52,Credit Card,completed,THB
+INV-000062,,CUST-0108,Apex Office Systems,shop_owner,SKU-1001,Thermal Label Printer,Hardware,1,233.95,25.73,14.58,222.8,Bank Transfer,completed,THB
+INV-000063,2026-01-03,,Harborview Mart,standard_customer,SKU-1005,Countertop Cash Drawer,Hardware,2,155.12,0,21.72,331.96,PromptPay,completed,THB
+INV-000064,2026-10-05,CUST-0107,Lanna Craft House,standard_customer,SKU-1002,Barcode Handheld Scanner,Hardware,12,109.71,0,92.16,1408.68,Bank Transfer,completed,THB
+INV-000065,2026-05-04,CUST-0107,Lanna Craft House,accountant,SKU-1001,Thermal Label Printer,Hardware,7,228.14,0,111.79,1708.77,Credit Card,completed,THB
+INV-000066,2026-03-31,CUST-0101,Northstar Supply Co.,erroneous_user,SKU-1008,Thermal Shipping Labels,Supplies,2,19.66,0,2.75,42.07,Bank Transfer,completed,THB
+INV-000067,2099-12-31,CUST-0101,Northstar Supply Co.,standard_customer,SKU-1007,NFC Tap Payment Dock,Hardware,1,94.33,0,6.6,100.93,Bank Transfer,completed,THB
+INV-000068,2026-10-06,CUST-0106,Bluefin Logistics,standard_customer,SKU-1008,Thermal Shipping Labels,Supplies,10,21.03,29.44,12.66,193.52,PromptPay,completed,THB
+INV-000069,2026-09-29,CUST-0103,Mekong Goods Trading,non_technical_user,SKU-1004,Receipt Paper Roll Pack,Supplies,9,24.13,0,15.2,232.37,Credit Card,completed,THB
+INV-000070,2026-09-26,CUST-0106,Bluefin Logistics,shop_owner,SKU-1002,Barcode Handheld Scanner,Hardware,9,121.21,0,76.36,1167.25,Bank Transfer,completed,THB
+INV-000071,2026-11-30,CUST-0105,Harborview Mart,non_technical_user,SKU-1006,Inventory Analytics Module,Software,8,316.75,126.7,168.51,2575.81,Invoice Net-30,completed,THB
+INV-000072,2026-06-10,CUST-0103,Mekong Goods Trading,accountant,SKU-1006,Inventory Analytics Module,Software,7,342.9,0,168.02,2568.32,Invoice Net-30,completed,THB
+INV-000073,2026-05-03,CUST-0102,Kestrel Retail Group,accountant,SKU-1002,Barcode Handheld Scanner,Hardware,9,130.09,0,81.96,1252.77,PromptPay,completed,THB
+INV-000074,2026-03-31,CUST-0108,Apex Office Systems,shop_owner,SKU-1002,Barcode Handheld Scanner,Hardware,5,111.48,0,39.02,596.42,PromptPay,completed,THB
+INV-000075,2026-08-10,CUST-0111,Solstice Electronics,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,8,449.79,0,251.88,3850.2,Invoice Net-30,completed,THB
+INV-000076,2026-03-01,CUST-0109,Crescent Coffee Roasters,non_technical_user,SKU-1006,Inventory Analytics Module,Software,4,334.33,0,93.61,1430.93,Credit Card,completed,THB
+INV-000077,2026-08-30,CUST-0108,Apex Office Systems,shop_owner,SKU-1005,Countertop Cash Drawer,Hardware,3,174.44,52.33,32.97,503.96,Credit Card,completed,THB
+INV-000078,2026-01-18,CUST-0104,Silverline Studio,standard_customer,SKU-1002,Barcode Handheld Scanner,Hardware,8,108.33,0,60.66,927.3,Invoice Net-30,completed,THB
+INV-000079,2026-08-16,CUST-0108,Apex Office Systems,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,11,453.15,0,348.93,5333.58,Invoice Net-30,completed,THB
+INV-000080,2026-07-27,CUST-0105,Harborview Mart,accountant,SKU-1002,Barcode Handheld Scanner,Hardware,4,110.45,0,30.93,472.73,Bank Transfer,completed,THB
+INV-000081,2026-08-03,CUST-0105,Harborview Mart,shop_owner,SKU-1007,NFC Tap Payment Dock,Hardware,12,88.14,0,74.04,1131.72,Credit Card,completed,THB
+INV-000082,2026-08-18,CUST-0105,Harborview Mart,non_technical_user,SKU-1002,Barcode Handheld Scanner,Hardware,4,117.42,0,32.88,502.56,Bank Transfer,completed,THB
+INV-000083,2026-06-14,CUST-0107,Lanna Craft House,standard_customer,SKU-1003,Cloud POS Annual Seat,Software,9,404.59,0,254.89,3896.2,Bank Transfer,completed,THB
+INV-000084,2026-10-23,CUST-0105,Harborview Mart,standard_customer,SKU-1001,Thermal Label Printer,Hardware,9,0.335,0,0.2111,3.2261,Credit Card,completed,THB
+INV-000085,2026-08-14,CUST-0111,Solstice Electronics,non_technical_user,SKU-1003,Cloud POS Annual Seat,Software,6,19.995,0,8.3979,128.3679,Invoice Net-30,completed,THB
+INV-000086,2026-07-20,CUST-0109,Crescent Coffee Roasters,standard_customer,SKU-1006,Inventory Analytics Module,Software,7,336.89,353.73,140.32,2144.82,PromptPay,completed,THB
+INV-000087,2026-03-26,CUST-0107,Lanna Craft House,accountant,SKU-1005,Countertop Cash Drawer,Hardware,1,170.69,0,11.95,182.64,Bank Transfer,completed,THB
+INV-000088,2026-01-22,CUST-0110,Veridian Apparel,standard_customer,SKU-1004,Receipt Paper Roll Pack,Supplies,5,25.53,0,8.94,136.59,PromptPay,completed,THB
+INV-000089,2026-04-16,CUST-0106,Bluefin Logistics,shop_owner,SKU-1007,NFC Tap Payment Dock,Hardware,8,99.64,95.65,49.1,750.57,Invoice Net-30,completed,THB
+INV-000090,2026-03-09,CUST-0107,Lanna Craft House,standard_customer,SKU-1001,Thermal Label Printer,Hardware,-5,264.36,0,-92.53,-1414.33,PromptPay,refunded,THB
+INV-000091,2026-06-19,CUST-0105,Harborview Mart,accountant,SKU-1008,Thermal Shipping Labels,Supplies,9,17.66,0,11.13,170.07,Invoice Net-30,completed,THB
+INV-000092,2026-07-09,CUST-0104,Silverline Studio,accountant,SKU-1004,Receipt Paper Roll Pack,Supplies,5,22.55,0,7.89,N/A,Invoice Net-30,completed,THB
+INV-000093,2026-12-23,CUST-0101,Northstar Supply Co.,erroneous_user,SKU-1006,Inventory Analytics Module,Software,2,335.49,0,46.97,717.95,Invoice Net-30,completed,THB
+INV-000094,2026-11-30,CUST-0112,Banyan Home Goods,standard_customer,SKU-1004,Receipt Paper Roll Pack,Supplies,12,25.8,0,21.67,331.27,PromptPay,completed,THB
+INV-000095,2026-02-11,CUST-0102,Kestrel Retail Group,non_technical_user,SKU-1004,Receipt Paper Roll Pack,Supplies,4,27.08,0,7.58,115.9,PromptPay,completed,THB
+INV-000096,2026-12-01,CUST-0103,Mekong Goods Trading,shop_owner,SKU-1008,Thermal Shipping Labels,Supplies,1,21.13,0,1.48,22.61,Invoice Net-30,completed,THB
+INV-000097,03/03/2026,CUST-0106,Bluefin Logistics,standard_customer,SKU-1004,Receipt Paper Roll Pack,Supplies,6,26.52,0,11.14,170.26,Credit Card,completed,THB
+INV-000098,2026-09-15,CUST-0110,Veridian Apparel,shop_owner,SKU-1001,Thermal Label Printer,Hardware,5,233.12,0,81.59,1319.27,PromptPay,completed,THB
+INV-000099,2026-11-11,CUST-0110,Veridian Apparel,shop_owner,SKU-1006,Inventory Analytics Module,Software,6,286.73,0,120.43,1840.81,Invoice Net-30,completed,THB
+INV-000100,2026-12-21,CUST-0110,Veridian Apparel,shop_owner,SKU-1004,Receipt Paper Roll Pack,Supplies,3,24.81,0,5.21,79.64,PromptPay,completed,THB

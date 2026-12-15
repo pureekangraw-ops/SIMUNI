@@ -1,0 +1,124 @@
+{
+  "id": "ygg-excel-pilot-s",
+  "name": "YGG Excel Processor Pilot — Tier S — Smoke Suite (100 rows)",
+  "version": "1.0.0",
+  "objective": "Benchmark spreadsheet ingestion, MANAGE normalization, INSPECT anomaly detection, COMPARE reconciliation (including balanced-total traps and row/column swaps), and SUMMARY financial rollups without using confidential client data.",
+  "domain": "sales",
+  "rowCount": 100,
+  "seed": "YGG-PILOT-2026-S",
+  "currency": "THB",
+  "dateRange": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "personas": [
+    {
+      "archetype": "standard_customer",
+      "weight": 0.35
+    },
+    {
+      "archetype": "accountant",
+      "weight": 0.2
+    },
+    {
+      "archetype": "shop_owner",
+      "weight": 0.2
+    },
+    {
+      "archetype": "non_technical_user",
+      "weight": 0.15
+    },
+    {
+      "archetype": "erroneous_user",
+      "weight": 0.1
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "balanced_total_mismatch",
+      "enabled": true,
+      "rate": 2,
+      "severity": "critical",
+      "description": "Perturbs paired line items by +delta and -delta so grand totals still match while line amounts are wrong."
+    },
+    {
+      "type": "amount_mismatch",
+      "enabled": true,
+      "rate": 0.015,
+      "severity": "high",
+      "description": "Line total disagrees with (quantity * unit_price) - discount + tax."
+    },
+    {
+      "type": "decimal_precision",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "medium",
+      "description": "Sub-cent fractional prices (e.g., .335, .995, 0.1+0.2 edge values) testing rounding consistency."
+    },
+    {
+      "type": "refund_record",
+      "enabled": true,
+      "rate": 0.03,
+      "severity": "medium",
+      "description": "Credit notes and refund records with negative quantities/amounts referencing sales."
+    },
+    {
+      "type": "duplicate_record",
+      "enabled": true,
+      "rate": 0.015,
+      "severity": "high",
+      "description": "Duplicate invoice IDs and copied rows simulating manual paste errors."
+    },
+    {
+      "type": "missing_data",
+      "enabled": true,
+      "rate": 0.015,
+      "severity": "high",
+      "description": "Null/empty values injected into required identifier, date, or amount columns."
+    },
+    {
+      "type": "mixed_date_format",
+      "enabled": true,
+      "rate": 0.03,
+      "severity": "medium",
+      "description": "Mixes DD/MM/YYYY, MM-DD-YYYY, YYYY/MM/DD, and text dates into ISO date column."
+    },
+    {
+      "type": "type_mismatch",
+      "enabled": true,
+      "rate": 0.01,
+      "severity": "high",
+      "description": "Currency-formatted text or non-numeric placeholders in numeric fields."
+    },
+    {
+      "type": "row_column_swap",
+      "enabled": true,
+      "rate": 1,
+      "severity": "medium",
+      "description": "Comparison dataset permutes column headers and shuffles row ordering."
+    },
+    {
+      "type": "unexpected_behavior",
+      "enabled": true,
+      "rate": 0.005,
+      "severity": "low",
+      "description": "Developer blind spots: trailing whitespace, zero-value invoices, future timestamps."
+    }
+  ],
+  "comparison": {
+    "enabled": true,
+    "shuffleRows": true,
+    "swapColumns": true,
+    "dropRowRate": 0.01,
+    "addRowRate": 0.01,
+    "balancedDriftPairs": 2
+  },
+  "designedBy": "preset",
+  "createdAt": "2026-12-14T00:00:00.000Z",
+  "tags": [
+    "ygg-pilot",
+    "excel-processor",
+    "accounting-sales",
+    "tier-s"
+  ]
+}

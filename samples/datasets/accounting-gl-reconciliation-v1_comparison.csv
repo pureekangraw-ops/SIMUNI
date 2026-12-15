@@ -1,0 +1,501 @@
+debit,credit,entry_id,net_amount,counterparty,department,account_code,persona_type,entry_type,posting_date,currency,reference_no,account_name,status
+0,11793.69,GL-000106,11793.69,Banyan Home Goods,Commercial,4020,accountant,revenue_posting,2026-11-17,USD,REF-55136,Subscription Revenue,posted
+0,12043.98,GL-000468,12043.98,Lanna Craft House,Commercial,4010,accountant,revenue_posting,2026-10-08,USD,REF-30533,Product Sales Revenue,posted
+0,225.13,GL-000115,225.13,Harborview Mart,Commercial,4010,accountant,revenue_posting,2026-11-07,USD,REF-67975,Product Sales Revenue,posted
+12315.7,0,GL-000315,-12315.7,Banyan Home Goods,Operations,5010,non_technical_user,expense_posting,2026-12-20,USD,REF-59296,Cost of Goods Sold,posted
+3592.69,0,GL-000463,-3592.69,Veridian Apparel,Engineering,6200,shop_owner,expense_posting,2026-10-20,USD,REF-56193,Cloud Infrastructure,posted
+9264.93,0,GL-000464,-9264.93,Kestrel Retail Group,Operations,6100,shop_owner,expense_posting,2026-11-27,USD,REF-53373,Logistics & Fulfillment,posted
+3932.34,0,GL-000287,-3932.34,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-10-20,USD,REF-56544,Cost of Goods Sold,posted
+0,9149.14,EXTRA-00004,9149.14,Mekong Goods Trading,Finance,2150,accountant,revenue_posting,2026-10-25,USD,REF-66106,Customer Refunds Payable,posted
+2853.43,0,GL-000327,-2853.43,Lanna Craft House,Operations,6100,non_technical_user,expense_posting,2026-12-02,USD,REF-21501,Logistics & Fulfillment,posted
+7109,0,GL-000029,-7109,Northstar Supply Co.,Operations,5010,shop_owner,expense_posting,2026-12-25,USD,REF-44110,Cost of Goods Sold,posted
+0,6023.96,GL-000394,6023.96,Bluefin Logistics,Commercial,4020,shop_owner,revenue_posting,2026-11-01,USD,REF-80333,Subscription Revenue,posted
+0,8193.24,EXTRA-00001,8193.24,Crescent Coffee Roasters,Commercial,4020,accountant,revenue_posting,2026-10-14,USD,REF-21695,Subscription Revenue,posted
+1173.89,0,GL-000338,-1173.89,Apex Office Systems,Operations,6100,shop_owner,expense_posting,2026-11-30,USD,REF-24828,Logistics & Fulfillment,posted
+12232.46,0,GL-000344,-12232.46,Solstice Electronics,Operations,6100,non_technical_user,expense_posting,2026-10-21,USD,REF-90539,Logistics & Fulfillment,posted
+7546.36,0,GL-000417,-7546.36,Northstar Supply Co.,Engineering,6200,shop_owner,expense_posting,2026-10-30,USD,REF-63906,Cloud Infrastructure,posted
+2721.59,0,GL-000244,-2721.59,Lanna Craft House,Operations,5010,shop_owner,expense_posting,2026-10-22,USD,REF-47019,Cost of Goods Sold,posted
+1646.14,0,GL-000473,-1646.14,Mekong Goods Trading,Engineering,6200,accountant,expense_posting,2026-10-30,USD,REF-51883,Cloud Infrastructure,posted
+3853.33,0,GL-000082,-3853.33,Apex Office Systems,Operations,6100,accountant,expense_posting,2026-10-25,USD,REF-11224,Logistics & Fulfillment,posted
+10661.81,0,GL-000068,-10661.81,Apex Office Systems,Operations,5010,accountant,expense_posting,2026-10-11,USD,REF-30172,Cost of Goods Sold,posted
+2731.54,0,GL-000330,-2731.54,Silverline Studio,Operations,5010,accountant,expense_posting,2026-12-07,USD,REF-16455,Cost of Goods Sold,posted
+2764.33,0,GL-000150,-2764.33,Mekong Goods Trading,Operations,5010,accountant,expense_posting,2026-11-08,USD,REF-82611,Cost of Goods Sold,posted
+0,8250.39,GL-000058,8250.39,Apex Office Systems,Finance,2150,accountant,revenue_posting,2026-11-08,USD,REF-86725,Customer Refunds Payable,posted
+0,7939.36,GL-000279,7939.36,Veridian Apparel,Commercial,4010,non_technical_user,revenue_posting,2026-12-04,USD,REF-91781,Product Sales Revenue,posted
+0,6208.88,GL-000423,6208.88,Banyan Home Goods,Finance,2150,accountant,revenue_posting,2026-12-06,USD,REF-89476,Customer Refunds Payable,posted
+0,4133.72,GL-000077,4133.72,Harborview Mart,Commercial,4020,accountant,revenue_posting,2026-10-22,USD,REF-88089,Subscription Revenue,posted
+0,784.43,GL-000480,784.43,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-11-22,USD,REF-59226,Subscription Revenue,posted
+10140.4,0,GL-000003,-10140.4,Mekong Goods Trading,Operations,6100,accountant,expense_posting,2026-10-17,USD,REF-47026,Logistics & Fulfillment,posted
+0,2908.64,GL-000393,2908.64,Northstar Supply Co.,Commercial,4020,accountant,revenue_posting,2026-11-16,USD,REF-58381,Subscription Revenue,posted
+10714.52,0,GL-000180,-10714.52,Apex Office Systems,Engineering,6200,erroneous_user,expense_posting,2026-11-12,USD,REF-62857,Cloud Infrastructure,posted
+0,3934.73,GL-000309,3934.73,Crescent Coffee Roasters,Commercial,4020,non_technical_user,revenue_posting,2026-12-09,USD,REF-13320,Subscription Revenue,posted
+0,6050.48,GL-000495,6050.48,Crescent Coffee Roasters,Commercial,4020,non_technical_user,revenue_posting,2026-11-06,USD,REF-69157,Subscription Revenue,posted
+2800.22,0,GL-000278,-2800.22,Lanna Craft House,Operations,6100,shop_owner,expense_posting,2026-10-11,USD,REF-48438,Logistics & Fulfillment,posted
+12458.81,0,GL-000069,-12458.81,Veridian Apparel,Engineering,6200,accountant,expense_posting,2026-10-27,USD,REF-95448,Cloud Infrastructure,posted
+0,10269.1,GL-000208,10269.1,Bluefin Logistics,Commercial,4020,erroneous_user,revenue_posting,2026-11-15,USD,REF-28396,Subscription Revenue,posted
+0,7701.84,GL-000078,7701.84,Bluefin Logistics,Commercial,4010,shop_owner,revenue_posting,2026-11-06,USD,REF-30427,Product Sales Revenue,posted
+3789.77,0,GL-000137,-3789.77,Lanna Craft House,Engineering,6200,shop_owner,expense_posting,2026-10-15,USD,REF-95504,Cloud Infrastructure,posted
+0,1569.23,GL-000010,1569.23,Mekong Goods Trading,Finance,2150,accountant,revenue_posting,2026-11-02,USD,REF-99050,Customer Refunds Payable,posted
+0,10140.73,GL-000016,10140.73,Kestrel Retail Group,Finance,2150,accountant,revenue_posting,2026-10-30,USD,REF-32800,Customer Refunds Payable,posted
+0,5156.92,GL-000232,5156.92,Bluefin Logistics,Commercial,4010,accountant,revenue_posting,2026-11-06,USD,REF-63500,Product Sales Revenue,posted
+4551.13,0,GL-000059,-4551.13,Solstice Electronics,Engineering,6200,shop_owner,expense_posting,2026-10-13,USD,REF-38341,Cloud Infrastructure,posted
+3008.32,0,GL-000475,-3008.32,Apex Office Systems,Operations,5010,shop_owner,expense_posting,2026-12-05,USD,REF-81298,Cost of Goods Sold,posted
+8228.12,0,GL-000258,-8228.12,Harborview Mart,Operations,5010,accountant,expense_posting,2026-12-09,USD,REF-97798,Cost of Goods Sold,posted
+1255.93,0,GL-000355,-1255.93,Harborview Mart,Engineering,6200,erroneous_user,expense_posting,2026-12-31,USD,REF-53679,Cloud Infrastructure,posted
+0,6447.41,GL-000135,6447.41,Lanna Craft House,Commercial,4020,accountant,revenue_posting,2026-10-23,USD,REF-17404,Subscription Revenue,posted
+0,1263.55,GL-000104,1263.55,Veridian Apparel,Commercial,4010,shop_owner,revenue_posting,2026-12-14,USD,REF-55843,Product Sales Revenue,posted
+11801.93,0,GL-000361,-11801.93,Bluefin Logistics,Operations,6100,accountant,expense_posting,2026-10-14,USD,REF-21094,Logistics & Fulfillment,posted
+6836.58,0,GL-000404,-6836.58,Northstar Supply Co.,Operations,5010,accountant,expense_posting,2026-12-08,USD,REF-95213,Cost of Goods Sold,posted
+4074.61,0,GL-000140,-4102.76,Apex Office Systems,Operations,5010,accountant,expense_posting,2026-11-20,USD,REF-98992,Cost of Goods Sold,posted
+181.69,0,GL-000061,-181.69,Bluefin Logistics,Operations,6100,non_technical_user,expense_posting,2026-10-31,USD,REF-47229,Logistics & Fulfillment,posted
+0,2696.35,GL-000341,2696.35,Lanna Craft House,Finance,2150,erroneous_user,revenue_posting,2026-10-28,USD,REF-76840,Customer Refunds Payable,posted
+2755.78,0,GL-000198,-2755.78,Harborview Mart,Operations,6100,accountant,expense_posting,2026-12-07,USD,REF-73293,Logistics & Fulfillment,posted
+0,12154.09,GL-000102,12154.09,Banyan Home Goods,Finance,2150,erroneous_user,revenue_posting,2026-12-19,USD,REF-62999,Customer Refunds Payable,posted
+10737.81,0,GL-000496,-10737.81,Veridian Apparel,Operations,6100,accountant,expense_posting,2026-10-10,USD,REF-89103,Logistics & Fulfillment,posted
+6915.04,0,GL-000171,-6915.04,Northstar Supply Co.,Operations,6100,accountant,expense_posting,2026-11-19,USD,REF-13519,Logistics & Fulfillment,posted
+7132.5,0,GL-000046,-7132.5,Crescent Coffee Roasters,Operations,5010,accountant,expense_posting,2026-12-07,USD,REF-24765,Cost of Goods Sold,posted
+8863.03,0,GL-000329,-8863.03,Bluefin Logistics,Engineering,6200,shop_owner,expense_posting,2026-11-08,USD,REF-35003,Cloud Infrastructure,posted
+10304,0,GL-000350,-10304,Kestrel Retail Group,Engineering,6200,accountant,expense_posting,2026-10-29,USD,REF-57608,Cloud Infrastructure,posted
+3506.78,0,GL-000226,-3506.78,Crescent Coffee Roasters,Operations,5010,accountant,expense_posting,2026-11-16,USD,REF-53507,Cost of Goods Sold,posted
+11282.75,0,GL-000324,-11282.75,Northstar Supply Co.,Operations,6100,accountant,expense_posting,2026-12-11,USD,REF-83509,Logistics & Fulfillment,posted
+0,10112.36,GL-000254,10112.36,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-10-21,USD,REF-56554,Customer Refunds Payable,posted
+10880.29,0,GL-000359,-10880.29,Banyan Home Goods,Operations,5010,shop_owner,expense_posting,2026-12-02,USD,REF-67495,Cost of Goods Sold,posted
+9796.8,0,GL-000027,-9796.8,Apex Office Systems,Operations,6100,accountant,expense_posting,2026-12-01,USD,REF-30336,Logistics & Fulfillment,posted
+1248.4,0,GL-000316,-1248.4,Crescent Coffee Roasters,Engineering,6200,shop_owner,expense_posting,2026-10-30,USD,REF-79037,Cloud Infrastructure,posted
+3033.81,0,GL-000292,-3033.81,Northstar Supply Co.,Engineering,6200,accountant,expense_posting,2026-12-23,USD,REF-85719,Cloud Infrastructure,posted
+11447.52,0,GL-000248,-11447.52,Harborview Mart,Operations,5010,accountant,expense_posting,2026-12-22,USD,REF-84875,Cost of Goods Sold,posted
+11504.46,0,GL-000160,-11504.46,Kestrel Retail Group,Operations,6100,non_technical_user,expense_posting,2026-11-13,USD,REF-89983,Logistics & Fulfillment,posted
+0,1819.2,GL-000305,1819.2,Mekong Goods Trading,Commercial,4020,accountant,revenue_posting,2026-11-19,USD,REF-92828,Subscription Revenue,posted
+12443.03,0,GL-000418,-12443.03,Apex Office Systems,Operations,6100,accountant,expense_posting,2026-12-11,USD,REF-60784,Logistics & Fulfillment,posted
+0,6418.45,GL-000252,6418.45,Bluefin Logistics,Finance,2150,erroneous_user,revenue_posting,2026-11-30,USD,REF-52013,Customer Refunds Payable,posted
+11538.55,0,GL-000461,-11538.55,Crescent Coffee Roasters,Engineering,6200,accountant,expense_posting,2026-10-12,USD,REF-45760,Cloud Infrastructure,posted
+6476.3,0,GL-000075,-6476.3,Banyan Home Goods,Operations,6100,non_technical_user,expense_posting,2026-12-05,USD,REF-18801,Logistics & Fulfillment,posted
+0,3026.71,GL-000043,3026.71,Veridian Apparel,Commercial,4010,shop_owner,revenue_posting,2026-10-13,USD,REF-66305,Product Sales Revenue,posted
+8637.68,0,GL-000179,-8637.68,Northstar Supply Co.,Operations,5010,accountant,expense_posting,2026-11-14,USD,REF-16470,Cost of Goods Sold,posted
+5555.14,0,GL-000434,-5555.14,Banyan Home Goods,Engineering,6200,non_technical_user,expense_posting,2026-10-11,USD,REF-32916,Cloud Infrastructure,posted
+12246.22,0,GL-000439,-12246.22,Kestrel Retail Group,Operations,5010,accountant,expense_posting,2026-12-07,USD,REF-53101,Cost of Goods Sold,posted
+11094.31,0,GL-000122,-11094.31,Lanna Craft House,Operations,6100,accountant,expense_posting,2026-11-27,USD,REF-98936,Logistics & Fulfillment,posted
+4508.73,0,GL-000022,-4508.73,Crescent Coffee Roasters,Operations,5010,non_technical_user,expense_posting,2026-12-13,USD,REF-39049,Cost of Goods Sold,posted
+273.46,0,GL-000476,-273.46,Bluefin Logistics,Operations,5010,shop_owner,expense_posting,2026-12-11,USD,REF-33042,Cost of Goods Sold,posted
+9097.01,0,GL-000207,-9097.01,Silverline Studio,Operations,6100,accountant,expense_posting,2026-12-23,USD,REF-78332,Logistics & Fulfillment,posted
+0,769.21,GL-000143,769.21,Northstar Supply Co.,Commercial,4010,accountant,revenue_posting,2026-10-22,USD,REF-14280,Product Sales Revenue,posted
+1331.82,0,GL-000272,-1331.82,Silverline Studio,Operations,5010,accountant,expense_posting,2026-10-12,USD,REF-32210,Cost of Goods Sold,posted
+0,7091.91,GL-000364,7091.91,Harborview Mart,Commercial,4020,non_technical_user,revenue_posting,2026-10-09,USD,REF-41321,Subscription Revenue,posted
+7171.44,0,GL-000314,-7171.44,Solstice Electronics,Engineering,6200,shop_owner,expense_posting,2026-12-24,USD,REF-39516,Cloud Infrastructure,posted
+0,4561.46,GL-000204,4561.46,Veridian Apparel,Commercial,4020,accountant,revenue_posting,2026-11-02,USD,REF-37616,Subscription Revenue,posted
+11913.6,0,GL-000227,-11913.6,Solstice Electronics,Engineering,6200,accountant,expense_posting,2026-12-27,USD,REF-50726,Cloud Infrastructure,posted
+0,11865.64,GL-000086,11865.64,Lanna Craft House,Commercial,4020,accountant,revenue_posting,2026-11-07,USD,REF-62682,Subscription Revenue,posted
+0,6501.51,GL-000299,6501.51,Northstar Supply Co.,Finance,2150,shop_owner,revenue_posting,2026-11-03,USD,REF-32277,Customer Refunds Payable,posted
+8547.33,0,GL-000098,-8547.33,Apex Office Systems,Engineering,6200,non_technical_user,expense_posting,2026-11-18,USD,REF-83975,Cloud Infrastructure,posted
+9961.7,0,GL-000318,-9961.7,Veridian Apparel,Engineering,6200,erroneous_user,expense_posting,2026-10-11,USD,REF-53748,Cloud Infrastructure,posted
+5872.11,0,GL-000133,-5872.11,Lanna Craft House,Operations,5010,shop_owner,expense_posting,2026-12-11,USD,REF-57579,Cost of Goods Sold,posted
+12168.6,0,GL-000152,-12168.6,Solstice Electronics,Engineering,6200,accountant,expense_posting,2026-11-04,USD,REF-35847,Cloud Infrastructure,posted
+8491.79,0,GL-000060,-8491.79,Crescent Coffee Roasters,Operations,6100,accountant,expense_posting,2026-10-13,USD,REF-87559,Logistics & Fulfillment,posted
+0,10524.24,GL-000333,10524.24,Banyan Home Goods,Commercial,4010,erroneous_user,revenue_posting,2026-10-16,USD,REF-88967,Product Sales Revenue,posted
+0,6399.89,GL-000331,6399.89,Bluefin Logistics,Commercial,4020,accountant,revenue_posting,2026-10-15,USD,REF-96006,Subscription Revenue,posted
+12013.11,0,GL-000117,-12013.11,Kestrel Retail Group,Operations,5010,shop_owner,expense_posting,2026-11-01,USD,REF-42247,Cost of Goods Sold,posted
+0,4564.77,GL-000211,4564.77,Bluefin Logistics,Commercial,4010,accountant,revenue_posting,2026-11-28,USD,REF-45152,Product Sales Revenue,posted
+0,11226.99,GL-000377,11226.99,Northstar Supply Co.,Finance,2150,accountant,revenue_posting,2026-11-06,USD,REF-71839,Customer Refunds Payable,posted
+4612.53,0,GL-000498,-4612.53,Banyan Home Goods,Operations,5010,non_technical_user,expense_posting,2026-10-30,USD,REF-60935,Cost of Goods Sold,posted
+0,9476.91,GL-000326,9476.91,Lanna Craft House,Finance,2150,shop_owner,revenue_posting,2026-10-29,USD,REF-34579,Customer Refunds Payable,posted
+0,10337.21,GL-000240,10337.21,Banyan Home Goods,Finance,2150,shop_owner,revenue_posting,2026-11-03,USD,REF-85037,Customer Refunds Payable,posted
+0,12106.97,GL-000020,12106.97,Solstice Electronics,Finance,2150,non_technical_user,revenue_posting,2026-12-07,USD,REF-77402,Customer Refunds Payable,posted
+0,311.44,GL-000317,311.44,Northstar Supply Co.,Finance,2150,accountant,revenue_posting,2026-11-30,USD,REF-74942,Customer Refunds Payable,posted
+0,2351.85,GL-000216,2351.85,Northstar Supply Co.,Finance,2150,shop_owner,revenue_posting,2026-10-10,USD,REF-64143,Customer Refunds Payable,posted
+9628.72,0,GL-000168,-9628.72,Lanna Craft House,Operations,5010,accountant,expense_posting,2026-12-04,USD,REF-26898,Cost of Goods Sold,posted
+0,9339.39,GL-000156,9339.39,Kestrel Retail Group,Finance,2150,accountant,revenue_posting,2026-12-05,USD,REF-35178,Customer Refunds Payable,posted
+7556.35,0,GL-000196,-7556.35,Veridian Apparel,Operations,6100,accountant,expense_posting,2026-11-29,USD,REF-32580,Logistics & Fulfillment,posted
+0,8956.28,GL-000264,8956.28,Harborview Mart,Commercial,4020,accountant,revenue_posting,2026-10-18,USD,REF-19903,Subscription Revenue,posted
+645.8,0,GL-000436,-645.8,Lanna Craft House,Engineering,6200,accountant,expense_posting,2026-10-28,USD,REF-85498,Cloud Infrastructure,posted
+0,1826.28,GL-000153,1826.28,Solstice Electronics,Commercial,4020,shop_owner,revenue_posting,2026-12-25,USD,REF-84071,Subscription Revenue,posted
+7144.02,0,GL-000356,-7144.02,Northstar Supply Co.,Engineering,6200,accountant,expense_posting,2026-11-20,USD,REF-99054,Cloud Infrastructure,posted
+6072.59,0,GL-000197,-6072.59,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-12-16,USD,REF-41828,Cost of Goods Sold,posted
+8083.99,0,GL-000379,-8083.99,Northstar Supply Co.,Engineering,6200,accountant,expense_posting,2026-11-05,USD,REF-10966,Cloud Infrastructure,posted
+10092.6,0,GL-000301,-10092.6,Northstar Supply Co.,Operations,6100,shop_owner,expense_posting,2026-11-18,USD,REF-69460,Logistics & Fulfillment,posted
+0,7887.84,GL-000366,7887.84,Silverline Studio,Commercial,4010,shop_owner,revenue_posting,2026-10-20,USD,REF-36956,Product Sales Revenue,posted
+0,9962.87,GL-000376,9962.87,Harborview Mart,Commercial,4010,non_technical_user,revenue_posting,2026-12-15,USD,REF-26058,Product Sales Revenue,posted
+0,9907.24,GL-000478,9907.24,Solstice Electronics,Commercial,4020,shop_owner,revenue_posting,2026-12-12,USD,REF-71537,Subscription Revenue,posted
+0,10064.83,GL-000433,10064.83,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-11-01,USD,REF-28421,Subscription Revenue,posted
+0,4236.54,GL-000302,4236.54,Bluefin Logistics,Commercial,4020,accountant,revenue_posting,2026-11-30,USD,REF-38633,Subscription Revenue,posted
+6439.24,0,GL-000009,-6439.24,Crescent Coffee Roasters,Operations,6100,accountant,expense_posting,2026-12-25,USD,REF-64086,Logistics & Fulfillment,posted
+0,9637.25,GL-000028,9637.25,Lanna Craft House,Finance,2150,erroneous_user,revenue_posting,2026-10-28,USD,REF-35064,Customer Refunds Payable,posted
+12479.43,0,GL-000381,-12479.43,Harborview Mart,Operations,6100,accountant,expense_posting,2026-10-15,USD,REF-62753,Logistics & Fulfillment,posted
+3886,0,GL-000218,-3886,Harborview Mart,Operations,5010,non_technical_user,expense_posting,2026-11-26,USD,REF-81241,Cost of Goods Sold,posted
+0,2080.27,GL-000199,2080.27,Lanna Craft House,Commercial,4010,accountant,revenue_posting,2026-11-18,USD,REF-22153,Product Sales Revenue,posted
+9455.45,0,GL-000222,-9455.45,Mekong Goods Trading,Operations,5010,erroneous_user,expense_posting,2026-11-22,USD,REF-39502,Cost of Goods Sold,posted
+0,7716.45,GL-000390,7716.45,Apex Office Systems,Finance,2150,shop_owner,revenue_posting,2026-11-23,USD,REF-62198,Customer Refunds Payable,posted
+0,7693.76,GL-000141,7693.76,Lanna Craft House,Finance,2150,erroneous_user,revenue_posting,2026-10-15,USD,REF-66239,Customer Refunds Payable,posted
+10504.31,0,GL-000062,-10504.31,Crescent Coffee Roasters,Engineering,6200,accountant,expense_posting,2026-11-10,USD,REF-58246,Cloud Infrastructure,posted
+0,2145.49,GL-000349,2145.49,Solstice Electronics,Finance,2150,shop_owner,revenue_posting,2026-10-21,USD,REF-44232,Customer Refunds Payable,posted
+6120.2,0,GL-000482,-6120.2,Solstice Electronics,Operations,6100,accountant,expense_posting,2026-10-22,USD,REF-35909,Logistics & Fulfillment,posted
+0,2862.11,GL-000457,2862.11,Northstar Supply Co.,Finance,2150,shop_owner,revenue_posting,2026-11-23,USD,REF-48831,Customer Refunds Payable,posted
+12163.18,0,GL-000432,-12163.18,Apex Office Systems,Operations,5010,shop_owner,expense_posting,2026-12-22,USD,REF-57555,Cost of Goods Sold,posted
+4365.42,0,GL-000358,-4365.42,Lanna Craft House,Engineering,6200,accountant,expense_posting,2026-12-06,USD,REF-89568,Cloud Infrastructure,posted
+7267.28,0,GL-000281,-7267.28,Kestrel Retail Group,Engineering,6200,accountant,expense_posting,2026-11-26,USD,REF-33222,Cloud Infrastructure,posted
+0,5524.54,GL-000347,5524.54,Silverline Studio,Commercial,4010,accountant,revenue_posting,2026-12-12,USD,REF-56126,Product Sales Revenue,posted
+10773.24,0,GL-000194,-10773.24,Lanna Craft House,Engineering,6200,shop_owner,expense_posting,2026-12-02,USD,REF-83466,Cloud Infrastructure,posted
+2853.82,0,GL-000325,-2853.82,Silverline Studio,Operations,6100,accountant,expense_posting,2026-12-18,USD,REF-41804,Logistics & Fulfillment,posted
+9292.7,0,GL-000057,-9347.5,Apex Office Systems,Operations,6100,accountant,expense_posting,2026-12-14,USD,REF-42887,Logistics & Fulfillment,posted
+0,5450.66,GL-000360,5450.66,Harborview Mart,Commercial,4020,accountant,revenue_posting,2026-11-29,USD,REF-90986,Subscription Revenue,posted
+2256.2,0,GL-000352,-2256.2,Lanna Craft House,Operations,5010,erroneous_user,expense_posting,2026-11-08,USD,REF-52046,Cost of Goods Sold,posted
+0,9796.55,GL-000092,9796.55,Crescent Coffee Roasters,Commercial,4020,accountant,revenue_posting,2026-12-11,USD,REF-31352,Subscription Revenue,posted
+9213.11,0,GL-000149,-9213.11,Veridian Apparel,Operations,6100,accountant,expense_posting,2026-12-21,USD,REF-77945,Logistics & Fulfillment,posted
+7394.66,0,GL-000209,-7394.66,Solstice Electronics,Operations,6100,accountant,expense_posting,2026-11-27,USD,REF-67184,Logistics & Fulfillment,posted
+0,6218.72,GL-000430,6218.72,Apex Office Systems,Finance,2150,non_technical_user,revenue_posting,2026-11-29,USD,REF-75043,Customer Refunds Payable,posted
+10891.43,0,GL-000220,-10891.43,Banyan Home Goods,Engineering,6200,accountant,expense_posting,2026-10-30,USD,REF-79116,Cloud Infrastructure,posted
+9668.56,0,GL-000428,-9668.56,Harborview Mart,Operations,6100,accountant,expense_posting,2026-12-31,USD,REF-87750,Logistics & Fulfillment,posted
+0,10002.15,GL-000303,10002.15,Harborview Mart,Finance,2150,accountant,revenue_posting,2026-12-18,USD,REF-32383,Customer Refunds Payable,posted
+0,9135.61,GL-000121,9135.61,Crescent Coffee Roasters,Commercial,4020,accountant,revenue_posting,2026-10-10,USD,REF-85887,Subscription Revenue,posted
+0,5013.9,GL-000190,5013.9,Veridian Apparel,Finance,2150,accountant,revenue_posting,2026-10-21,USD,REF-32048,Customer Refunds Payable,posted
+0,10193.52,GL-000340,10193.52,Veridian Apparel,Finance,2150,non_technical_user,revenue_posting,2026-10-16,USD,REF-58171,Customer Refunds Payable,posted
+0,8322.55,GL-000294,8322.55,Harborview Mart,Commercial,4020,erroneous_user,revenue_posting,2026-12-28,USD,REF-16970,Subscription Revenue,posted
+884.32,0,GL-000017,-884.32,Veridian Apparel,Operations,6100,accountant,expense_posting,2026-11-17,USD,REF-57350,Logistics & Fulfillment,posted
+1966.89,0,GL-000424,-1966.89,Solstice Electronics,Operations,6100,non_technical_user,expense_posting,2026-10-27,USD,REF-99088,Logistics & Fulfillment,posted
+4466.63,0,GL-000170,-4466.63,Northstar Supply Co.,Engineering,6200,accountant,expense_posting,2026-10-22,USD,REF-51307,Cloud Infrastructure,posted
+59.61,0,GL-000186,-59.61,Kestrel Retail Group,Operations,6100,accountant,expense_posting,2026-10-29,USD,REF-28488,Logistics & Fulfillment,posted
+7630.11,0,GL-000481,-7630.11,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-12-03,USD,REF-31750,Cost of Goods Sold,posted
+0,2829.94,GL-000453,2829.94,Northstar Supply Co.,Finance,2150,accountant,revenue_posting,2026-10-20,USD,REF-83036,Customer Refunds Payable,posted
+3285.3,0,GL-000181,-3285.3,Silverline Studio,Operations,5010,accountant,expense_posting,2026-10-09,USD,REF-34894,Cost of Goods Sold,posted
+0,454.41,GL-000085,454.41,Veridian Apparel,Finance,2150,accountant,revenue_posting,2026-10-29,USD,REF-50324,Customer Refunds Payable,posted
+0,11111.58,GL-000313,11111.58,Bluefin Logistics,Commercial,4010,accountant,revenue_posting,2026-10-01,USD,REF-48342,Product Sales Revenue,posted
+2032.43,0,GL-000238,-2032.43,Mekong Goods Trading,Operations,5010,accountant,expense_posting,2026-11-07,USD,REF-14418,Cost of Goods Sold,posted
+2954.52,0,GL-000489,-2954.52,Harborview Mart,Operations,6100,accountant,expense_posting,2026-11-04,USD,REF-84110,Logistics & Fulfillment,posted
+0,6310.54,GL-000336,6310.54,Crescent Coffee Roasters,Finance,2150,erroneous_user,revenue_posting,2026-12-13,USD,REF-97411,Customer Refunds Payable,posted
+0,11291.37,EXTRA-00005,11291.37,Northstar Supply Co.,Commercial,4010,erroneous_user,revenue_posting,2026-11-08,USD,REF-35617,Product Sales Revenue,posted
+6839.8,0,GL-000365,-6839.8,Bluefin Logistics,Operations,6100,accountant,expense_posting,2026-12-27,USD,REF-61800,Logistics & Fulfillment,posted
+0,4307.09,GL-000163,4307.09,Silverline Studio,Commercial,4010,accountant,revenue_posting,2026-11-23,USD,REF-76681,Product Sales Revenue,posted
+0,1120.02,GL-000006,1120.02,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-12-08,USD,REF-29632,Customer Refunds Payable,posted
+0,2171.02,GL-000249,2171.02,Veridian Apparel,Commercial,4020,shop_owner,revenue_posting,2026-12-07,USD,REF-60062,Subscription Revenue,posted
+0,4652.76,GL-000392,4652.76,Crescent Coffee Roasters,Commercial,4010,non_technical_user,revenue_posting,2026-11-14,USD,REF-56390,Product Sales Revenue,posted
+8616.64,0,GL-000484,-8616.64,Lanna Craft House,Engineering,6200,accountant,expense_posting,2026-12-09,USD,REF-68983,Cloud Infrastructure,posted
+10140.4,0,EXTRA-00003,-10140.4,Mekong Goods Trading,Operations,6100,accountant,expense_posting,2026-10-17,USD,REF-47026,Logistics & Fulfillment,posted
+0,9984.06,GL-000397,9984.06,Silverline Studio,Finance,2150,shop_owner,revenue_posting,2026-10-13,USD,REF-76793,Customer Refunds Payable,posted
+0,3710.29,GL-000257,3710.29,Banyan Home Goods,Commercial,4010,erroneous_user,revenue_posting,2026-10-10,USD,REF-49321,Product Sales Revenue,posted
+11554.72,0,GL-000265,-11554.72,Northstar Supply Co.,Operations,5010,accountant,expense_posting,2026-12-09,USD,REF-53399,Cost of Goods Sold,posted
+0,11237.61,GL-000007,11237.61,Kestrel Retail Group,Commercial,4010,shop_owner,revenue_posting,2026-11-26,USD,REF-65271,Product Sales Revenue,posted
+0,10976.77,GL-000026,10976.77,Apex Office Systems,Commercial,4010,accountant,revenue_posting,2026-12-29,USD,REF-76113,Product Sales Revenue,posted
+10661.36,0,GL-000332,-10661.36,Harborview Mart,Operations,6100,non_technical_user,expense_posting,2026-11-05,USD,REF-56497,Logistics & Fulfillment,posted
+8367.04,0,GL-000070,-8367.04,Lanna Craft House,Operations,5010,shop_owner,expense_posting,2026-10-29,USD,REF-77640,Cost of Goods Sold,posted
+0,1709,GL-000494,1709,Kestrel Retail Group,Commercial,4020,non_technical_user,revenue_posting,2026-10-13,USD,REF-34829,Subscription Revenue,posted
+0,9179.66,GL-000425,9179.66,Kestrel Retail Group,Finance,2150,shop_owner,revenue_posting,2026-11-19,USD,REF-91617,Customer Refunds Payable,posted
+0,9609.91,GL-000231,9609.91,Harborview Mart,Commercial,4010,accountant,revenue_posting,2026-12-14,USD,REF-40031,Product Sales Revenue,posted
+3041.43,0,GL-000144,-3041.43,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-10-19,USD,REF-77490,Cost of Goods Sold,posted
+0,7847.51,GL-000486,7847.51,Apex Office Systems,Commercial,4010,shop_owner,revenue_posting,2026-12-12,USD,REF-64669,Product Sales Revenue,posted
+4663.42,0,GL-000225,-4663.42,Solstice Electronics,Operations,5010,non_technical_user,expense_posting,2026-12-23,USD,REF-78001,Cost of Goods Sold,posted
+12249.44,0,GL-000002,-12249.44,Kestrel Retail Group,Operations,6100,erroneous_user,expense_posting,2026-10-20,USD,REF-89314,Logistics & Fulfillment,posted
+5760.34,0,GL-000178,-5760.34,Northstar Supply Co.,Operations,6100,accountant,expense_posting,2026-11-19,USD,REF-23718,Logistics & Fulfillment,posted
+0,2341.3,GL-000233,2341.3,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-10-14,USD,REF-88950,Customer Refunds Payable,posted
+0,7137.04,GL-000269,7137.04,Kestrel Retail Group,Commercial,4010,accountant,revenue_posting,2026-11-25,USD,REF-77265,Product Sales Revenue,posted
+0,10969.28,GL-000295,10969.28,Solstice Electronics,Commercial,4010,accountant,revenue_posting,2026-12-12,USD,REF-85209,Product Sales Revenue,posted
+0,4683.72,GL-000471,4683.72,Kestrel Retail Group,Commercial,4010,accountant,revenue_posting,2026-11-04,USD,REF-27959,Product Sales Revenue,posted
+0,9202.93,GL-000312,9202.93,Northstar Supply Co.,Commercial,4020,erroneous_user,revenue_posting,2026-12-27,USD,REF-50287,Subscription Revenue,posted
+0,2362.01,GL-000266,2362.01,Harborview Mart,Finance,2150,erroneous_user,revenue_posting,2026-12-29,USD,REF-25712,Customer Refunds Payable,posted
+0,10556.43,GL-000136,10556.43,Bluefin Logistics,Commercial,4010,shop_owner,revenue_posting,2026-10-11,USD,REF-52919,Product Sales Revenue,posted
+0,1697.15,GL-000427,1697.15,Silverline Studio,Finance,2150,non_technical_user,revenue_posting,2026-11-20,USD,REF-92942,Customer Refunds Payable,posted
+3936.5,0,GL-000151,-3936.5,Lanna Craft House,Operations,5010,accountant,expense_posting,2026-12-16,USD,REF-55479,Cost of Goods Sold,posted
+0,796.79,GL-000490,796.79,Veridian Apparel,Commercial,4010,accountant,revenue_posting,2026-10-22,USD,REF-96784,Product Sales Revenue,posted
+7887.86,0,GL-000343,-7887.86,Harborview Mart,Engineering,6200,shop_owner,expense_posting,2026-11-10,USD,REF-61601,Cloud Infrastructure,posted
+9331.54,0,GL-000467,-9331.54,Bluefin Logistics,Operations,6100,shop_owner,expense_posting,2026-10-02,USD,REF-65343,Logistics & Fulfillment,posted
+0,4208.97,GL-000396,4208.97,Solstice Electronics,Finance,2150,shop_owner,revenue_posting,2026-12-14,USD,REF-62811,Customer Refunds Payable,posted
+2571.8,0,GL-000132,-2571.8,Apex Office Systems,Operations,5010,accountant,expense_posting,2026-10-31,USD,REF-26506,Cost of Goods Sold,posted
+6766.77,0,GL-000400,-6766.77,Mekong Goods Trading,Operations,5010,accountant,expense_posting,2026-10-16,USD,REF-66686,Cost of Goods Sold,posted
+9449.22,0,GL-000440,-9449.22,Northstar Supply Co.,Operations,6100,accountant,expense_posting,2026-11-10,USD,REF-82216,Logistics & Fulfillment,posted
+6494.69,0,GL-000403,-6494.69,Harborview Mart,Engineering,6200,shop_owner,expense_posting,2026-11-26,USD,REF-33902,Cloud Infrastructure,posted
+8128.7,0,GL-000268,-8128.7,Veridian Apparel,Engineering,6200,accountant,expense_posting,2026-11-10,USD,REF-69088,Cloud Infrastructure,posted
+0,8670.92,GL-000370,8670.92,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-10-12,USD,REF-43082,Customer Refunds Payable,posted
+0,6713.21,GL-000030,6713.21,Banyan Home Goods,Commercial,4010,accountant,revenue_posting,2026-12-15,USD,REF-17083,Product Sales Revenue,posted
+10403.92,0,GL-000293,-10469.36,Northstar Supply Co.,Operations,6100,erroneous_user,expense_posting,2026-11-21,USD,REF-48803,Logistics & Fulfillment,posted
+0,11346.06,GL-000072,11346.06,Apex Office Systems,Commercial,4020,shop_owner,revenue_posting,2026-10-25,USD,REF-23603,Subscription Revenue,posted
+5355.32,0,GL-000271,-5355.32,Banyan Home Goods,Operations,6100,shop_owner,expense_posting,2026-11-05,USD,REF-45628,Logistics & Fulfillment,posted
+0,7733.41,GL-000469,7733.41,Lanna Craft House,Commercial,4010,accountant,revenue_posting,2026-12-05,USD,REF-85718,Product Sales Revenue,posted
+0,4089.2,GL-000188,4154.64,Banyan Home Goods,Commercial,4020,shop_owner,revenue_posting,2026-12-20,USD,REF-36428,Subscription Revenue,posted
+5188.85,0,GL-000296,-5188.85,Solstice Electronics,Engineering,6200,non_technical_user,expense_posting,2026-12-29,USD,REF-76519,Cloud Infrastructure,posted
+3601.15,0,GL-000458,-3670.07,Bluefin Logistics,Operations,5010,shop_owner,expense_posting,2026-11-26,USD,REF-71784,Cost of Goods Sold,posted
+0,3213.16,GL-000454,3213.16,Kestrel Retail Group,Finance,2150,accountant,revenue_posting,2026-12-13,USD,REF-85478,Customer Refunds Payable,posted
+10849.17,0,GL-000130,-10849.17,Apex Office Systems,Engineering,6200,accountant,expense_posting,2026-10-13,USD,REF-99938,Cloud Infrastructure,posted
+0,4279.76,GL-000363,4279.76,Apex Office Systems,Finance,2150,shop_owner,revenue_posting,2026-10-15,USD,REF-57121,Customer Refunds Payable,posted
+465.82,0,GL-000119,-465.82,Veridian Apparel,Operations,5010,accountant,expense_posting,2026-10-19,USD,REF-34300,Cost of Goods Sold,posted
+11163.18,0,GL-000047,-11163.18,Lanna Craft House,Operations,5010,accountant,expense_posting,2026-10-30,USD,REF-96362,Cost of Goods Sold,posted
+12105.1,0,GL-000247,-12105.1,Silverline Studio,Operations,5010,accountant,expense_posting,2026-10-30,USD,REF-69850,Cost of Goods Sold,posted
+0,12229.22,GL-000455,12229.22,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-12-02,USD,REF-10889,Customer Refunds Payable,posted
+11127.6,0,GL-000307,-11127.6,Northstar Supply Co.,Operations,6100,accountant,expense_posting,2026-11-17,USD,REF-64898,Logistics & Fulfillment,posted
+0,895.48,GL-000241,895.48,Crescent Coffee Roasters,Commercial,4010,accountant,revenue_posting,2026-11-21,USD,REF-19712,Product Sales Revenue,posted
+6796.62,0,GL-000372,-6796.62,Apex Office Systems,Operations,5010,shop_owner,expense_posting,2026-12-11,USD,REF-31269,Cost of Goods Sold,posted
+0,6786.44,GL-000125,6786.44,Kestrel Retail Group,Finance,2150,non_technical_user,revenue_posting,2026-11-04,USD,REF-96075,Customer Refunds Payable,posted
+0,11718.04,GL-000378,11718.04,Veridian Apparel,Commercial,4020,shop_owner,revenue_posting,2026-11-05,USD,REF-35304,Subscription Revenue,posted
+11851.11,0,GL-000193,-11851.11,Veridian Apparel,Engineering,6200,accountant,expense_posting,2026-10-20,USD,REF-78230,Cloud Infrastructure,posted
+7414.09,0,GL-000339,-7414.09,Silverline Studio,Engineering,6200,accountant,expense_posting,2026-11-03,USD,REF-28831,Cloud Infrastructure,posted
+218.56,0,GL-000052,-218.56,Kestrel Retail Group,Operations,5010,accountant,expense_posting,2026-11-25,USD,REF-88496,Cost of Goods Sold,posted
+0,4479.47,GL-000452,4479.47,Crescent Coffee Roasters,Commercial,4010,accountant,revenue_posting,2026-12-23,USD,REF-49125,Product Sales Revenue,posted
+9799.8,0,GL-000138,-9799.8,Veridian Apparel,Engineering,6200,accountant,expense_posting,2026-12-02,USD,REF-50129,Cloud Infrastructure,posted
+721.27,0,GL-000386,-721.27,Veridian Apparel,Operations,6100,shop_owner,expense_posting,2026-12-05,USD,REF-44402,Logistics & Fulfillment,posted
+0,6286.86,GL-000414,6286.86,Harborview Mart,Commercial,4020,non_technical_user,revenue_posting,2026-11-10,USD,REF-89031,Subscription Revenue,posted
+684.01,0,GL-000441,-684.01,Harborview Mart,Engineering,6200,accountant,expense_posting,2026-10-28,USD,REF-13588,Cloud Infrastructure,posted
+12469.52,0,GL-000095,-12469.52,Banyan Home Goods,Operations,6100,accountant,expense_posting,2026-10-04,USD,REF-90711,Logistics & Fulfillment,posted
+1672.94,0,GL-000174,-1672.94,Northstar Supply Co.,Engineering,6200,accountant,expense_posting,2026-11-16,USD,REF-45911,Cloud Infrastructure,posted
+0,1760.63,GL-000250,1760.63,Silverline Studio,Commercial,4010,accountant,revenue_posting,2026-10-08,USD,REF-79081,Product Sales Revenue,posted
+0,1771.66,GL-000192,1771.66,Kestrel Retail Group,Commercial,4010,shop_owner,revenue_posting,2026-10-17,USD,REF-47634,Product Sales Revenue,posted
+10531.78,0,GL-000008,-10531.78,Kestrel Retail Group,Operations,6100,accountant,expense_posting,2026-11-14,USD,REF-92042,Logistics & Fulfillment,posted
+2453.95,0,GL-000465,-2453.95,Kestrel Retail Group,Engineering,6200,accountant,expense_posting,2026-12-13,USD,REF-41442,Cloud Infrastructure,posted
+0,7304.85,GL-000409,7304.85,Kestrel Retail Group,Finance,2150,accountant,revenue_posting,2026-11-07,USD,REF-16491,Customer Refunds Payable,posted
+0,7374.75,GL-000118,7374.75,Kestrel Retail Group,Commercial,4010,shop_owner,revenue_posting,2026-10-17,USD,REF-11696,Product Sales Revenue,posted
+0,8411.69,GL-000053,8411.69,Veridian Apparel,Finance,2150,erroneous_user,revenue_posting,2026-10-08,USD,REF-81415,Customer Refunds Payable,posted
+5803.58,0,GL-000319,-5803.58,Bluefin Logistics,Operations,6100,accountant,expense_posting,2026-12-31,USD,REF-89561,Logistics & Fulfillment,posted
+7859.72,0,GL-000412,-7859.72,Harborview Mart,Operations,6100,accountant,expense_posting,2026-12-09,USD,REF-45864,Logistics & Fulfillment,posted
+9519.12,0,GL-000042,-9519.12,Veridian Apparel,Operations,6100,accountant,expense_posting,2026-11-04,USD,REF-94560,Logistics & Fulfillment,posted
+11098.61,0,GL-000034,-11098.61,Veridian Apparel,Operations,6100,erroneous_user,expense_posting,2026-12-31,USD,REF-79860,Logistics & Fulfillment,posted
+0,9441.1,GL-000368,9441.1,Apex Office Systems,Finance,2150,non_technical_user,revenue_posting,2026-10-03,USD,REF-79150,Customer Refunds Payable,posted
+0,450.86,GL-000031,450.86,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-11-11,USD,REF-40612,Subscription Revenue,posted
+518.42,0,GL-000388,-518.42,Northstar Supply Co.,Operations,6100,non_technical_user,expense_posting,2026-12-16,USD,REF-27962,Logistics & Fulfillment,posted
+0,11829.87,GL-000462,11829.87,Lanna Craft House,Commercial,4020,accountant,revenue_posting,2026-12-23,USD,REF-97324,Subscription Revenue,posted
+7400.82,0,GL-000382,-7400.82,Kestrel Retail Group,Operations,6100,non_technical_user,expense_posting,2026-12-07,USD,REF-46120,Logistics & Fulfillment,posted
+3146.83,0,GL-000037,-3146.83,Silverline Studio,Operations,6100,shop_owner,expense_posting,2026-10-02,USD,REF-13679,Logistics & Fulfillment,posted
+12249.44,0,EXTRA-00002,-12249.44,Kestrel Retail Group,Operations,6100,erroneous_user,expense_posting,2026-10-20,USD,REF-89314,Logistics & Fulfillment,posted
+3619.58,0,GL-000097,-3619.58,Kestrel Retail Group,Operations,6100,accountant,expense_posting,2026-11-13,USD,REF-74503,Logistics & Fulfillment,posted
+0,12104.01,GL-000155,12104.01,Banyan Home Goods,Commercial,4010,shop_owner,revenue_posting,2026-11-13,USD,REF-52763,Product Sales Revenue,posted
+0,5961.84,GL-000073,5961.84,Lanna Craft House,Commercial,4010,accountant,revenue_posting,2026-11-16,USD,REF-39950,Product Sales Revenue,posted
+0,1644.39,GL-000354,1644.39,Bluefin Logistics,Commercial,4010,accountant,revenue_posting,2026-12-31,USD,REF-59275,Product Sales Revenue,posted
+8549.25,0,GL-000076,-8549.25,Apex Office Systems,Operations,6100,accountant,expense_posting,2026-10-10,USD,REF-65808,Logistics & Fulfillment,posted
+9393.82,0,GL-000367,-9393.82,Lanna Craft House,Operations,5010,accountant,expense_posting,2026-12-22,USD,REF-12734,Cost of Goods Sold,posted
+0,7989.14,GL-000335,7989.14,Harborview Mart,Commercial,4020,non_technical_user,revenue_posting,2026-12-09,USD,REF-14940,Subscription Revenue,posted
+0,1219,GL-000251,1219,Kestrel Retail Group,Finance,2150,accountant,revenue_posting,2026-11-23,USD,REF-35109,Customer Refunds Payable,posted
+0,10163.03,GL-000284,10163.03,Silverline Studio,Commercial,4020,accountant,revenue_posting,2026-12-12,USD,REF-58772,Subscription Revenue,posted
+0,4103.09,GL-000260,4103.09,Mekong Goods Trading,Commercial,4010,non_technical_user,revenue_posting,2026-11-29,USD,REF-64288,Product Sales Revenue,posted
+0,5847.31,GL-000411,5847.31,Apex Office Systems,Finance,2150,accountant,revenue_posting,2026-12-29,USD,REF-60724,Customer Refunds Payable,posted
+0,2153.56,GL-000345,2153.56,Bluefin Logistics,Finance,2150,non_technical_user,revenue_posting,2026-11-14,USD,REF-77404,Customer Refunds Payable,posted
+0,8072.81,GL-000145,8072.81,Kestrel Retail Group,Finance,2150,shop_owner,revenue_posting,2026-10-31,USD,REF-50902,Customer Refunds Payable,posted
+7715.54,0,GL-000109,-7715.54,Lanna Craft House,Operations,5010,accountant,expense_posting,2026-10-04,USD,REF-55566,Cost of Goods Sold,posted
+0,10302.28,GL-000172,10302.28,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-10-20,USD,REF-78366,Customer Refunds Payable,posted
+3339.3,0,GL-000205,-3339.3,Crescent Coffee Roasters,Operations,6100,accountant,expense_posting,2026-10-09,USD,REF-69158,Logistics & Fulfillment,posted
+3001.02,0,GL-000064,-3001.02,Apex Office Systems,Operations,5010,accountant,expense_posting,2026-10-20,USD,REF-95228,Cost of Goods Sold,posted
+0,1041.26,GL-000200,1041.26,Crescent Coffee Roasters,Commercial,4020,non_technical_user,revenue_posting,2026-11-13,USD,REF-70649,Subscription Revenue,posted
+7548.62,0,GL-000259,-7548.62,Northstar Supply Co.,Operations,6100,non_technical_user,expense_posting,2026-11-21,USD,REF-78574,Logistics & Fulfillment,posted
+1608.78,0,GL-000488,-1608.78,Bluefin Logistics,Operations,6100,non_technical_user,expense_posting,2026-10-19,USD,REF-83770,Logistics & Fulfillment,posted
+5897.78,0,GL-000429,-5897.78,Harborview Mart,Operations,6100,non_technical_user,expense_posting,2026-10-13,USD,REF-74993,Logistics & Fulfillment,posted
+11791.62,0,GL-000176,-11791.62,Lanna Craft House,Operations,6100,accountant,expense_posting,2026-10-29,USD,REF-89591,Logistics & Fulfillment,posted
+0,4289.66,GL-000384,4289.66,Northstar Supply Co.,Commercial,4020,accountant,revenue_posting,2026-12-07,USD,REF-58050,Subscription Revenue,posted
+4480.27,0,GL-000459,-4480.27,Solstice Electronics,Operations,6100,accountant,expense_posting,2026-12-30,USD,REF-68504,Logistics & Fulfillment,posted
+7985.13,0,GL-000024,-7985.13,Lanna Craft House,Engineering,6200,accountant,expense_posting,2026-10-22,USD,REF-50631,Cloud Infrastructure,posted
+0,9065.64,GL-000460,9065.64,Veridian Apparel,Finance,2150,non_technical_user,revenue_posting,2026-10-23,USD,REF-33268,Customer Refunds Payable,posted
+0,6934.76,GL-000183,6934.76,Northstar Supply Co.,Commercial,4010,shop_owner,revenue_posting,2026-11-30,USD,REF-52044,Product Sales Revenue,posted
+0,12146.97,GL-000282,12146.97,Bluefin Logistics,Commercial,4010,non_technical_user,revenue_posting,2026-10-03,USD,REF-39589,Product Sales Revenue,posted
+7772.03,0,GL-000175,-7772.03,Mekong Goods Trading,Engineering,6200,accountant,expense_posting,2026-12-27,USD,REF-96039,Cloud Infrastructure,posted
+0,789.7,GL-000369,789.7,Kestrel Retail Group,Finance,2150,shop_owner,revenue_posting,2026-12-10,USD,REF-31370,Customer Refunds Payable,posted
+0,7526.81,GL-000391,7526.81,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-12-31,USD,REF-81880,Customer Refunds Payable,posted
+0,12053.92,GL-000120,12053.92,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-12-30,USD,REF-89714,Customer Refunds Payable,posted
+0,2218.21,GL-000012,2218.21,Harborview Mart,Finance,2150,non_technical_user,revenue_posting,2026-10-19,USD,REF-56044,Customer Refunds Payable,posted
+0,1203.18,GL-000162,1203.18,Mekong Goods Trading,Commercial,4010,accountant,revenue_posting,2026-11-08,USD,REF-62407,Product Sales Revenue,posted
+0,12166.14,GL-000373,12166.14,Harborview Mart,Finance,2150,non_technical_user,revenue_posting,2026-12-10,USD,REF-80936,Customer Refunds Payable,posted
+0,8782.97,GL-000492,8782.97,Bluefin Logistics,Commercial,4020,accountant,revenue_posting,2026-11-29,USD,REF-20538,Subscription Revenue,posted
+0,11338.76,GL-000184,11338.76,Silverline Studio,Commercial,4020,shop_owner,revenue_posting,2026-11-04,USD,REF-41552,Subscription Revenue,posted
+5921.67,0,GL-000023,-5921.67,Mekong Goods Trading,Operations,6100,erroneous_user,expense_posting,2026-10-26,USD,REF-93672,Logistics & Fulfillment,posted
+2616.75,0,GL-000487,-2616.75,Lanna Craft House,Engineering,6200,accountant,expense_posting,2026-11-03,USD,REF-92107,Cloud Infrastructure,posted
+3825.94,0,GL-000422,-3825.94,Banyan Home Goods,Operations,5010,accountant,expense_posting,2026-12-13,USD,REF-11397,Cost of Goods Sold,posted
+3148.63,0,GL-000221,-3148.63,Banyan Home Goods,Operations,6100,shop_owner,expense_posting,2026-12-22,USD,REF-63638,Logistics & Fulfillment,posted
+357.55,0,GL-000270,-357.55,Bluefin Logistics,Operations,6100,accountant,expense_posting,2026-10-23,USD,REF-61336,Logistics & Fulfillment,posted
+10558.96,0,GL-000044,-10558.96,Lanna Craft House,Operations,6100,accountant,expense_posting,2026-10-27,USD,REF-49510,Logistics & Fulfillment,posted
+1432.35,0,GL-000206,-1432.35,Veridian Apparel,Operations,6100,erroneous_user,expense_posting,2026-12-06,USD,REF-69455,Logistics & Fulfillment,posted
+0,9100.02,GL-000444,9100.02,Mekong Goods Trading,Commercial,4010,non_technical_user,revenue_posting,2026-12-30,USD,REF-91708,Product Sales Revenue,posted
+9327.98,0,GL-000167,-9327.98,Silverline Studio,Engineering,6200,non_technical_user,expense_posting,2026-11-22,USD,REF-70830,Cloud Infrastructure,posted
+0,3374.87,GL-000290,3374.87,Silverline Studio,Finance,2150,shop_owner,revenue_posting,2026-10-10,USD,REF-71799,Customer Refunds Payable,posted
+4211.39,0,GL-000148,-4211.39,Harborview Mart,Operations,6100,accountant,expense_posting,2026-11-18,USD,REF-96257,Logistics & Fulfillment,posted
+8220.44,0,GL-000038,-8220.44,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-12-31,USD,REF-96795,Cost of Goods Sold,posted
+0,9229.65,GL-000105,9229.65,Apex Office Systems,Commercial,4010,accountant,revenue_posting,2026-12-26,USD,REF-85094,Product Sales Revenue,posted
+1176.41,0,GL-000253,-1107.49,Harborview Mart,Engineering,6200,erroneous_user,expense_posting,2026-10-30,USD,REF-94194,Cloud Infrastructure,posted
+2281.83,0,GL-000374,-2281.83,Mekong Goods Trading,Operations,6100,shop_owner,expense_posting,2026-12-16,USD,REF-38953,Logistics & Fulfillment,posted
+2283.63,0,GL-000108,-2283.63,Banyan Home Goods,Engineering,6200,accountant,expense_posting,2026-11-07,USD,REF-44693,Cloud Infrastructure,posted
+0,11381.11,GL-000357,11381.11,Solstice Electronics,Commercial,4010,accountant,revenue_posting,2026-10-05,USD,REF-67559,Product Sales Revenue,posted
+0,8193.24,GL-000001,8193.24,Crescent Coffee Roasters,Commercial,4020,accountant,revenue_posting,2026-10-14,USD,REF-21695,Subscription Revenue,posted
+0,830.93,GL-000311,830.93,Silverline Studio,Commercial,4010,accountant,revenue_posting,2026-10-01,USD,REF-48260,Product Sales Revenue,posted
+0,8829.77,GL-000128,8829.77,Harborview Mart,Commercial,4010,erroneous_user,revenue_posting,2026-12-02,USD,REF-32069,Product Sales Revenue,posted
+3835.07,0,GL-000228,-3835.07,Crescent Coffee Roasters,Engineering,6200,accountant,expense_posting,2026-10-04,USD,REF-62176,Cloud Infrastructure,posted
+9042.54,0,GL-000110,-9042.54,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-12-05,USD,REF-87297,Cost of Goods Sold,posted
+9527.2,0,GL-000039,-9527.2,Mekong Goods Trading,Operations,6100,accountant,expense_posting,2026-11-27,USD,REF-35290,Logistics & Fulfillment,posted
+0,9358.08,GL-000285,9358.08,Crescent Coffee Roasters,Commercial,4010,erroneous_user,revenue_posting,2026-11-22,USD,REF-79645,Product Sales Revenue,posted
+0,3452.06,GL-000445,3452.06,Veridian Apparel,Finance,2150,shop_owner,revenue_posting,2026-12-16,USD,REF-66164,Customer Refunds Payable,posted
+0,5257.04,GL-000263,5257.04,Solstice Electronics,Commercial,4020,accountant,revenue_posting,2026-10-24,USD,REF-82495,Subscription Revenue,posted
+0,5110.9,GL-000157,5110.9,Crescent Coffee Roasters,Commercial,4010,accountant,revenue_posting,2026-10-26,USD,REF-56239,Product Sales Revenue,posted
+0,8412.79,GL-000079,8412.79,Apex Office Systems,Commercial,4010,accountant,revenue_posting,2026-10-17,USD,REF-53825,Product Sales Revenue,posted
+0,11624.87,GL-000323,11624.87,Solstice Electronics,Commercial,4010,shop_owner,revenue_posting,2026-12-28,USD,REF-54298,Product Sales Revenue,posted
+0,1793.96,GL-000328,1793.96,Lanna Craft House,Commercial,4020,shop_owner,revenue_posting,2026-11-22,USD,REF-54017,Subscription Revenue,posted
+0,8349.83,GL-000351,8349.83,Banyan Home Goods,Finance,2150,accountant,revenue_posting,2026-10-16,USD,REF-17009,Customer Refunds Payable,posted
+0,641.74,GL-000018,641.74,Kestrel Retail Group,Finance,2150,accountant,revenue_posting,2026-11-06,USD,REF-43656,Customer Refunds Payable,posted
+9999.96,0,GL-000033,-9999.96,Veridian Apparel,Engineering,6200,accountant,expense_posting,2026-12-06,USD,REF-56799,Cloud Infrastructure,posted
+0,6542.04,GL-000040,6542.04,Mekong Goods Trading,Commercial,4020,accountant,revenue_posting,2026-11-19,USD,REF-31886,Subscription Revenue,posted
+10570.5,0,GL-000472,-10570.5,Lanna Craft House,Operations,6100,accountant,expense_posting,2026-12-17,USD,REF-96117,Logistics & Fulfillment,posted
+0,5800.76,GL-000408,5800.76,Veridian Apparel,Commercial,4010,non_technical_user,revenue_posting,2026-12-20,USD,REF-82018,Product Sales Revenue,posted
+0,2011.78,GL-000389,2011.78,Bluefin Logistics,Commercial,4020,accountant,revenue_posting,2026-11-25,USD,REF-69653,Subscription Revenue,posted
+0,344.05,GL-000407,344.05,Northstar Supply Co.,Finance,2150,accountant,revenue_posting,2026-10-05,USD,REF-47015,Customer Refunds Payable,posted
+0,2136.87,GL-000410,2136.87,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-12-08,USD,REF-88026,Customer Refunds Payable,posted
+0,12041.46,GL-000421,12041.46,Crescent Coffee Roasters,Commercial,4010,erroneous_user,revenue_posting,2026-11-15,USD,REF-94517,Product Sales Revenue,posted
+2631.19,0,GL-000273,-2631.19,Harborview Mart,Operations,6100,non_technical_user,expense_posting,2026-12-10,USD,REF-49121,Logistics & Fulfillment,posted
+5362.62,0,GL-000442,-5362.62,Banyan Home Goods,Operations,5010,shop_owner,expense_posting,2026-11-30,USD,REF-14548,Cost of Goods Sold,posted
+0,11401.13,GL-000334,11401.13,Solstice Electronics,Commercial,4020,non_technical_user,revenue_posting,2026-12-01,USD,REF-92751,Subscription Revenue,posted
+11300.02,0,GL-000032,-11300.02,Apex Office Systems,Engineering,6200,accountant,expense_posting,2026-10-13,USD,REF-67220,Cloud Infrastructure,posted
+0,472.55,GL-000166,472.55,Banyan Home Goods,Commercial,4010,shop_owner,revenue_posting,2026-12-01,USD,REF-10381,Product Sales Revenue,posted
+0,2590.78,GL-000223,2590.78,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-10-19,USD,REF-21345,Customer Refunds Payable,posted
+0,914.98,GL-000127,914.98,Silverline Studio,Commercial,4020,accountant,revenue_posting,2026-10-21,USD,REF-12228,Subscription Revenue,posted
+1199.99,0,GL-000074,-1199.99,Harborview Mart,Engineering,6200,non_technical_user,expense_posting,2026-11-13,USD,REF-43911,Cloud Infrastructure,posted
+0,10468.52,GL-000289,10468.52,Apex Office Systems,Commercial,4020,accountant,revenue_posting,2026-12-28,USD,REF-52039,Subscription Revenue,posted
+0,3071.59,GL-000448,3071.59,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-10-24,USD,REF-14641,Customer Refunds Payable,posted
+0,10994.95,GL-000224,10994.95,Kestrel Retail Group,Finance,2150,shop_owner,revenue_posting,2026-11-13,USD,REF-87549,Customer Refunds Payable,posted
+0,1434.71,GL-000499,1434.71,Mekong Goods Trading,Commercial,4020,accountant,revenue_posting,2026-12-17,USD,REF-22397,Subscription Revenue,posted
+12212.69,0,GL-000420,-12212.69,Northstar Supply Co.,Operations,6100,shop_owner,expense_posting,2026-12-19,USD,REF-56810,Logistics & Fulfillment,posted
+1586.94,0,GL-000091,-1586.94,Bluefin Logistics,Operations,5010,shop_owner,expense_posting,2026-11-25,USD,REF-29329,Cost of Goods Sold,posted
+0,454.87,GL-000189,454.87,Crescent Coffee Roasters,Commercial,4010,accountant,revenue_posting,2026-10-31,USD,REF-82464,Product Sales Revenue,posted
+0,5542.47,GL-000426,5542.47,Lanna Craft House,Commercial,4020,accountant,revenue_posting,2026-12-02,USD,REF-79762,Subscription Revenue,posted
+4415.86,0,GL-000048,-4415.86,Crescent Coffee Roasters,Operations,6100,accountant,expense_posting,2026-10-20,USD,REF-65190,Logistics & Fulfillment,posted
+1057.56,0,GL-000485,-1057.56,Solstice Electronics,Operations,5010,shop_owner,expense_posting,2026-10-20,USD,REF-48808,Cost of Goods Sold,posted
+0,2780.2,GL-000479,2780.2,Harborview Mart,Finance,2150,accountant,revenue_posting,2026-12-19,USD,REF-94671,Customer Refunds Payable,posted
+1704.83,0,GL-000256,-1704.83,Veridian Apparel,Operations,5010,non_technical_user,expense_posting,2026-11-07,USD,REF-27758,Cost of Goods Sold,posted
+5926,0,GL-000084,-5926,Lanna Craft House,Engineering,6200,accountant,expense_posting,2026-11-12,USD,REF-83528,Cloud Infrastructure,posted
+5269.02,0,GL-000217,-5269.02,Banyan Home Goods,Operations,5010,accountant,expense_posting,2026-11-14,USD,REF-45533,Cost of Goods Sold,posted
+86.24,0,GL-000185,-86.24,Crescent Coffee Roasters,Engineering,6200,accountant,expense_posting,2026-11-19,USD,REF-71713,Cloud Infrastructure,posted
+8935.61,0,GL-000320,-8935.61,Kestrel Retail Group,Operations,5010,shop_owner,expense_posting,2026-10-02,USD,REF-46118,Cost of Goods Sold,posted
+3170.36,0,GL-000306,-3170.36,Northstar Supply Co.,Operations,5010,shop_owner,expense_posting,2026-12-01,USD,REF-96055,Cost of Goods Sold,posted
+0,2613.08,GL-000435,2613.08,Silverline Studio,Finance,2150,non_technical_user,revenue_posting,2026-12-15,USD,REF-63142,Customer Refunds Payable,posted
+0,6395.28,GL-000230,6395.28,Northstar Supply Co.,Commercial,4020,erroneous_user,revenue_posting,2026-10-18,USD,REF-33080,Subscription Revenue,posted
+2212.02,0,GL-000146,-2212.02,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-11-04,USD,REF-53096,Cost of Goods Sold,posted
+2941.6,0,GL-000321,-2941.6,Veridian Apparel,Engineering,6200,shop_owner,expense_posting,2026-12-13,USD,REF-35155,Cloud Infrastructure,posted
+0,8954.95,GL-000493,8954.95,Veridian Apparel,Finance,2150,accountant,revenue_posting,2026-12-14,USD,REF-24845,Customer Refunds Payable,posted
+0,1410.12,GL-000310,1410.12,Solstice Electronics,Commercial,4020,accountant,revenue_posting,2026-12-20,USD,REF-75757,Subscription Revenue,posted
+12097.52,0,GL-000375,-12097.52,Lanna Craft House,Operations,6100,accountant,expense_posting,2026-11-09,USD,REF-89795,Logistics & Fulfillment,posted
+0,3884.12,GL-000015,3884.12,Lanna Craft House,Commercial,4020,accountant,revenue_posting,2026-10-25,USD,REF-27126,Subscription Revenue,posted
+0,9473.01,GL-000406,9473.01,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-11-25,USD,REF-26333,Customer Refunds Payable,posted
+10984.78,0,GL-000277,-10984.78,Apex Office Systems,Engineering,6200,accountant,expense_posting,2026-10-01,USD,REF-34642,Cloud Infrastructure,posted
+11922.71,0,GL-000451,-11922.71,Bluefin Logistics,Operations,5010,accountant,expense_posting,2026-10-05,USD,REF-61957,Cost of Goods Sold,posted
+10673,0,GL-000215,-10673,Lanna Craft House,Engineering,6200,non_technical_user,expense_posting,2026-12-03,USD,REF-88649,Cloud Infrastructure,posted
+0,5193.15,GL-000169,5193.15,Bluefin Logistics,Finance,2150,shop_owner,revenue_posting,2026-12-28,USD,REF-57497,Customer Refunds Payable,posted
+516.8,0,GL-000067,-516.8,Banyan Home Goods,Operations,5010,non_technical_user,expense_posting,2026-12-31,USD,REF-78410,Cost of Goods Sold,posted
+3545.69,0,GL-000101,-3545.69,Harborview Mart,Operations,5010,accountant,expense_posting,2026-11-13,USD,REF-94480,Cost of Goods Sold,posted
+0,3414,GL-000405,3414,Northstar Supply Co.,Commercial,4020,shop_owner,revenue_posting,2026-12-24,USD,REF-70145,Subscription Revenue,posted
+5352.28,0,GL-000187,-5352.28,Banyan Home Goods,Operations,6100,shop_owner,expense_posting,2026-10-05,USD,REF-45155,Logistics & Fulfillment,posted
+0,3033.92,GL-000116,3033.92,Solstice Electronics,Commercial,4010,non_technical_user,revenue_posting,2026-11-17,USD,REF-18734,Product Sales Revenue,posted
+1770.52,0,GL-000348,-1770.52,Banyan Home Goods,Operations,5010,accountant,expense_posting,2026-11-20,USD,REF-15608,Cost of Goods Sold,posted
+3332.08,0,GL-000212,-3332.08,Veridian Apparel,Operations,5010,accountant,expense_posting,2026-10-01,USD,REF-98882,Cost of Goods Sold,posted
+0,7891.61,GL-000497,7891.61,Banyan Home Goods,Commercial,4010,erroneous_user,revenue_posting,2026-12-22,USD,REF-34966,Product Sales Revenue,posted
+5370.39,0,GL-000013,-5370.39,Crescent Coffee Roasters,Engineering,6200,non_technical_user,expense_posting,2026-11-21,USD,REF-16782,Cloud Infrastructure,posted
+0,6796.53,GL-000239,6796.53,Solstice Electronics,Commercial,4020,shop_owner,revenue_posting,2026-11-19,USD,REF-72090,Subscription Revenue,posted
+6205.2,0,GL-000093,-6205.2,Banyan Home Goods,Engineering,6200,accountant,expense_posting,2026-12-03,USD,REF-22319,Cloud Infrastructure,posted
+4495.7,0,GL-000112,-4495.7,Harborview Mart,Operations,5010,erroneous_user,expense_posting,2026-11-03,USD,REF-51068,Cost of Goods Sold,posted
+10379.05,0,GL-000099,-10379.05,Apex Office Systems,Engineering,6200,accountant,expense_posting,2026-10-23,USD,REF-79644,Cloud Infrastructure,posted
+275.18,0,GL-000322,-275.18,Bluefin Logistics,Operations,5010,accountant,expense_posting,2026-11-18,USD,REF-35357,Cost of Goods Sold,posted
+0,3067.56,GL-000385,3067.56,Kestrel Retail Group,Commercial,4010,erroneous_user,revenue_posting,2026-10-17,USD,REF-20040,Product Sales Revenue,posted
+0,4884.83,GL-000243,4884.83,Crescent Coffee Roasters,Commercial,4020,accountant,revenue_posting,2026-12-14,USD,REF-11556,Subscription Revenue,posted
+10434.83,0,GL-000255,-10434.83,Lanna Craft House,Operations,6100,shop_owner,expense_posting,2026-10-28,USD,REF-71743,Logistics & Fulfillment,posted
+0,1719.05,GL-000019,1719.05,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-12-20,USD,REF-92349,Subscription Revenue,posted
+0,1039.71,GL-000021,1039.71,Harborview Mart,Finance,2150,erroneous_user,revenue_posting,2026-10-07,USD,REF-78223,Customer Refunds Payable,posted
+0,3927.9,GL-000129,3927.9,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-11-29,USD,REF-60745,Subscription Revenue,posted
+10190.45,0,GL-000114,-10190.45,Crescent Coffee Roasters,Operations,6100,accountant,expense_posting,2026-12-14,USD,REF-32872,Logistics & Fulfillment,posted
+6305.23,0,GL-000214,-6305.23,Silverline Studio,Engineering,6200,shop_owner,expense_posting,2026-10-12,USD,REF-65818,Cloud Infrastructure,posted
+0,3718.91,GL-000063,3718.91,Apex Office Systems,Commercial,4010,non_technical_user,revenue_posting,2026-11-12,USD,REF-72926,Product Sales Revenue,posted
+0,4702.12,GL-000035,4702.12,Bluefin Logistics,Finance,2150,accountant,revenue_posting,2026-10-12,USD,REF-67212,Customer Refunds Payable,posted
+0,2182.88,GL-000395,2182.88,Northstar Supply Co.,Finance,2150,accountant,revenue_posting,2026-12-13,USD,REF-94668,Customer Refunds Payable,posted
+0,3644.99,GL-000050,3644.99,Bluefin Logistics,Commercial,4020,shop_owner,revenue_posting,2026-10-20,USD,REF-83467,Subscription Revenue,posted
+1445.65,0,GL-000286,-1445.65,Mekong Goods Trading,Operations,6100,accountant,expense_posting,2026-12-01,USD,REF-63962,Logistics & Fulfillment,posted
+8899.19,0,GL-000087,-8899.19,Bluefin Logistics,Engineering,6200,accountant,expense_posting,2026-10-11,USD,REF-79714,Cloud Infrastructure,posted
+0,10122.35,GL-000262,10122.35,Harborview Mart,Commercial,4010,accountant,revenue_posting,2026-12-15,USD,REF-88797,Product Sales Revenue,posted
+4781.88,0,GL-000346,-4781.88,Lanna Craft House,Operations,5010,shop_owner,expense_posting,2026-12-25,USD,REF-32378,Cost of Goods Sold,posted
+1689.96,0,GL-000413,-1689.96,Kestrel Retail Group,Operations,6100,non_technical_user,expense_posting,2026-10-02,USD,REF-19540,Logistics & Fulfillment,posted
+9697.5,0,GL-000477,-9697.5,Harborview Mart,Operations,5010,shop_owner,expense_posting,2026-10-16,USD,REF-12879,Cost of Goods Sold,posted
+0,6336.06,GL-000131,6336.06,Kestrel Retail Group,Commercial,4010,accountant,revenue_posting,2026-11-23,USD,REF-88749,Product Sales Revenue,posted
+0,12417.14,GL-000415,12417.14,Lanna Craft House,Finance,2150,shop_owner,revenue_posting,2026-12-05,USD,REF-37018,Customer Refunds Payable,posted
+9543.44,0,GL-000159,-9543.44,Banyan Home Goods,Operations,5010,accountant,expense_posting,2026-12-14,USD,REF-87082,Cost of Goods Sold,posted
+0,11686.94,GL-000450,11686.94,Apex Office Systems,Commercial,4010,accountant,revenue_posting,2026-12-21,USD,REF-27423,Product Sales Revenue,posted
+0,10945.55,GL-000298,10945.55,Lanna Craft House,Commercial,4020,accountant,revenue_posting,2026-10-05,USD,REF-18675,Subscription Revenue,posted
+0,12170.22,GL-000177,12170.22,Northstar Supply Co.,Finance,2150,accountant,revenue_posting,2026-12-17,USD,REF-91331,Customer Refunds Payable,posted
+0,2448.65,GL-000242,2448.65,Solstice Electronics,Commercial,4010,erroneous_user,revenue_posting,2026-12-27,USD,REF-86990,Product Sales Revenue,posted
+0,9301.3,GL-000500,9301.3,Bluefin Logistics,Commercial,4020,accountant,revenue_posting,2026-12-12,USD,REF-62818,Subscription Revenue,posted
+0,10486.54,GL-000165,10486.54,Silverline Studio,Commercial,4020,erroneous_user,revenue_posting,2026-12-14,USD,REF-99183,Subscription Revenue,posted
+9604.64,0,GL-000049,-9604.64,Mekong Goods Trading,Engineering,6200,non_technical_user,expense_posting,2026-10-12,USD,REF-50038,Cloud Infrastructure,posted
+8272.42,0,GL-000036,-8272.42,Northstar Supply Co.,Operations,5010,accountant,expense_posting,2026-12-28,USD,REF-95944,Cost of Goods Sold,posted
+0,9941.42,GL-000237,9941.42,Solstice Electronics,Finance,2150,accountant,revenue_posting,2026-10-07,USD,REF-13392,Customer Refunds Payable,posted
+8017.92,0,GL-000342,-8017.92,Harborview Mart,Engineering,6200,accountant,expense_posting,2026-10-25,USD,REF-65889,Cloud Infrastructure,posted
+11780.32,0,GL-000103,-11780.32,Crescent Coffee Roasters,Operations,5010,accountant,expense_posting,2026-11-01,USD,REF-93977,Cost of Goods Sold,posted
+1542.36,0,GL-000399,-1542.36,Lanna Craft House,Operations,6100,non_technical_user,expense_posting,2026-12-07,USD,REF-52148,Logistics & Fulfillment,posted
+7666.24,0,GL-000474,-7666.24,Bluefin Logistics,Operations,5010,accountant,expense_posting,2026-12-13,USD,REF-25848,Cost of Goods Sold,posted
+2366.77,0,GL-000081,-2366.77,Crescent Coffee Roasters,Operations,5010,accountant,expense_posting,2026-12-24,USD,REF-96185,Cost of Goods Sold,posted
+7862.75,0,GL-000111,-7862.75,Apex Office Systems,Engineering,6200,non_technical_user,expense_posting,2026-10-27,USD,REF-12199,Cloud Infrastructure,posted
+7025.43,0,GL-000362,-7025.43,Mekong Goods Trading,Operations,5010,shop_owner,expense_posting,2026-10-01,USD,REF-53046,Cost of Goods Sold,posted
+0,1790.28,GL-000126,1790.28,Bluefin Logistics,Commercial,4020,accountant,revenue_posting,2026-10-21,USD,REF-81971,Subscription Revenue,posted
+2826.94,0,GL-000191,-2826.94,Kestrel Retail Group,Operations,6100,non_technical_user,expense_posting,2026-10-28,USD,REF-93391,Logistics & Fulfillment,posted
+11027.82,0,GL-000283,-11027.82,Kestrel Retail Group,Engineering,6200,shop_owner,expense_posting,2026-10-21,USD,REF-73285,Cloud Infrastructure,posted
+7643.41,0,GL-000387,-7643.41,Veridian Apparel,Operations,6100,erroneous_user,expense_posting,2026-11-17,USD,REF-89506,Logistics & Fulfillment,posted
+7565.61,0,GL-000096,-7565.61,Solstice Electronics,Engineering,6200,shop_owner,expense_posting,2026-12-05,USD,REF-92379,Cloud Infrastructure,posted
+0,10394.02,GL-000161,10394.02,Harborview Mart,Commercial,4010,non_technical_user,revenue_posting,2026-12-12,USD,REF-59988,Product Sales Revenue,posted
+1805.15,0,GL-000011,-1805.15,Crescent Coffee Roasters,Operations,5010,shop_owner,expense_posting,2026-10-04,USD,REF-77147,Cost of Goods Sold,posted
+0,58.93,GL-000275,58.93,Bluefin Logistics,Commercial,4020,shop_owner,revenue_posting,2026-11-17,USD,REF-94434,Subscription Revenue,posted
+4145.2,0,GL-000274,-4145.2,Harborview Mart,Operations,5010,non_technical_user,expense_posting,2026-10-19,USD,REF-67008,Cost of Goods Sold,posted
+6615.39,0,GL-000245,-6615.39,Northstar Supply Co.,Engineering,6200,accountant,expense_posting,2026-10-25,USD,REF-60884,Cloud Infrastructure,posted
+3286.38,0,GL-000483,-3286.38,Silverline Studio,Engineering,6200,non_technical_user,expense_posting,2026-12-25,USD,REF-19362,Cloud Infrastructure,posted
+0,11501.47,GL-000236,11501.47,Kestrel Retail Group,Commercial,4010,erroneous_user,revenue_posting,2026-11-07,USD,REF-86593,Product Sales Revenue,posted
+7528.65,0,GL-000383,-7528.65,Bluefin Logistics,Operations,6100,shop_owner,expense_posting,2026-12-09,USD,REF-43952,Logistics & Fulfillment,posted
+0,378.33,GL-000065,378.33,Lanna Craft House,Commercial,4010,accountant,revenue_posting,2026-10-31,USD,REF-52729,Product Sales Revenue,posted
+0,12299.54,GL-000025,12299.54,Northstar Supply Co.,Commercial,4010,accountant,revenue_posting,2026-10-24,USD,REF-13733,Product Sales Revenue,posted
+2851.02,0,GL-000083,-2851.02,Veridian Apparel,Operations,5010,accountant,expense_posting,2026-11-21,USD,REF-36465,Cost of Goods Sold,posted
+7287.8,0,GL-000416,-7287.8,Kestrel Retail Group,Operations,6100,non_technical_user,expense_posting,2026-10-21,USD,REF-16305,Logistics & Fulfillment,posted
+0,12057.79,GL-000353,12057.79,Northstar Supply Co.,Commercial,4020,accountant,revenue_posting,2026-10-06,USD,REF-60607,Subscription Revenue,posted
+0,559.19,GL-000041,559.19,Veridian Apparel,Commercial,4010,erroneous_user,revenue_posting,2026-11-02,USD,REF-29973,Product Sales Revenue,posted
+0,4979.89,GL-000195,4979.89,Bluefin Logistics,Finance,2150,accountant,revenue_posting,2026-12-24,USD,REF-11545,Customer Refunds Payable,posted
+0,11825.64,GL-000139,11825.64,Harborview Mart,Commercial,4010,shop_owner,revenue_posting,2026-12-11,USD,REF-30761,Product Sales Revenue,posted
+4957.61,0,GL-000280,-4957.61,Veridian Apparel,Operations,6100,shop_owner,expense_posting,2026-11-02,USD,REF-29103,Logistics & Fulfillment,posted
+0,3195.95,GL-000142,3224.1,Solstice Electronics,Commercial,4020,accountant,revenue_posting,2026-10-30,USD,REF-90800,Subscription Revenue,posted
+0,1681.3,GL-000124,1681.3,Mekong Goods Trading,Commercial,4020,shop_owner,revenue_posting,2026-10-08,USD,REF-81490,Subscription Revenue,posted
+0,9223.91,GL-000288,9223.91,Veridian Apparel,Commercial,4010,accountant,revenue_posting,2026-12-29,USD,REF-14058,Product Sales Revenue,posted
+0,7283.45,GL-000051,7283.45,Mekong Goods Trading,Finance,2150,accountant,revenue_posting,2026-11-05,USD,REF-61400,Customer Refunds Payable,posted
+0,3065.48,GL-000154,3065.48,Banyan Home Goods,Commercial,4020,accountant,revenue_posting,2026-12-15,USD,REF-68999,Subscription Revenue,posted
+2743.59,0,GL-000107,-2743.59,Kestrel Retail Group,Operations,5010,non_technical_user,expense_posting,2026-10-24,USD,REF-44206,Cost of Goods Sold,posted
+5083.14,0,GL-000147,-5083.14,Mekong Goods Trading,Operations,6100,erroneous_user,expense_posting,2026-11-27,USD,REF-17198,Logistics & Fulfillment,posted
+0,4114.52,GL-000090,4114.52,Mekong Goods Trading,Commercial,4020,accountant,revenue_posting,2026-11-14,USD,REF-37210,Subscription Revenue,posted
+3242.29,0,GL-000071,-3242.29,Mekong Goods Trading,Operations,6100,non_technical_user,expense_posting,2026-12-06,USD,REF-37025,Logistics & Fulfillment,posted
+3440.09,0,GL-000014,-3440.09,Apex Office Systems,Operations,6100,erroneous_user,expense_posting,2026-12-26,USD,REF-87208,Logistics & Fulfillment,posted
+7271.53,0,GL-000201,-7271.53,Northstar Supply Co.,Operations,6100,accountant,expense_posting,2026-12-23,USD,REF-26835,Logistics & Fulfillment,posted
+7761.7,0,GL-000203,-7761.7,Kestrel Retail Group,Operations,6100,shop_owner,expense_posting,2026-12-03,USD,REF-77988,Logistics & Fulfillment,posted
+4822.51,0,GL-000134,-4822.51,Mekong Goods Trading,Operations,5010,accountant,expense_posting,2026-11-05,USD,REF-51099,Cost of Goods Sold,posted
+0,12097.57,GL-000123,12097.57,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-12-10,USD,REF-33657,Customer Refunds Payable,posted
+0,11291.37,GL-000005,11291.37,Northstar Supply Co.,Commercial,4010,erroneous_user,revenue_posting,2026-11-08,USD,REF-35617,Product Sales Revenue,posted
+406.01,0,GL-000438,-406.01,Solstice Electronics,Operations,6100,shop_owner,expense_posting,2026-10-18,USD,REF-49142,Logistics & Fulfillment,posted
+0,8651.47,GL-000113,8651.47,Banyan Home Goods,Commercial,4010,shop_owner,revenue_posting,2026-11-14,USD,REF-82169,Product Sales Revenue,posted
+0,11806.81,GL-000380,11806.81,Silverline Studio,Commercial,4010,shop_owner,revenue_posting,2026-11-26,USD,REF-59409,Product Sales Revenue,posted
+2327.77,0,GL-000219,-2327.77,Banyan Home Goods,Operations,5010,shop_owner,expense_posting,2026-12-09,USD,REF-66828,Cost of Goods Sold,posted
+0,9278.28,GL-000158,9278.28,Kestrel Retail Group,Finance,2150,non_technical_user,revenue_posting,2026-12-25,USD,REF-27011,Customer Refunds Payable,posted
+0,10546.97,GL-000054,10546.97,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-12-27,USD,REF-99776,Subscription Revenue,posted
+3411.83,0,GL-000234,-3411.83,Solstice Electronics,Engineering,6200,erroneous_user,expense_posting,2026-11-24,USD,REF-34108,Cloud Infrastructure,posted
+3510.32,0,GL-000337,-3510.32,Silverline Studio,Engineering,6200,shop_owner,expense_posting,2026-10-02,USD,REF-17863,Cloud Infrastructure,posted
+7653.64,0,GL-000088,-7653.64,Bluefin Logistics,Operations,5010,accountant,expense_posting,2026-10-30,USD,REF-50608,Cost of Goods Sold,posted
+7247.52,0,GL-000443,-7247.52,Solstice Electronics,Operations,5010,accountant,expense_posting,2026-11-13,USD,REF-42135,Cost of Goods Sold,posted
+11402.85,0,GL-000056,-11348.05,Silverline Studio,Operations,5010,accountant,expense_posting,2026-12-13,USD,REF-93505,Cost of Goods Sold,posted
+0,87.45,GL-000297,87.45,Banyan Home Goods,Finance,2150,accountant,revenue_posting,2026-12-08,USD,REF-60770,Customer Refunds Payable,posted
+0,9149.14,GL-000004,9149.14,Mekong Goods Trading,Finance,2150,accountant,revenue_posting,2026-10-25,USD,REF-66106,Customer Refunds Payable,posted
+0,5515.63,GL-000371,5515.63,Lanna Craft House,Finance,2150,accountant,revenue_posting,2026-11-29,USD,REF-38119,Customer Refunds Payable,posted
+0,8723.17,GL-000080,8723.17,Kestrel Retail Group,Commercial,4020,non_technical_user,revenue_posting,2026-12-03,USD,REF-94788,Subscription Revenue,posted
+0,578.95,GL-000304,578.95,Mekong Goods Trading,Commercial,4010,accountant,revenue_posting,2026-12-18,USD,REF-73437,Product Sales Revenue,posted
+7891.25,0,GL-000229,-7891.25,Mekong Goods Trading,Operations,6100,non_technical_user,expense_posting,2026-10-03,USD,REF-98434,Logistics & Fulfillment,posted
+0,1176.08,GL-000446,1176.08,Crescent Coffee Roasters,Finance,2150,shop_owner,revenue_posting,2026-11-07,USD,REF-80646,Customer Refunds Payable,posted
+10081.17,0,GL-000094,-10081.17,Mekong Goods Trading,Operations,5010,shop_owner,expense_posting,2026-12-30,USD,REF-89910,Cost of Goods Sold,posted
+0,12352.19,GL-000291,12352.19,Harborview Mart,Commercial,4010,shop_owner,revenue_posting,2026-12-28,USD,REF-35799,Product Sales Revenue,posted
+4053.5,0,GL-000402,-4053.5,Solstice Electronics,Engineering,6200,accountant,expense_posting,2026-11-15,USD,REF-61136,Cloud Infrastructure,posted
+9636.16,0,GL-000466,-9636.16,Harborview Mart,Engineering,6200,accountant,expense_posting,2026-11-05,USD,REF-37279,Cloud Infrastructure,posted
+12014.41,0,GL-000045,-12014.41,Crescent Coffee Roasters,Operations,5010,shop_owner,expense_posting,2026-11-17,USD,REF-51703,Cost of Goods Sold,posted
+0,10234.01,GL-000300,10234.01,Crescent Coffee Roasters,Finance,2150,accountant,revenue_posting,2026-11-30,USD,REF-32866,Customer Refunds Payable,posted
+0,1289.57,GL-000419,1289.57,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-11-11,USD,REF-89161,Subscription Revenue,posted
+9881.08,0,GL-000055,-9881.08,Harborview Mart,Operations,6100,shop_owner,expense_posting,2026-11-25,USD,REF-83211,Logistics & Fulfillment,posted
+0,459.47,GL-000447,459.47,Silverline Studio,Commercial,4020,accountant,revenue_posting,2026-10-21,USD,REF-90127,Subscription Revenue,posted
+0,12138.25,GL-000456,12138.25,Harborview Mart,Commercial,4020,non_technical_user,revenue_posting,2026-11-15,USD,REF-77919,Subscription Revenue,posted
+0,12462.9,GL-000431,12462.9,Harborview Mart,Finance,2150,accountant,revenue_posting,2026-11-20,USD,REF-82429,Customer Refunds Payable,posted
+0,12440.99,GL-000089,12440.99,Mekong Goods Trading,Finance,2150,accountant,revenue_posting,2026-10-26,USD,REF-42090,Customer Refunds Payable,posted
+0,5684.06,GL-000308,5684.06,Banyan Home Goods,Finance,2150,accountant,revenue_posting,2026-10-18,USD,REF-81711,Customer Refunds Payable,posted
+0,5223.92,GL-000164,5223.92,Kestrel Retail Group,Commercial,4020,accountant,revenue_posting,2026-11-14,USD,REF-83000,Subscription Revenue,posted
+0,632.47,GL-000398,632.47,Kestrel Retail Group,Finance,2150,shop_owner,revenue_posting,2026-11-28,USD,REF-75005,Customer Refunds Payable,posted
+6637.84,0,GL-000437,-6637.84,Harborview Mart,Engineering,6200,accountant,expense_posting,2026-11-06,USD,REF-78851,Cloud Infrastructure,posted
+0,9719.45,GL-000261,9719.45,Crescent Coffee Roasters,Commercial,4020,accountant,revenue_posting,2026-12-29,USD,REF-57786,Subscription Revenue,posted
+0,4290.14,GL-000066,4290.14,Banyan Home Goods,Commercial,4020,accountant,revenue_posting,2026-11-07,USD,REF-28016,Subscription Revenue,posted
+0,6570.74,GL-000276,6570.74,Apex Office Systems,Commercial,4010,accountant,revenue_posting,2026-10-19,USD,REF-45420,Product Sales Revenue,posted
+0,1935.32,GL-000267,1935.32,Veridian Apparel,Commercial,4020,accountant,revenue_posting,2026-10-05,USD,REF-56557,Subscription Revenue,posted
+0,988.02,GL-000470,988.02,Lanna Craft House,Finance,2150,shop_owner,revenue_posting,2026-10-12,USD,REF-89279,Customer Refunds Payable,posted
+5473.05,0,GL-000100,-5473.05,Apex Office Systems,Operations,5010,accountant,expense_posting,2026-10-22,USD,REF-57195,Cost of Goods Sold,posted
+0,7267.11,GL-000401,7267.11,Kestrel Retail Group,Finance,2150,shop_owner,revenue_posting,2026-11-20,USD,REF-80587,Customer Refunds Payable,posted
+6712.5,0,GL-000173,-6712.5,Silverline Studio,Operations,6100,shop_owner,expense_posting,2026-12-18,USD,REF-68225,Logistics & Fulfillment,posted
+1242.98,0,GL-000202,-1242.98,Solstice Electronics,Operations,6100,accountant,expense_posting,2026-11-07,USD,REF-53385,Logistics & Fulfillment,posted
+2460.64,0,GL-000491,-2460.64,Apex Office Systems,Engineering,6200,accountant,expense_posting,2026-12-16,USD,REF-11823,Cloud Infrastructure,posted
+3701.7,0,GL-000182,-3701.7,Bluefin Logistics,Engineering,6200,shop_owner,expense_posting,2026-11-04,USD,REF-71774,Cloud Infrastructure,posted

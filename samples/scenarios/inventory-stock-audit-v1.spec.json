@@ -1,0 +1,109 @@
+{
+  "id": "inventory-stock-audit-v1",
+  "name": "Multi-Warehouse Inventory & Stock Audit",
+  "version": "1.0.0",
+  "objective": "Test stock ledger reconciliation where closing_qty must equal opening + received - sold + adjustment, alongside missing SKU counts, negative stock anomalies, and fractional unit costs.",
+  "domain": "inventory",
+  "rowCount": 400,
+  "seed": "INV-AUDIT-2026-W50",
+  "currency": "USD",
+  "dateRange": {
+    "start": "2026-06-01",
+    "end": "2026-12-14"
+  },
+  "personas": [
+    {
+      "archetype": "shop_owner",
+      "weight": 0.45
+    },
+    {
+      "archetype": "non_technical_user",
+      "weight": 0.3
+    },
+    {
+      "archetype": "accountant",
+      "weight": 0.15
+    },
+    {
+      "archetype": "erroneous_user",
+      "weight": 0.1
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "balanced_total_mismatch",
+      "enabled": true,
+      "rate": 3,
+      "severity": "critical"
+    },
+    {
+      "type": "amount_mismatch",
+      "enabled": true,
+      "rate": 0.025,
+      "severity": "high"
+    },
+    {
+      "type": "decimal_precision",
+      "enabled": true,
+      "rate": 0.03,
+      "severity": "medium"
+    },
+    {
+      "type": "refund_record",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "medium"
+    },
+    {
+      "type": "duplicate_record",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "high"
+    },
+    {
+      "type": "missing_data",
+      "enabled": true,
+      "rate": 0.02,
+      "severity": "high"
+    },
+    {
+      "type": "mixed_date_format",
+      "enabled": true,
+      "rate": 0.03,
+      "severity": "medium"
+    },
+    {
+      "type": "type_mismatch",
+      "enabled": true,
+      "rate": 0.015,
+      "severity": "high"
+    },
+    {
+      "type": "row_column_swap",
+      "enabled": true,
+      "rate": 1,
+      "severity": "medium"
+    },
+    {
+      "type": "unexpected_behavior",
+      "enabled": true,
+      "rate": 0.015,
+      "severity": "low"
+    }
+  ],
+  "comparison": {
+    "enabled": true,
+    "shuffleRows": true,
+    "swapColumns": true,
+    "dropRowRate": 0.015,
+    "addRowRate": 0.01,
+    "balancedDriftPairs": 3
+  },
+  "designedBy": "preset",
+  "createdAt": "2026-12-14T00:00:00.000Z",
+  "tags": [
+    "inventory",
+    "warehouse",
+    "stock-audit"
+  ]
+}
